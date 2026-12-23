@@ -12,7 +12,7 @@ Two transports:
   * REST    (fallback, works anonymously at 60 requests/hour)
 
 Usage:
-    python tools/enrich_releases.py --token $GITHUB_TOKEN --budget 4500
+    python tools/enrich_releases.py --token $GITHUB_TOKEN --budget 900 --max-seconds 900
     python tools/enrich_releases.py --rest-only --limit 10
 """
 
@@ -31,8 +31,8 @@ API = "https://api.github.com"
 GRAPHQL = "https://api.github.com/graphql"
 
 # Strict installer suffixes. A file name only counts when it *ends* with one of
-# these, so a source archive like "app-linux.tar.gz" never proves Linux and a
-# CLI binary like "tool-darwin-arm64" never proves macOS.
+these, so a source archive like "app-linux.tar.gz" never proves Linux and a
+CLI binary like "tool-darwin-arm64" never proves macOS.
 INSTALLER_SUFFIXES = (
     ("ios", (".ipa", ".tipa")),
     ("android", (".apk", ".apks")),
@@ -133,8 +133,6 @@ def entry_from_graphql(node):
         for asset in (release.get("releaseAssets") or {}).get("nodes") or []:
             assets.append(asset.get("name"))
     platforms = platforms_from_assets(assets)
-    if not platforms:
-        return None
     topic_nodes = ((node.get("repositoryTopics") or {}).get("nodes") or [])
     topics = [
         node_topic["topic"]["name"]
@@ -169,8 +167,6 @@ def entry_from_rest(repo_json, releases):
         for asset in release.get("assets") or ():
             assets.append(asset.get("name"))
     platforms = platforms_from_assets(assets)
-    if not platforms:
-        return None
     return {
         "s": int(repo_json.get("stargazers_count") or 0),
         "f": int(repo_json.get("forks_count") or 0),
@@ -202,6 +198,7 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--batch", type=int, default=25)
     parser.add_argument("--refresh-days", type=int, default=2)
+    parser.add_argument("--max-seconds", type=int, default=0, help="soft wall-clock stop, in seconds")
     args = parser.parse_args()
 
     candidates = load_json(CANDIDATES, {}).get("repositories", {})
@@ -235,11 +232,16 @@ def main() -> int:
         nonlocal added, skipped
         declared = (meta or {}).get("p") or []
         source = "+".join((meta or {}).get("src") or [])
-        if entry is None:
-            # No installer in the newest stable releases. Keep the catalog's own
-            # word for it: a published cask still proves a macOS installer.
+        if not entry or not entry.get("p"):
+            # No installer in the newest stable releases. Keep the catalog's own word for
+            # it — a published cask still proves a macOS installer — and keep whatever
+            # metadata the lookup returned, so the card still has stars and a description.
             if declared:
-                entries[full] = {"p": declared, "at": today, "src": "catalog" + (f"+{source}" if source else "")}
+                merged = dict(entry or {})
+                merged["p"] = declared
+                merged["at"] = today
+                merged["src"] = "catalog" + (f"+{source}" if source else "")
+                entries[full] = merged
                 added += 1
             else:
                 entries.pop(full, None)
@@ -254,6 +256,9 @@ def main() -> int:
         for offset in range(0, len(todo), args.batch):
             if used >= args.budget:
                 print(f"budget reached at {used} points", flush=True)
+                break
+            if args.max_seconds and time.time() - started > args.max_seconds:
+                print(f"time budget reached at {time.time() - started:.0f}s", flush=True)
                 break
             chunk = todo[offset : offset + args.batch]
             try:
@@ -279,7 +284,7 @@ def main() -> int:
                 node = data.get(f"r{position}")
                 record(full, entry_from_graphql(node), meta)
             if offset % (args.batch * 8) == 0:
-                print(f"  ... {offset + len(chunk)}/{len(todo)} used≈{used}", flush=True)
+                print(f"  ... {offset + len(chunk)}/{len(todo)} used~{used}", flush=True)
                 save(index, entries)
             time.sleep(0.4)
     else:
