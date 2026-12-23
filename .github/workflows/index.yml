@@ -7,7 +7,12 @@ on:
     inputs:
       budget:
         description: "GraphQL points to spend this run"
-        default: "4200"
+        default: "900"
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - ".github/workflows/index.yml"
 
 permissions:
   contents: write
@@ -30,7 +35,7 @@ jobs:
       - name: Confirm installers from releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BUDGET: ${{ github.event.inputs.budget || '4200' }}
+          BUDGET: ${{ github.event.inputs.budget || '900' }}
         run: python tools/enrich_releases.py --token "$GITHUB_TOKEN" --budget "$BUDGET"
       - name: Commit index
         run: |
