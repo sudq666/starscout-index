@@ -1,19 +1,22 @@
 #!/usr/bin/env python3
 """Turn the candidate list into the StarScout platform index.
 
-The candidates (from build_index.py) only prove one platform each: a cask exists
-for macOS, an F-Droid package for Android, a Flathub build for Linux. This pass
-reads each repository's own releases to learn the *full* platform set, including
-iOS and Windows, and records the metadata the app needs to render a card without
-any extra request.
+The candidates (from build_index.py) are repositories that some catalog already
+publishes, plus popular GitHub projects. This pass proves the platform set by
+reading the *file names* of each repository's newest stable release.
 
-Two transports:
-  * GraphQL (recommended, needs a token): 25 repositories per request
-  * REST    (fallback, works anonymously at 60 requests/hour)
+Why HTML instead of the GraphQL API: releases(last: 2) { releaseAssets } costs
+several rate-limit points per repository, so a GITHUB_TOKEN (about 1000 points an
+hour) cannot cover a catalog of thousands. The public release page already lists
+the asset file names, costs no API quota, and is the same data.
+
+Two requests per repository:
+  GET /{owner}/{repo}/releases/latest                -> redirect reveals the tag
+  GET /{owner}/{repo}/releases/expanded_assets/{tag} -> the asset names
 
 Usage:
-    python tools/enrich_releases.py --token $GITHUB_TOKEN --budget 900 --max-seconds 900
-    python tools/enrich_releases.py --rest-only --limit 10
+    python tools/enrich_releases.py --limit 2000 --max-seconds 900
+    python tools/enrich_releases.py --limit 5 --verbose
 """
 
 from __future__ import annotations
@@ -25,14 +28,19 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
-API = "https://api.github.com"
-GRAPHQL = "https://api.github.com/graphql"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CANDIDATES = os.path.join(ROOT, "data", "candidates.json")
+INDEX = os.path.join(ROOT, "data", "index.json")
+
+UA = "Mozilla/5.0 (compatible; StarScout-Index/1.1; +https://github.com/sudq666/StarScout)"
 
 # Strict installer suffixes. A file name only counts when it *ends* with one of
-these, so a source archive like "app-linux.tar.gz" never proves Linux and a
-CLI binary like "tool-darwin-arm64" never proves macOS.
+# these, so "app-linux.tar.gz" never proves Linux and "tool-darwin-arm64" never
+# proves macOS.
 INSTALLER_SUFFIXES = (
     ("ios", (".ipa", ".tipa")),
     ("android", (".apk", ".apks")),
@@ -42,11 +50,11 @@ INSTALLER_SUFFIXES = (
 )
 
 # Suffixes that look like a platform name but are not installable.
-NON_INSTALLER = (".aab", ".tar.gz", ".tgz", ".tar.xz", ".zip", ".flatpakref")
+NON_INSTALLER = (".aab", ".tar.gz", ".tgz", ".tar.xz", ".zip", ".flatpakref", ".zsync")
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CANDIDATES = os.path.join(ROOT, "data", "candidates.json")
-INDEX = os.path.join(ROOT, "data", "index.json")
+ASSET_RE = re.compile(r"releases/download/[^\"'<>]+", re.IGNORECASE)
+TAG_RE = re.compile(r"/releases/tag/([^/?#]+)")
+DATE_RE = re.compile(r'datetime="(\d{4}-\d{2}-\d{2})T')
 
 
 def platform_of(filename: str):
@@ -72,114 +80,33 @@ def platforms_from_assets(names) -> list:
     return found
 
 
-def truncate(text: str, limit: int = 140) -> str:
-    text = re.sub(r"\s+", " ", str(text or "")).strip()
-    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
-
-
-def request(url: str, token: str, payload=None, timeout: int = 45):
-    data = json.dumps(payload).encode() if payload is not None else None
-    req = urllib.request.Request(
-        url,
-        data=data,
-        headers={
-            "User-Agent": "StarScout-Index/1.0",
-            "Accept": "application/vnd.github+json",
-            **({"Authorization": f"Bearer {token}"} if token else {}),
-        },
-        method="POST" if data else "GET",
-    )
+def http_get(url: str, timeout: int = 25) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        remaining = resp.headers.get("X-RateLimit-Remaining")
-        return json.loads(resp.read().decode("utf-8")), remaining
+        return resp.read().decode("utf-8", "ignore")
 
 
-GQL_FIELDS = """
-stargazerCount forkCount description pushedAt createdAt isArchived
-primaryLanguage { name }
-repositoryTopics(first: 8) { nodes { topic { name } } }
-releases(last: 2) {
-  nodes {
-    tagName publishedAt isDraft isPrerelease
-    releaseAssets(first: 25) { nodes { name } }
-  }
-}
-"""
+def read_latest_release(full: str):
+    """Return (tag, date, [asset names]) for the newest stable release."""
+    req = urllib.request.Request(
+        f"https://github.com/{full}/releases/latest",
+        headers={"User-Agent": UA, "Accept-Language": "en"},
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        final = resp.geturl()
+        page = resp.read().decode("utf-8", "ignore")
+    match = TAG_RE.search(final)
+    if not match:
+        return "", "", []
+    tag = urllib.parse.unquote(match.group(1))
+    date_match = DATE_RE.search(page)
+    date = date_match.group(1) if date_match else ""
 
-
-def graphql_batch(repos, token):
-    parts = []
-    for position, full in enumerate(repos):
-        owner, name = full.split("/", 1)
-        parts.append(
-            f'r{position}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)}) '
-            f"{{ {GQL_FIELDS} }}"
-        )
-    return request(GRAPHQL, token, {"query": "query {\n" + "\n".join(parts) + "\n}"})
-
-
-def entry_from_graphql(node):
-    if not node:
-        return None
-    assets = []
-    latest_tag = ""
-    latest_date = ""
-    for release in (node.get("releases") or {}).get("nodes") or []:
-        if release.get("isDraft") or release.get("isPrerelease"):
-            continue
-        if not latest_tag:
-            latest_tag = release.get("tagName") or ""
-            latest_date = (release.get("publishedAt") or "")[:10]
-        for asset in (release.get("releaseAssets") or {}).get("nodes") or []:
-            assets.append(asset.get("name"))
-    platforms = platforms_from_assets(assets)
-    topic_nodes = ((node.get("repositoryTopics") or {}).get("nodes") or [])
-    topics = [
-        node_topic["topic"]["name"]
-        for node_topic in topic_nodes
-        if node_topic and node_topic.get("topic") and node_topic["topic"].get("name")
-    ]
-    return {
-        "s": int(node.get("stargazerCount") or 0),
-        "f": int(node.get("forkCount") or 0),
-        "l": ((node.get("primaryLanguage") or {}).get("name") or ""),
-        "u": (node.get("pushedAt") or "")[:10],
-        "c": (node.get("createdAt") or "")[:10],
-        "d": truncate(node.get("description")),
-        "k": topics,
-        "p": platforms,
-        "t": latest_tag,
-        "a": latest_date,
-        "x": 1 if node.get("isArchived") else 0,
-    }
-
-
-def entry_from_rest(repo_json, releases):
-    assets = []
-    latest_tag = ""
-    latest_date = ""
-    for release in releases or ():
-        if release.get("draft") or release.get("prerelease"):
-            continue
-        if not latest_tag:
-            latest_tag = release.get("tag_name") or ""
-            latest_date = (release.get("published_at") or "")[:10]
-        for asset in release.get("assets") or ():
-            assets.append(asset.get("name"))
-    platforms = platforms_from_assets(assets)
-    return {
-        "s": int(repo_json.get("stargazers_count") or 0),
-        "f": int(repo_json.get("forks_count") or 0),
-        "l": repo_json.get("language") or "",
-        "u": (repo_json.get("pushed_at") or "")[:10],
-        "c": (repo_json.get("created_at") or "")[:10],
-        "d": truncate(repo_json.get("description")),
-        "k": (repo_json.get("topics") or [])[:8],
-        "p": platforms,
-        "t": latest_tag,
-        "a": latest_date,
-        "x": 1 if repo_json.get("archived") else 0,
-    }
+    fragment = http_get(
+        f"https://github.com/{full}/releases/expanded_assets/{urllib.parse.quote(tag, safe='')}"
+    )
+    names = [(hit.rsplit("/", 1)[-1]) for hit in ASSET_RE.findall(fragment)]
+    return tag, date, names
 
 
 def load_json(path, default):
@@ -190,15 +117,22 @@ def load_json(path, default):
         return default
 
 
+def save(index, entries):
+    index["v"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    index["n"] = len(entries)
+    index["r"] = dict(sorted(entries.items()))
+    os.makedirs(os.path.dirname(INDEX), exist_ok=True)
+    with open(INDEX, "w", encoding="utf-8") as handle:
+        json.dump(index, handle, ensure_ascii=False, separators=(",", ":"))
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--token", default=os.environ.get("GITHUB_TOKEN", ""))
-    parser.add_argument("--budget", type=int, default=4500, help="stop before this much GraphQL quota is used")
-    parser.add_argument("--rest-only", action="store_true")
-    parser.add_argument("--limit", type=int, default=0)
-    parser.add_argument("--batch", type=int, default=25)
-    parser.add_argument("--refresh-days", type=int, default=2)
+    parser.add_argument("--limit", type=int, default=0, help="how many candidates to read this run")
+    parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--max-seconds", type=int, default=0, help="soft wall-clock stop, in seconds")
+    parser.add_argument("--refresh-days", type=int, default=2)
+    parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
 
     candidates = load_json(CANDIDATES, {}).get("repositories", {})
@@ -211,109 +145,91 @@ def main() -> int:
 
     started = time.time()
     fresh_cutoff = time.strftime("%Y-%m-%d", time.gmtime(time.time() - args.refresh_days * 86400))
+    today = time.strftime("%Y-%m-%d", time.gmtime())
 
     todo = []
     for full, meta in candidates.items():
         known = entries.get(full)
-        if known and known.get("p") and str(known.get("at", "")) >= fresh_cutoff:
+        if known and str(known.get("at", "")) >= fresh_cutoff:
             continue
         todo.append((full, meta))
-    todo.sort(key=lambda item: item[0])
+    # Popular projects first: they are the ones whose cards need real metadata and
+    # the only realistic source of iOS and Windows installers.
+    todo.sort(key=lambda item: (0 if "github" in ((item[1] or {}).get("src") or []) else 1, item[0]))
     if args.limit:
         todo = todo[: args.limit]
     print(f"candidates={len(candidates)} need-refresh={len(todo)}", flush=True)
 
+    def work(item):
+        full, meta = item
+        try:
+            tag, date, names = read_latest_release(full)
+        except urllib.error.HTTPError as err:
+            return full, meta, None, f"HTTP {err.code}"
+        except Exception as err:  # noqa: BLE001
+            return full, meta, None, str(err)[:60]
+        return full, meta, (tag, date, names), None
+
     added = 0
     skipped = 0
-    used = 0
-    today = time.strftime("%Y-%m-%d", time.gmtime())
+    failed = 0
+    done = 0
 
-    def record(full, entry, meta):
-        nonlocal added, skipped
+    def commit_result(result):
+        nonlocal added, skipped, failed, done
+        full, meta, payload, error = result
+        done += 1
+        if error:
+            failed += 1
+            if args.verbose and failed <= 10:
+                print(f"  fail {full}: {error}", flush=True)
+            return
+        tag, date, names = payload
+        platforms = platforms_from_assets(names)
+        entry = {}
+        for key in ("s", "f", "l", "u", "c", "d", "k"):
+            if isinstance(meta, dict) and key in meta:
+                entry[key] = meta[key]
         declared = (meta or {}).get("p") or []
-        source = "+".join((meta or {}).get("src") or [])
-        if not entry or not entry.get("p"):
-            # No installer in the newest stable releases. Keep the catalog's own word for
-            # it — a published cask still proves a macOS installer — and keep whatever
-            # metadata the lookup returned, so the card still has stars and a description.
-            if declared:
-                merged = dict(entry or {})
-                merged["p"] = declared
-                merged["at"] = today
-                merged["src"] = "catalog" + (f"+{source}" if source else "")
-                entries[full] = merged
-                added += 1
-            else:
-                entries.pop(full, None)
-                skipped += 1
+        src = (meta or {}).get("src") or []
+        source = "+".join(src) if isinstance(src, list) else str(src)
+        if platforms:
+            entry["p"] = platforms
+            entry["src"] = "releases" + (f"+{source}" if source else "")
+        elif declared:
+            # A published cask still proves a macOS installer even when the project
+            # ships no GitHub release of its own.
+            entry["p"] = declared
+            entry["src"] = "catalog" + (f"+{source}" if source else "")
+        else:
+            entries.pop(full, None)
+            skipped += 1
             return
         entry["at"] = today
-        entry["src"] = "releases" + (f"+{source}" if declared and source else "")
+        if tag:
+            entry["t"] = tag
+        if date:
+            entry["a"] = date
         entries[full] = entry
         added += 1
 
-    if not args.rest_only and args.token:
-        for offset in range(0, len(todo), args.batch):
-            if used >= args.budget:
-                print(f"budget reached at {used} points", flush=True)
-                break
+    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        for result in pool.map(work, todo):
+            commit_result(result)
+            if args.verbose and done % 25 == 0:
+                print(f"  ... {done}/{len(todo)} added={added} skipped={skipped}", flush=True)
             if args.max_seconds and time.time() - started > args.max_seconds:
-                print(f"time budget reached at {time.time() - started:.0f}s", flush=True)
+                print("time budget reached, stopping", flush=True)
                 break
-            chunk = todo[offset : offset + args.batch]
-            try:
-                payload, remaining = graphql_batch([full for full, _ in chunk], args.token)
-            except urllib.error.HTTPError as err:
-                print(f"graphql HTTP {err.code}: {err.read()[:200]!r}", flush=True)
-                break
-            except Exception as err:  # noqa: BLE001
-                print(f"graphql error: {err}", flush=True)
-                break
-            if remaining is not None:
-                try:
-                    left = int(remaining)
-                except ValueError:
-                    left = None
-                if left is not None:
-                    used = max(used, args.budget - left) if left < args.budget else used
-                    if left < 200:
-                        print(f"quota low ({left}), stopping", flush=True)
-                        break
-            data = (payload.get("data") or {})
-            for position, (full, meta) in enumerate(chunk):
-                node = data.get(f"r{position}")
-                record(full, entry_from_graphql(node), meta)
-            if offset % (args.batch * 8) == 0:
-                print(f"  ... {offset + len(chunk)}/{len(todo)} used~{used}", flush=True)
+            if done % 500 == 0:
                 save(index, entries)
-            time.sleep(0.4)
-    else:
-        for full, meta in todo:
-            try:
-                repo_json, _ = request(f"{API}/repos/{full}", args.token)
-                releases, _ = request(f"{API}/repos/{full}/releases?per_page=3", args.token)
-            except urllib.error.HTTPError as err:
-                if err.code in (403, 429):
-                    print(f"rate limited at {full}; stopping", flush=True)
-                    break
-                record(full, None, meta)
-                continue
-            except Exception:  # noqa: BLE001
-                continue
-            record(full, entry_from_rest(repo_json, releases), meta)
-            time.sleep(0.7)
 
     save(index, entries)
-    print(f"entries={len(entries)} updated={added} no-installer={skipped} elapsed={time.time() - started:.0f}s")
+    print(
+        f"entries={len(entries)} added={added} no-installer={skipped} failed={failed} "
+        f"elapsed={time.time() - started:.0f}s"
+    )
     return 0
-
-
-def save(index, entries):
-    index["v"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    index["n"] = len(entries)
-    index["r"] = dict(sorted(entries.items()))
-    with open(INDEX, "w", encoding="utf-8") as handle:
-        json.dump(index, handle, ensure_ascii=False, separators=(",", ":"))
 
 
 if __name__ == "__main__":
