@@ -2,12 +2,15 @@ name: platform index
 
 on:
   schedule:
-    - cron: "17 19 * * *"
+    # Hourly instead of daily: a GITHUB_TOKEN allows roughly 1000 GraphQL points an
+    # hour and one point covers one repository, so the 9k catalog fills up over a
+    # couple of days. After that the 2-day refresh window keeps it current.
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       budget:
         description: "GraphQL points to spend this run"
-        default: "900"
+        default: "950"
   push:
     branches: [main]
     paths:
@@ -24,7 +27,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,8 +38,8 @@ jobs:
       - name: Confirm installers from releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BUDGET: ${{ github.event.inputs.budget || '900' }}
-        run: python tools/enrich_releases.py --token "$GITHUB_TOKEN" --budget "$BUDGET"
+          BUDGET: ${{ github.event.inputs.budget || '950' }}
+        run: python tools/enrich_releases.py --token "$GITHUB_TOKEN" --budget "$BUDGET" --max-seconds 900
       - name: Commit index
         run: |
           git config user.name "starscout-index"
