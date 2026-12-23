@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
-"""Build the StarScout platform candidate index from public package catalogs.
+"""Build the StarScout platform candidate index.
 
-Nothing here calls the GitHub API. Every candidate comes from a catalog that
-already knows an application ships a real installer for a platform:
+Two kinds of candidates go in:
 
-  * Homebrew Cask  (formulae.brew.sh/api/cask.json)  -> macOS
-  * F-Droid        (f-droid.org/repo/index-v1.json)  -> Android
-  * Flathub        (appstream.xml.gz)                -> Linux
+  * Catalog facts — a repository whose distributor already proves a platform:
+      Homebrew Cask -> macOS, F-Droid -> Android, Flathub -> Linux
+  * Popular projects — GitHub search for the most starred maintained
+    repositories, plus the iOS / macOS / Android / Windows / Linux topics. These
+    carry stars, a description and topics, and are the only realistic source of
+    iOS and Windows installers.
 
-Only factual fields are extracted: the repository path and which platform that
-catalog proves. No description, icon, README or binary is copied, so the output
-is a set of facts rather than a derived copy of any upstream catalog.
+Only factual fields are extracted: repository path, stars, description, topics
+and which platform a catalog proves. No binary, icon or README is copied, so the
+output stays a set of facts rather than a derived copy of an upstream catalog.
 
-A second pass (enrich_releases.py) then reads each candidate's releases to learn
-the *full* platform set, including iOS and Windows.
+A second pass (enrich_releases.py) reads each candidate's releases and proves the
+platform set from installer file names.
 
 Usage:
-    python tools/build_index.py                 # -> data/candidates.json
-    python tools/build_index.py --skip-flathub
+    python tools/build_index.py --token $GITHUB_TOKEN
+    python tools/build_index.py --skip-github --skip-flathub
 """
 
 from __future__ import annotations
@@ -29,14 +31,28 @@ import os
 import re
 import sys
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
 CASK_URL = "https://formulae.brew.sh/api/cask.json"
 FDROID_URL = "https://f-droid.org/repo/index-v1.json"
 FLATHUB_URL = "https://dl.flathub.org/repo/appstream/x86_64/appstream.xml.gz"
+SEARCH_URL = "https://api.github.com/search/repositories"
 
 UA = "StarScout-Index/1.0 (+https://github.com/sudq666/StarScout)"
+
+# Search queries: the first one is the broad "popular and alive" sweep, the rest
+# make sure each platform's topic is represented even when its projects are small.
+GITHUB_QUERIES = (
+    ("stars:>400 pushed:>2025-06-01", 10),
+    ("topic:ios stars:>60", 2),
+    ("topic:macos stars:>200", 3),
+    ("topic:android stars:>400", 3),
+    ("topic:windows stars:>200", 2),
+    ("topic:linux stars:>400", 2),
+)
 
 GH_RE = re.compile(
     r"github\.com[/:]([A-Za-z0-9][A-Za-z0-9_.-]*)/([A-Za-z0-9][A-Za-z0-9_.-]*)",
@@ -150,6 +166,54 @@ def collect_flathub() -> dict:
     return out
 
 
+def search_page(query: str, page: int, token: str):
+    url = f"{SEARCH_URL}?q={urllib.parse.quote(query)}&sort=stars&order=desc&per_page=100&page={page}"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "application/vnd.github+json",
+            **({"Authorization": f"Bearer {token}"} if token else {}),
+        },
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def collect_github(token: str) -> dict:
+    """Popular maintained repositories, with the metadata a card needs."""
+    out = {}
+    for query, pages in GITHUB_QUERIES:
+        for page in range(1, pages + 1):
+            try:
+                payload = search_page(query, page, token)
+            except urllib.error.HTTPError as err:
+                print(f"github search {err.code} on {query!r} page {page}", flush=True)
+                break
+            except Exception as err:  # noqa: BLE001
+                print(f"github search error on {query!r}: {err}", flush=True)
+                break
+            items = payload.get("items") or []
+            if not items:
+                break
+            for item in items:
+                full = item.get("full_name") or ""
+                if not full or item.get("archived") or item.get("fork"):
+                    continue
+                out[full] = {
+                    "s": int(item.get("stargazers_count") or 0),
+                    "f": int(item.get("forks_count") or 0),
+                    "l": item.get("language") or "",
+                    "u": (item.get("pushed_at") or "")[:10],
+                    "c": (item.get("created_at") or "")[:10],
+                    "d": re.sub(r"\s+", " ", str(item.get("description") or "")).strip()[:140],
+                    "k": (item.get("topics") or [])[:8],
+                }
+            print(f"  github {query!r} page {page}: {len(out)} total", flush=True)
+            time.sleep(1.2 if token else 6.0)
+    return out
+
+
 def merge(*maps) -> dict:
     merged = {}
     for source in maps:
@@ -161,9 +225,11 @@ def merge(*maps) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default=os.path.join("data", "candidates.json"))
+    parser.add_argument("--token", default=os.environ.get("GITHUB_TOKEN", ""))
     parser.add_argument("--skip-cask", action="store_true")
     parser.add_argument("--skip-fdroid", action="store_true")
     parser.add_argument("--skip-flathub", action="store_true")
+    parser.add_argument("--skip-github", action="store_true")
     args = parser.parse_args()
 
     started = time.time()
@@ -179,27 +245,46 @@ def main() -> int:
         sources["flathub"] = collect_flathub()
         print(f"flathub  : {len(sources['flathub'])} repositories", flush=True)
 
+    popular = {}
+    if not args.skip_github:
+        popular = collect_github(args.token)
+        print(f"github   : {len(popular)} repositories", flush=True)
+
     merged = merge(*sources.values())
+    # Popular repositories the catalogs never mentioned still belong in the index:
+    # enrich_releases.py is what decides whether they really ship an installer.
+    for repo in popular:
+        merged.setdefault(repo, set())
+
+    repositories = {}
+    for repo, platforms in sorted(merged.items()):
+        entry = {
+            "p": sorted(platforms),
+            "src": sorted(name for name, entries in sources.items() if repo in entries) or ["github"],
+        }
+        extra = popular.get(repo)
+        if extra:
+            entry.update(extra)
+        repositories[repo] = entry
+
     payload = {
         "builtAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "generator": "tools/build_index.py",
         "sources": {
-            name: {
-                "repositories": len(entries),
-                "catalog": {
-                    "cask": CASK_URL,
-                    "fdroid": FDROID_URL,
-                    "flathub": FLATHUB_URL,
-                }[name],
-            }
-            for name, entries in sources.items()
+            **{
+                name: {
+                    "repositories": len(entries),
+                    "catalog": {
+                        "cask": CASK_URL,
+                        "fdroid": FDROID_URL,
+                        "flathub": FLATHUB_URL,
+                    }[name],
+                }
+                for name, entries in sources.items()
+            },
+            **({"github": {"repositories": len(popular), "catalog": SEARCH_URL}} if popular else {}),
         },
-        "repositories": {
-            repo: {"p": sorted(platforms), "src": sorted(
-                name for name, entries in sources.items() if repo in entries
-            )}
-            for repo, platforms in sorted(merged.items())
-        },
+        "repositories": repositories,
     }
 
     out_path = args.out
@@ -210,10 +295,13 @@ def main() -> int:
         json.dump(payload, handle, ensure_ascii=False, separators=(",", ":"), sort_keys=False)
 
     by_platform = {}
-    for entry in payload["repositories"].values():
+    undeclared = 0
+    for entry in repositories.values():
+        if not entry["p"]:
+            undeclared += 1
         for platform in entry["p"]:
             by_platform[platform] = by_platform.get(platform, 0) + 1
-    print(f"merged   : {len(merged)} repositories -> {out_path}")
+    print(f"merged   : {len(repositories)} repositories -> {out_path} (no declared platform: {undeclared})")
     print("declared : " + ", ".join(f"{k}={v}" for k, v in sorted(by_platform.items())))
     print(f"elapsed  : {time.time() - started:.1f}s")
     return 0
