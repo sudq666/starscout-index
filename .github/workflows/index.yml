@@ -3,8 +3,8 @@ name: platform index
 on:
   schedule:
     # Hourly instead of daily: a GITHUB_TOKEN allows roughly 1000 GraphQL points an
-    # hour and one point covers one repository, so the 9k catalog fills up over a
-    # couple of days. After that the 2-day refresh window keeps it current.
+    # hour, so the catalog fills up over a couple of days and the 2-day refresh
+    # window then keeps it current.
     - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
@@ -34,7 +34,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collect catalog candidates
-        run: python tools/build_index.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/build_index.py --token "$GITHUB_TOKEN"
       - name: Confirm installers from releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
