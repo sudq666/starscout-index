@@ -1,0 +1,45 @@
+name: platform index
+
+on:
+  schedule:
+    - cron: "17 19 * * *"
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: "GraphQL points to spend this run"
+        default: "4200"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: platform-index
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect catalog candidates
+        run: python tools/build_index.py
+      - name: Confirm installers from releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUDGET: ${{ github.event.inputs.budget || '4200' }}
+        run: python tools/enrich_releases.py --token "$GITHUB_TOKEN" --budget "$BUDGET"
+      - name: Commit index
+        run: |
+          git config user.name "starscout-index"
+          git config user.email "actions@github.com"
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "index: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
