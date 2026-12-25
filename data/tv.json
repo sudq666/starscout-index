@@ -1,1603 +1,233 @@
 {
- "generated_at": "2026-12-25T14:18:13Z",
- "verified_tv": 20,
- "checked": 22,
- "candidates": 199,
+ "generated_at": "2026-12-25T14:34:28Z",
+ "verified_tv": 10,
  "rule": "release 里的 APK 用 aapt 读 manifest，必须有 LEANBACK_LAUNCHER / leanback feature / live_tv 之一",
  "items": [
   {
-   "full": "mytv-android/mytv-android",
-   "owner": "mytv-android",
-   "name": "mytv-android",
-   "desc": "Material 3 Expressive 风格的Android/Android TV IPTV播放器，内建Media3,IJKplayer和 VLC。A Material 3 Expressive style Android/Android TV IPTV player with built-in Media3, IJKplayer and VLC.",
-   "stars": 3547,
-   "updated": "2026-12-24",
-   "created": "2025-02-20",
-   "topics": [
-    "android",
-    "android-tv",
-    "app",
-    "iptv",
-    "kotlin",
-    "m3u",
-    "material-3-expressive",
-    "material-design",
-    "material3",
-    "material3expressive",
-    "player",
-    "stalker-portal",
-    "television",
-    "tv",
-    "tvbox",
-    "video-player",
-    "webview",
-    "xtream"
-   ],
-   "license": "AGPL-3.0",
-   "version": "3.0.0.252",
-   "pkg": "com.github.mytv.android",
-   "label": "电视直播",
-   "minSdk": 23,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "mytv-android-tv-3.0.0.252-arm64-v8a-sdk23-original.apk",
-    "size": 21179748,
-    "sha256": "984a18feea8b98423536a1c0aafd48403b3710ceb517b9f6655d8b539a1eab8e",
-    "tag": "V3.0.0.252"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:03Z"
-  },
-  {
-   "full": "chadyi/StudyOnTV",
-   "owner": "chadyi",
-   "name": "StudyOnTV",
-   "desc": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
-   "stars": 2042,
-   "updated": "2026-12-25",
-   "created": "2026-11-01",
-   "topics": [
-    "android",
-    "android-tv",
-    "children",
-    "digital-wellbeing",
-    "edtech",
-    "education",
-    "family",
-    "kids",
-    "learn-first",
-    "learning",
-    "learning-app",
-    "open-source",
-    "parental-controls",
-    "parenting",
-    "quiz",
-    "screen-time",
-    "screen-time-management",
-    "smart-tv",
-    "study-app",
-    "tv-box"
-   ],
-   "license": "NOASSERTION",
-   "version": "0.7.7",
-   "pkg": "com.studyontv.tv",
-   "label": "StudyOnTV",
+   "full": "MuntashirAkon/AppManager",
+   "pkg": "io.github.muntashirakon.AppManager",
+   "code": "451",
+   "ver": "4.1.1",
    "minSdk": 21,
    "abis": [
     "arm64-v8a"
    ],
-   "apk": {
-    "file": "StudyOnTV-Android-TV-EU-LocalOnly-v0.7.7.apk",
-    "size": 4545717,
-    "sha256": "cf9ced78a0e84aebe6935a069affd791b638249521da1da489aca4e8ca57d9e0",
-    "tag": "v0.7.7"
+   "label": "App Manager",
+   "size": 28270163,
+   "sha256": "2540d6d9352acd8b04d6210140630a380abb1bc46ad4745c89ad97603dee3c40",
+   "sha256_changed": false,
+   "tag": "v4.1.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
    },
+   "tag_published": "2026-09-04",
+   "checked_at": "2026-12-25T14:33:18Z"
+  },
+  {
+   "full": "zhanghai/MaterialFiles",
+   "pkg": "me.zhanghai.android.files",
+   "code": "40",
+   "ver": "1.7.5",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Material Files",
+   "size": 13747821,
+   "sha256": "f2e7f028fbddf51d7ee90ace27a1ae4b247511e12514d1def6c9e52435feac40",
+   "sha256_changed": false,
+   "tag": "v1.7.5",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-20",
+   "checked_at": "2026-12-25T14:33:18Z"
+  },
+  {
+   "full": "d4rken-org/sdmaid-se",
+   "pkg": "eu.darken.sdmse",
+   "code": "20300000",
+   "ver": "2.3.0-rc0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SD Maid SE",
+   "size": 18359855,
+   "sha256": "547dc9a0d4c03c83a7d2e62eaa8e537338858c9e76cbf69715b3ad811ddaaf39",
+   "sha256_changed": false,
+   "tag": "v2.3.0-rc0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-11",
+   "checked_at": "2026-12-25T14:33:21Z"
+  },
+  {
+   "full": "samolego/Canta",
+   "pkg": "io.github.samolego.canta",
+   "code": "227",
+   "ver": "4.1.0",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Canta",
+   "size": 5187699,
+   "sha256": "a115c2e1f069d1bf5cf451fdf05d4eeaeba66bfdf32eed9776ae4e1ff492e7ab",
+   "sha256_changed": false,
+   "tag": "v4.1.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-29",
+   "checked_at": "2026-12-25T14:33:22Z"
+  },
+  {
+   "full": "mullvad/mullvadvpn-app",
+   "pkg": "net.mullvad.mullvadvpn",
+   "code": "26149000",
+   "ver": "2026.14",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Mullvad VPN",
+   "size": 40923486,
+   "sha256": "af64644eb2562df1377c9242c56e5debe55393862b89f6aa0ab2bf95ffe658ab",
+   "sha256_changed": false,
+   "tag": "android/2026.14",
    "tv": true,
    "tv_proof": {
     "leanback_activity": false,
     "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
+    "live_tv": false
    },
-   "checked_at": "2026-12-25T14:17:05Z"
+   "tag_published": "2026-12-16",
+   "checked_at": "2026-12-25T14:33:26Z"
   },
   {
-   "full": "wingedpanther/openshelf",
-   "owner": "wingedpanther",
-   "name": "openshelf",
-   "desc": "An app store for Android TV that installs open-source TV apps from GitHub releases",
-   "stars": 1548,
-   "updated": "2026-12-24",
-   "created": "2026-11-06",
-   "topics": [
-    "android-tv",
-    "app-store",
-    "apps",
-    "fire-tv",
-    "google-tv",
-    "jetpack-compose",
-    "leanback",
-    "open-source",
-    "sideload"
-   ],
-   "license": "GPL-3.0",
-   "version": "0.17.0",
-   "pkg": "io.github.wingedpanther.openshelf",
-   "label": "Open Shelf",
+   "full": "Droid-ify/client",
+   "pkg": "com.looker.droidify",
+   "code": "780",
+   "ver": "0.7.8",
    "minSdk": 23,
    "abis": [
     "arm64-v8a"
    ],
-   "apk": {
-    "file": "OpenShelf-0.17.0.apk",
-    "size": 3241846,
-    "sha256": "6254f2e703cda29dabaf115bd592b14a1bad6a3d2d319cb22bae95d8b91b7b9b",
-    "tag": "v0.17.0"
-   },
+   "label": "Droid-ify",
+   "size": 5997579,
+   "sha256": "3e7934ff9b811c2f77794793381241095a02bac2d163bf922cb5a5a0ed25ca82",
+   "sha256_changed": false,
+   "tag": "v0.7.8",
    "tv": true,
    "tv_proof": {
     "leanback_activity": true,
     "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
+    "live_tv": false
    },
-   "checked_at": "2026-12-25T14:17:08Z"
+   "tag_published": "2026-09-12",
+   "checked_at": "2026-12-25T14:33:27Z"
   },
   {
-   "full": "ahXN00/OwnTV",
-   "owner": "ahXN00",
-   "name": "OwnTV",
-   "desc": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
-   "stars": 1053,
-   "updated": "2026-12-25",
-   "created": "2026-06-11",
-   "topics": [
-    "android",
-    "android-tv",
-    "catchup-tv",
-    "compose-for-tv",
-    "epg",
-    "exoplayer",
-    "iptv",
-    "iptv-player",
-    "jetpack-compose",
-    "kotlin",
-    "leanback",
-    "m3u",
-    "media3",
-    "mpv",
-    "open-source",
-    "stalker-portal",
-    "xmltv",
-    "xtream",
-    "xtream-codes"
-   ],
-   "license": "GPL-3.0",
-   "version": "5.2.3",
-   "pkg": "tv.own.owntv",
-   "label": "OwnTV",
-   "minSdk": 26,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "OwnTV-v5.2.3.apk",
-    "size": 62767924,
-    "sha256": "1e62c27a751951f8d01b0507a1eed91623479c4b9b994a99e01dffcbb3025f17",
-    "tag": "v5.2.3"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:12Z"
-  },
-  {
-   "full": "S0und/S0undTV",
-   "owner": "S0und",
-   "name": "S0undTV",
-   "desc": "An alternative app to watch the Twitch streaming service for Android TV devices",
-   "stars": 889,
-   "updated": "2026-12-05",
-   "created": "2021-01-19",
-   "topics": [
-    "androidtv",
-    "streaming",
-    "twitch"
-   ],
-   "license": "",
-   "version": "beta_146",
-   "pkg": "com.s0und.s0undtv",
-   "label": "Sound TV",
+   "full": "22pumba22/BlocksTV",
+   "pkg": "com.alexcantini.blockstv",
+   "code": "15",
+   "ver": "1.1.1",
    "minSdk": 23,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "beta_146.apk",
-    "size": 12545179,
-    "sha256": "8b35320030912a20a2c8e18e762b5d7e71ce98031f3e06162a70e17710b4a1a4",
-    "tag": "beta"
-   },
+   "abis": [],
+   "label": "BlocksTV",
+   "size": 1738136,
+   "sha256": "2015264eb686a32f251912ba56fb1d8fe58695743ca6a4f5cb95385063759919",
+   "sha256_changed": false,
+   "tag": "v1.1.1",
    "tv": true,
    "tv_proof": {
     "leanback_activity": true,
     "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
+    "live_tv": false
    },
-   "checked_at": "2026-12-25T14:17:37Z"
+   "tag_published": "2026-12-14",
+   "checked_at": "2026-12-25T14:33:45Z"
   },
   {
-   "full": "yangxiaoge/tvbox_cust",
-   "owner": "yangxiaoge",
-   "name": "tvbox_cust",
-   "desc": "仅自用，有问题概不负责⚠️📢",
-   "stars": 670,
-   "updated": "2026-12-25",
-   "created": "2024-03-12",
-   "topics": [
-    "android-tv",
-    "tvbox",
-    "yingshi"
-   ],
-   "license": "",
-   "version": "1.0.0",
-   "pkg": "com.github.tvbox.osc.jun",
-   "label": "TVBox",
-   "minSdk": 21,
+   "full": "AbhinavXT/debforge",
+   "pkg": "com.abhinavxt.debforge",
+   "code": "13000",
+   "ver": "1.30.0",
+   "minSdk": 30,
    "abis": [
     "arm64-v8a"
    ],
-   "apk": {
-    "file": "q215613905-TVBoxOS-main-TVBox_release-java.apk",
-    "size": 33130062,
-    "sha256": "cf41cfceaa7cffa7c431a04f0b826678bc91204659f1d53ace7e434505c1fd99",
-    "tag": "q215613905_TVBoxOS_main_20261111-1518"
-   },
+   "label": "DebForge",
+   "size": 19488953,
+   "sha256": "4338721f59033fc73efc146ab20c1771c546e481865caf450e607d1b03e577dc",
+   "sha256_changed": false,
+   "tag": "v1.30.0",
    "tv": true,
    "tv_proof": {
     "leanback_activity": true,
     "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
+    "live_tv": false
    },
-   "checked_at": "2026-12-25T14:17:16Z"
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-25T14:34:14Z"
   },
   {
-   "full": "kbykb/CupO-X",
-   "owner": "kbykb",
-   "name": "CupO-X",
-   "desc": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
-   "stars": 471,
-   "updated": "2026-12-24",
-   "created": "2026-12-03",
-   "topics": [
-    "android-tv",
-    "cinema",
-    "flutter",
-    "ios",
-    "macos",
-    "media-kit",
-    "mpv",
-    "windows"
-   ],
-   "license": "MIT",
-   "version": "1.0.34",
-   "pkg": "com.cupo.x",
-   "label": "CupO-X",
+   "full": "AcideFluorhydrique/v2rayNG",
+   "pkg": "io.github.acidefluorhydrique.v2rayng",
+   "code": "5076800",
+   "ver": "2.4.8",
    "minSdk": 24,
    "abis": [
     "arm64-v8a"
    ],
-   "apk": {
-    "file": "CupO-X-v1.0.34-android-arm64_v8a.apk",
-    "size": 36067849,
-    "sha256": "5598ba9cb8f74fd87643f22166c834c759c1d6f410eb3686f906db4a6f28e317",
-    "tag": "v1.0.34"
-   },
+   "label": "Forkray",
+   "size": 64242032,
+   "sha256": "70b7f751a5a562c1cb053340e623100ee26fde19418d482e9114e27e6933dd90",
+   "sha256_changed": false,
+   "tag": "v2.4.8",
    "tv": true,
    "tv_proof": {
     "leanback_activity": true,
     "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
+    "live_tv": false
    },
-   "checked_at": "2026-12-25T14:17:20Z"
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-25T14:34:18Z"
   },
   {
-   "full": "Knikt/APL-TV",
-   "owner": "Knikt",
-   "name": "APL-TV",
-   "desc": "An Apple TV style player for your own playlists (M3U, Xtream, Stalker), Plex, Jellyfin, Emby and Stremio addons. On Samsung, LG, Android TV, Fire TV, iPhone, iPad, Android, Windows, Mac, Linux and Steam Deck.",
-   "stars": 312,
-   "updated": "2026-12-24",
-   "created": "2026-11-06",
-   "topics": [
-    "android-tv",
-    "apple-tv",
-    "epg",
-    "fire-tv",
-    "google-tv",
-    "ios",
-    "ipad",
-    "iptv",
-    "iptv-player",
-    "lg-webos",
-    "linux",
-    "m3u",
-    "macos",
-    "samsung-tv",
-    "smart-tv",
-    "steam-deck",
-    "tizen",
-    "windows",
-    "xmltv",
-    "xtream"
-   ],
-   "license": "NOASSERTION",
-   "version": "2.5.9",
-   "pkg": "com.knikt.apltv",
-   "label": "APL TV",
+   "full": "Aefyr/SAI",
+   "pkg": "com.aefyr.sai",
+   "code": "60",
+   "ver": "4.5",
    "minSdk": 21,
    "abis": [],
-   "apk": {
-    "file": "apl-tv-android.apk",
-    "size": 10601810,
-    "sha256": "ed612a08786cbbaa2e7bb7f7df0cf5303d995499e82387fef442019d0f175a64",
-    "tag": "v2.5.9"
-   },
+   "label": "SAI",
+   "size": 5130176,
+   "sha256": "632ce65cc6cde1fb5704375b18bccffd0bfa4d476385375ab8088bc21f5f8f11",
+   "sha256_changed": false,
+   "tag": "4.5",
    "tv": true,
    "tv_proof": {
     "leanback_activity": true,
     "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
+    "live_tv": false
    },
-   "checked_at": "2026-12-25T14:17:25Z"
-  },
-  {
-   "full": "damontecres/StashAppAndroidTV",
-   "owner": "damontecres",
-   "name": "StashAppAndroidTV",
-   "desc": "Android/Fire TV App for Stash",
-   "stars": 309,
-   "updated": "2026-12-12",
-   "created": "2023-12-25",
-   "topics": [
-    "android",
-    "android-tv",
-    "fire-tv",
-    "media"
-   ],
-   "license": "AGPL-3.0",
-   "version": "0.9.1-0-g962a09ca",
-   "pkg": "com.github.damontecres.stashapp",
-   "label": "StashAppAndroidTV",
-   "minSdk": 23,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "StashAppAndroidTV-arm64-v8a.apk",
-    "size": 57620399,
-    "sha256": "f8e96a3cc0d1588aa706a893b48f8d0cb3e04a332d3cdc00aa050596c2cbc0ab",
-    "tag": "v0.9.1"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:28Z"
-  },
-  {
-   "full": "tshi-dev/UrTV",
-   "owner": "tshi-dev",
-   "name": "UrTV",
-   "desc": "Arabic home screen and screensaver for Android TV / Google TV: prayer times, Quran, matches. Sets itself up from the TV. واجهة عربية وشاشة توقف لتلفزيونات أندرويد، تجهّز نفسها من التلفزيون نفسه.",
-   "stars": 283,
-   "updated": "2026-12-25",
-   "created": "2026-10-19",
-   "topics": [
-    "adhan",
-    "ai-agents",
-    "android-tv",
-    "android-tv-launcher",
-    "arabic",
-    "debloat",
-    "google-tv",
-    "islamic",
-    "launcher",
-    "leanback",
-    "prayer-times",
-    "quran",
-    "saudi-arabia",
-    "screensaver"
-   ],
-   "license": "MIT",
-   "version": "4.3.8",
-   "pkg": "sa.urtv.home",
-   "label": "تلفزيونك",
-   "minSdk": 26,
-   "abis": [],
-   "apk": {
-    "file": "urtv-home.apk",
-    "size": 6935332,
-    "sha256": "0ed8f2abd64fdbeac882aefeb160077fe0dbefaa034c2ab2232d3c9be30c654b",
-    "tag": "apk-latest"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:30Z"
-  },
-  {
-   "full": "ryslavy/matcher",
-   "owner": "ryslavy",
-   "name": "matcher",
-   "desc": "Liquid Glass Android TV / Google TV launcher, 9 localized modular add-ons, seasonal themes & automated ADB setup (built on CleanYourTV)",
-   "stars": 275,
-   "updated": "2026-12-25",
-   "created": "2026-11-25",
-   "topics": [
-    "ad-free",
-    "adb",
-    "agsl",
-    "android-tv",
-    "android-tv-launcher",
-    "apple-tv",
-    "bloatware-removal",
-    "cleanyourtv",
-    "debloat",
-    "glassmorphism",
-    "google-tv",
-    "home-assistant",
-    "launcher",
-    "liquid-glass",
-    "privacy",
-    "remote-control",
-    "screensaver",
-    "smart-tv",
-    "tvos",
-    "xiaomi"
-   ],
-   "license": "NOASSERTION",
-   "version": "1.3.6",
-   "pkg": "com.gathin.btconnect",
-   "label": "Bluetooth Connect",
-   "minSdk": 26,
-   "abis": [],
-   "apk": {
-    "file": "matcher-addon-bluetooth-connect-v1.3.6.apk",
-    "size": 107311,
-    "sha256": "c7011f7546846785e6448693dd7416ac2a1bd351a96216a441a30dfa0c48c081",
-    "tag": "v1.3.6"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:31Z"
-  },
-  {
-   "full": "DaoeZ/notflix",
-   "owner": "DaoeZ",
-   "name": "notflix",
-   "desc": "Cinematic, remote-first interface for Android TV built on NuvioTV · Interfaz para Android TV sobre NuvioTV. GPL-3.0",
-   "stars": 260,
-   "updated": "2026-12-23",
-   "created": "2026-11-11",
-   "topics": [
-    "android-tv",
-    "jetpack-compose",
-    "kotlin",
-    "nuvio",
-    "tv-app"
-   ],
-   "license": "GPL-3.0",
-   "version": "1.0.10",
-   "pkg": "com.notflix.tv",
-   "label": "NotFlix",
-   "minSdk": 24,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "Notflix-arm64-v8a.apk",
-    "size": 70294040,
-    "sha256": "01bcfe91f6c85f67e98a17591d5bd6eb74d270f680c0c5ad6f1674b8dbdbfd26",
-    "tag": "1.0.10"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:34Z"
-  },
-  {
-   "full": "fk0u/once-home",
-   "owner": "fk0u",
-   "name": "once-home",
-   "desc": "ONCE (One Calm Experience): free, open-source Android TV launcher & live TV app for Android TV, phones, macOS, Windows and Linux. No ads, no account. Formerly Tahoe TV.",
-   "stars": 234,
-   "updated": "2026-12-25",
-   "created": "2026-10-23",
-   "topics": [
-    "adb",
-    "android-tv",
-    "android-tv-launcher",
-    "compose-multiplatform",
-    "debloat",
-    "dvr",
-    "epg",
-    "exoplayer",
-    "google-tv",
-    "indonesia",
-    "iptv",
-    "jetpack-compose",
-    "kotlin",
-    "launcher",
-    "liquid-glass",
-    "live-tv",
-    "macos-tahoe",
-    "media3",
-    "mi-tv-stick",
-    "tvos"
-   ],
-   "license": "GPL-3.0",
-   "version": "4.0.9",
-   "pkg": "tech.kousozo.once.home",
-   "label": "ONCE Home",
-   "minSdk": 23,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "ONCE-Android-TV.apk",
-    "size": 12814988,
-    "sha256": "69a87b2f56478a47812babd14592ab90aa5d1e6bf64e1428322db8837c4e91a9",
-    "tag": "v4.0.9"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:53Z"
-  },
-  {
-   "full": "gg-shub/anikentv",
-   "owner": "gg-shub",
-   "name": "anikentv",
-   "desc": "Stream anime on your Android TV",
-   "stars": 159,
-   "updated": "2026-10-19",
-   "created": "2026-07-14",
-   "topics": [
-    "androidtv",
-    "anime",
-    "animeapp",
-    "animetv"
-   ],
-   "license": "",
-   "version": "1.2.5",
-   "pkg": "com.shubh.anililitv",
-   "label": "AnikenTV",
-   "minSdk": 22,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "AnikenTV.apk",
-    "size": 14642146,
-    "sha256": "9f3b42135445c8299c711f7af32045c28b4e1788b82efca5442e04df36a36705",
-    "tag": "release"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:41Z"
-  },
-  {
-   "full": "aldrinzigmundv/digilogtv",
-   "owner": "aldrinzigmundv",
-   "name": "digilogtv",
-   "desc": "A free and open-source TV news app, inspired by Linux Mint's Hypnotix.",
-   "stars": 143,
-   "updated": "2026-03-29",
-   "created": "2023-09-01",
-   "topics": [
-    "android-tv",
-    "app",
-    "flutter",
-    "foss",
-    "google-tv",
-    "iptv",
-    "news",
-    "streaming"
-   ],
-   "license": "AGPL-3.0",
-   "version": "3.0.0",
-   "pkg": "io.github.aldrinzigmundv.digilogtv",
-   "label": "Digilog TV",
-   "minSdk": 21,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "app-release.apk",
-    "size": 23351430,
-    "sha256": "22abadc15c65765a8f081f3ad9d794e410da79e45492b0a1b17d34e71858b500",
-    "tag": "v3.0.0"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:56Z"
-  },
-  {
-   "full": "0xRampey/material-tv-launcher",
-   "owner": "0xRampey",
-   "name": "material-tv-launcher",
-   "desc": "A light Material 3 launcher for Android TV and Google TV. Your most-used apps, fully local, frame-locked animations.",
-   "stars": 93,
-   "updated": "2026-12-11",
-   "created": "2026-10-18",
-   "topics": [
-    "android-tv",
-    "google-tv",
-    "launcher",
-    "material-design",
-    "material-you"
-   ],
-   "license": "Apache-2.0",
-   "version": "0.1.5",
-   "pkg": "com.rampey.materialtv",
-   "label": "Material TV Launcher",
-   "minSdk": 31,
-   "abis": [
-    "armeabi-v7a"
-   ],
-   "apk": {
-    "file": "material-tv-launcher.apk",
-    "size": 13809769,
-    "sha256": "4808c2acf6a6f6eb496f2cd1143f5bcda5106bedbfe08b33d08c94a2f174984e",
-    "tag": "v0.1.5"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:59Z"
-  },
-  {
-   "full": "timoknapp/sound-on-fire",
-   "owner": "timoknapp",
-   "name": "sound-on-fire",
-   "desc": "🔊☁️ 🔥📺 A Flutter based SoundCloud App for your Fire TV",
-   "stars": 88,
-   "updated": "2026-10-20",
-   "created": "2020-02-26",
-   "topics": [
-    "android-tv",
-    "fire-tv",
-    "firetv",
-    "flutter",
-    "hacktoberfest",
-    "music",
-    "soundcloud"
-   ],
-   "license": "NOASSERTION",
-   "version": "1.3.10",
-   "pkg": "com.example.sound_on_fire",
-   "label": "SoundOnFire",
-   "minSdk": 23,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "SoundOnFire-latest.apk",
-    "size": 46650484,
-    "sha256": "6fc5236698e3c6db444ba68eb670050758a4aff77e767c56dcfee1524eb263a3",
-    "tag": "latest"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:18:10Z"
-  },
-  {
-   "full": "Seagey/guest-tv",
-   "owner": "Seagey",
-   "name": "guest-tv",
-   "desc": "The agentic guest TV: a welcome screen for guests on your TV, a Guest remote on their phone with a locked-down AI agent, aircon and lights per room, and table booking. Built with Claude.",
-   "stars": 43,
-   "updated": "2026-11-14",
-   "created": "2026-11-02",
-   "topics": [
-    "airbnb",
-    "android-tv",
-    "claude",
-    "google-tv",
-    "home-assistant",
-    "smart-home"
-   ],
-   "license": "MIT",
-   "version": "1.0",
-   "pkg": "app.guesttv.home",
-   "label": "Guest TV",
-   "minSdk": 23,
-   "abis": [],
-   "apk": {
-    "file": "guest-tv.apk",
-    "size": 97107,
-    "sha256": "6a2c81a8b0836122542edc93b7f68885e01222715a59592b2c3968c0ab0b7dc1",
-    "tag": "v0.1.0"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:18:05Z"
-  },
-  {
-   "full": "LuckyWDGS/YingShiCang",
-   "owner": "LuckyWDGS",
-   "name": "YingShiCang",
-   "desc": "影视仓：为电视和电视盒子遥控器设计的 Android 影视播放器，兼容 TVBox 配置，支持点播、直播、弹幕、网盘、DLNA 投屏。Android TV / TV box media player.",
-   "stars": 33,
-   "updated": "2026-12-25",
-   "created": "2026-09-20",
-   "topics": [
-    "android",
-    "android-tv",
-    "catvod",
-    "danmaku",
-    "dlna",
-    "exoplayer",
-    "fongmi",
-    "iptv",
-    "leanback",
-    "live-tv",
-    "media-player",
-    "media3",
-    "mpv",
-    "tv-box",
-    "tvbox",
-    "video-player",
-    "yingshicang"
-   ],
-   "license": "GPL-3.0",
-   "version": "3.8.1",
-   "pkg": "com.yingshicang.player",
-   "label": "影视仓+",
-   "minSdk": 24,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "YingShiCang-3.8.1-tv-arm64-v8a.apk",
-    "size": 52180994,
-    "sha256": "23b2dbb11456e6d809bae1c36a916641dde27f327477da0da01ae5ec77b7a3e5",
-    "tag": "v3.8.1"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:17:52Z"
-  },
-  {
-   "full": "Luch-stream/luch-android",
-   "owner": "Luch-stream",
-   "name": "luch-android",
-   "desc": "Luch for Android: the receiver for Android TV, Google TV and projectors, and screen and gallery casting from a phone, with game-streaming latency",
-   "stars": 32,
-   "updated": "2026-12-22",
-   "created": "2026-11-20",
-   "topics": [
-    "airplay",
-    "android",
-    "android-tv",
-    "casting",
-    "chromecast",
-    "dlna",
-    "google-cast",
-    "google-tv",
-    "low-latency",
-    "projector",
-    "receiver",
-    "screen-mirroring"
-   ],
-   "license": "GPL-3.0",
-   "version": "0.8.1",
-   "pkg": "ru.toxblh.luch",
-   "label": "Luch",
-   "minSdk": 21,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "apk": {
-    "file": "luch-release.apk",
-    "size": 8424432,
-    "sha256": "78eb7729c8a939085557f585e929d59114d809d893823eba1d5f9baee51bd273",
-    "tag": "v0.8.1"
-   },
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false,
-    "no_touch": false
-   },
-   "checked_at": "2026-12-25T14:18:08Z"
-  }
- ],
- "rejected": [
-  {
-   "full": "Gathin23/cleanyourtv",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "yuliskov/SmartTube",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "youhunwl/TVAPP",
-   "why": "no-release"
-  },
-  {
-   "full": "simbasjungles/free-my-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "jellyfin/jellyfin-androidtv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "VonChange/utao",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "biolend83/tubehaus",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "damontecres/Wholphin",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "GhostenEditor/Ghosten-Player",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "software-mansion/argent",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "udhaykumarbala/cleanyourtv-app",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "humblemuzzu/dumbtv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Seagey/couch-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "GeorgeXie2333/usque-app",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "1hakr/AnExplorer",
-   "why": "no-release"
-  },
-  {
-   "full": "Null9797/halo-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "flexn-io/renative",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "zzyoxml/md3Music",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "tonyofrancis/Fetch",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "7788dev/PandaTv",
-   "why": "not-leanback",
-   "pkg": "app.panda.mobile"
-  },
-  {
-   "full": "Elaine-Lynn/GenTV",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "vitalets/awesome-smart-tv",
-   "why": "no-release"
-  },
-  {
-   "full": "sdex/ActivityManager",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "android/tv-samples",
-   "why": "no-release"
-  },
-  {
-   "full": "oxyroid/M3UAndroid",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "theothernt/AerialViews",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "knighthat/Kreate",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "PRProd/HA-Firemote",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "wingedpanther/cleanmytv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "ktv668899/maidong-ktv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "mihirgupta0900/tv-home",
-   "why": "no-release"
-  },
-  {
-   "full": "HTWMedia/HTV",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "dexterchock/101movies",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "seun-novodev/android-tv-debloat-toolkit",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "mytv-android/myMusic",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "yashoncode/meetube",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "avadhesh18/at4k",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Spyou/Zangetsu",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "varunsalian/debrify",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "Nerwyn/universal-remote-card",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "WayDroid-ATV/waydroid-androidtv-builds",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "mozarkai/optics-framework",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "MoazSalem/litefin",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "BiglySoftware/BiglyBT-Android",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "leanbitlab-org/LtvLauncher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "skydeadpeng/hongguo-android-cast",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "RamazanKara/nightjar",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "imbbbbb/bb-cast",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "AnantPlay/android",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Trooped/QuickBars",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "sunweike/VisionMPV",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "niubihu1/tvbox",
-   "why": "no-release"
-  },
-  {
-   "full": "playbridgeapp/playbridge",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "yuliskov/LeanKeyboard",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "virresh/matvt",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "MartinStyk/apk-analyzer",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "kaosZL/ZL_Musicos",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "mclhm8182/tvhome-zh",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "cliuff/boundo",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Pilipala9919/MarcoTV",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "BeatsAD/quiet-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "ZxxXinI/tvbox",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "screentinker/screentinker",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "yuluoos/TVBox-tvs",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "xiazheteng8/TV-Studio",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "op7418/guizang-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "dracu-lah/TMPlayer",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "VortXTV/VortX",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "opentvproject/opentv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "notdxbi/dxbi-stremio",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "pangtugg/easytv-partner",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "wangshaojie/LibreTV-App",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "0xProbabillity/luma-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "keluokeda/Bilibili",
-   "why": "no-release"
-  },
-  {
-   "full": "JioTV-Go/jiotv_go_app",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Amitk2108/tiviate",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "pley-media-server/pley",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "TNT-Likely/xplayer",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "FershAni/VelaMirel",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "dmunozv04/iSponsorBlockTV",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "streamyfin/streamyfin",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "man15h/tellyscope",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Generator/Awesome-Android-TV-FOSS-Apps",
-   "why": "no-release"
-  },
-  {
-   "full": "react-native-tvos/react-native-tvos",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "nielsvanvelzen/tv-launcher",
-   "why": "no-release"
-  },
-  {
-   "full": "mlm-games/flicky",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Flixorui/flixor",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "bamlab/react-tv-space-navigation",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "mbakgun/midjourney-images-compose-multiplatform",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "UmairKhalid786/ComposeTv",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "halilozel1903/AndroidTVMovieParadise",
-   "why": "no-release"
-  },
-  {
-   "full": "zebrunner/mcloud",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "coveninja/cove",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "brunochanrio/DangoPlayer",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "JurajNyiri/PlexMeetsHomeAssistant",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "jmarcet/movistar-u7d",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "saieshshirodkar/Tele",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "LumoraPlayer/Lumora",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "zebrunner/carina-demo",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "JohnWayneeee/cleantv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "kiduyu-klaus/KiduyuTv_final",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "DanielAraldi/react-native-blur-view",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "traf666/fixer-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "megarohas/apple-music-android-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Bansify/browser",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "al3nkboot/mi5g-tv",
-   "why": "not-leanback",
-   "pkg": "com.midroid.mi5gtv"
-  },
-  {
-   "full": "sebschaef/Papaya",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "michaeldvinci/swiftshelf-androidtv",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "SudipMHX/kufa-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "CxWatcher/SmartTVKick",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "jakepurple13/OtakuWorld",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "iptvorganization/TV-AutoBuild",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "rubensousa/DpadRecyclerView",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "yashoncode/meetube-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "NareshJagriya/tv-town-launcher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "lizi94/watch-tv",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "prat3ik/iMirror",
-   "why": "no-release"
-  },
-  {
-   "full": "Darkvinx88/TvLauncher",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "daig0rian/epcltvapp",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "81199000/GuoDuo-TV",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "visorcraft/Sinema",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "SrkianFardin25/Spider-Tv-Launcher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "HatriGt/flix-launcher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "kbykb/CupO",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "mohamedlalah/SecretoTVLauncher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "mazer666/PhairPlay",
-   "why": "no-release"
-  },
-  {
-   "full": "Jaqennn/LiteCast",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "chadMueller/Nostalgex",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "jolan94/tidytv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "HoangTran0410/tv-remote",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "mohammadmrh12/glassio",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "weenas/castbay",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "AbhishekKaisar/glassos-tv",
-   "why": "no-release"
-  },
-  {
-   "full": "Gingerbreadfork/lounge",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "vantaflow/ultra-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "trbrnt/Veil",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "KC900/vesper-home",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "NyanTV/NyanTV",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Avithegod2010/TV-Tools",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "rfmarcos/sofadrop",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "spacesarmat/omp",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "yogeshpaliyal/skiff",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "pphothidaen/homeshield",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "CVasilakis/luncher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Rod292/3d-home-tv-os",
-   "why": "no-release"
-  },
-  {
-   "full": "Tilkmilk/vibe-mote",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "pabragin/moonlight-tcl",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "siumiu1968/AulamaAnime_TV",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "theboringhumane/theboringtv-lgwebos",
-   "why": "no-release"
-  },
-  {
-   "full": "vgscity/vgs-cleantv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "JObersi10/apple-music-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "1zzzzzlll/GrowQuizLauncher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "egyjs/afnon-android-tv-launcher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "feeerdihasan/something-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "kennethlo321/glass-pro-launcher",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "majedphotos/noor-tv",
-   "why": "no-release"
-  },
-  {
-   "full": "yashoncode/konnect-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "jolabs40/TVSlim",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "0xProbabillity/house-control-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "DrZacharySmith/projectivy-transparent-icons",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "tinulica/tv-home",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "MohamedNofal/stickman",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Jeeesuuus/lumasync-hue-tcl-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "iwinties/herald",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "swensi17/skmate-iptv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "lvcabral/carabiner",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "dyascj/FireFrame",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "silirim/VodMax",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "itbelikethatbruh/MKCinema",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "cascodigital/skippy-tv",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "ivantrj/firetv-glass-launcher",
-   "why": "no-release"
-  },
-  {
-   "full": "fluttercandies/dpad",
-   "why": "no-release"
-  },
-  {
-   "full": "MegaNexusMediaPlayer/MegaNexus",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "anilifecommunity/android-and-tv",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "vuoshino/Nottilo",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "Blorp-blorp/nuvio-boost",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "sreeego/tv-home-studio",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
-  },
-  {
-   "full": "shy1132/VacuumTube",
-   "why": "no-apk-asset"
-  },
-  {
-   "full": "Kola96/BLive",
-   "why": "apk-error: HTTP Error 429: Too Many Requests"
+   "tag_published": "2021-02-25",
+   "checked_at": "2026-12-25T14:34:23Z"
   }
  ]
 }

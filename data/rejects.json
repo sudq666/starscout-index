@@ -1,0 +1,278 @@
+{
+ "items": {
+  "rustdesk/rustdesk": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "immich-app/immich": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "godotengine/godot": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "localsend/localsend": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "concord-net/FlClash": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "2dust/v2rayNG": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "termux/termux-app": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "topjohnwu/Magisk": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "bannedbook/fanqiang": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "laurent22/joplin": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Predidit/Kazumi": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "logseq/logseq": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "SunshineStream/Sunshine": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "TeamNewPipe/NewPipe": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "SagerNet/sing-box": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "RikkaApps/Shizuku": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "yuliskov/SmartTube": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "shadowsocks/shadowsocks-android": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "JunkFood02/Seal": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "ReVanced/revanced-manager": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "Anuken/Mindustry": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "DuarteSantos8/openGym": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "komi-store/komi-store": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "ImranR98/Obtainium": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "bggRGjQaUbCoE/PiliPlus": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "xbmc/xbmc": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "CarGuo/GSYVideoPlayer": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "MetrolistGroup/Metrolist": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "organicmaps/organicmaps": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "T8RIN/ImageToolbox": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "CarGuo/gsy_github_app_flutter": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "Minireel/HGhub": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "maxrave-dev/SimpMusic": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "thunderbird/thunderbird-android": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "LawnchairLauncher/lawnchair": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "FreeRDP/FreeRDP": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "beemdevelopment/Aegis": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "Notsfsssf/pixez-flutter": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "libre-tube/LibreTube": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "ankidroid/Anki-Android": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "ZCShou/GoGoGo": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "Team-xManager/xManager": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "MorpheApp/morphe-manager": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "deniscerri/ytdlnis": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "yairm210/Unciv": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "iSoron/uhabits": {
+   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "at": "2026-12-25"
+  },
+  "AAswordman/Operit": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "bitwarden/android": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "HarlonWang/AVLoadingIndicatorView": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "OutlineFoundation/outline-apps": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "AntennaPod/AntennaPod": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "samuelclay/NewsBlur": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "0rb1ta/Brix": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "0xFireball/PluckLockEx": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "0xpr03/VocableTrainer-Android": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "20240816/TrovePass": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "20Nick/OPMT": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "2754LM/oj_helper": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "4nubhav/WhatsDeleted": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "92lleo/WhatsappWebToGo": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "APN-Pucky/ArcheryStats": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ATryder/HIIT": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Abdallah-Abdelazim/mynotes": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Acktarius/Conceal-2fa-app": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "AdguardTeam/ContentBlocker": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Adithya-Jayan/MyRepertoirApp": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "AdnanFoisal/LogicLabs": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "AdrianMiozga/GetFlow": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  }
+ },
+ "generated_at": "2026-12-25T14:34:28Z",
+ "total": 68
+}

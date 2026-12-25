@@ -1,0 +1,1749 @@
+{
+ "generated_at": "2026-12-25T14:34:28Z",
+ "items": {
+  "PurpleDoubleD/locally-uncensored": {
+   "pkg": "com.purpledoubled.locallyuncensored",
+   "code": "30108001",
+   "ver": "3.1.8",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "LU",
+   "size": 35656864,
+   "sha256": "e2f4995c9ee55cceb84979e08f68637143cd0d76080711a74b4c5674422b7907",
+   "sha256_changed": false,
+   "tag": "v3.1.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-15",
+   "checked_at": "2026-12-25T14:33:17Z"
+  },
+  "MuntashirAkon/AppManager": {
+   "pkg": "io.github.muntashirakon.AppManager",
+   "code": "451",
+   "ver": "4.1.1",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "App Manager",
+   "size": 28270163,
+   "sha256": "2540d6d9352acd8b04d6210140630a380abb1bc46ad4745c89ad97603dee3c40",
+   "sha256_changed": false,
+   "tag": "v4.1.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-04",
+   "checked_at": "2026-12-25T14:33:18Z"
+  },
+  "zhanghai/MaterialFiles": {
+   "pkg": "me.zhanghai.android.files",
+   "code": "40",
+   "ver": "1.7.5",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Material Files",
+   "size": 13747821,
+   "sha256": "f2e7f028fbddf51d7ee90ace27a1ae4b247511e12514d1def6c9e52435feac40",
+   "sha256_changed": false,
+   "tag": "v1.7.5",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-20",
+   "checked_at": "2026-12-25T14:33:18Z"
+  },
+  "AdAway/AdAway": {
+   "pkg": "org.adaway",
+   "code": "60104",
+   "ver": "6.1.4",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "AdAway",
+   "size": 13955875,
+   "sha256": "09f8e1528a53e5ffad59e57a174e90d4e10c5092bf4f6a60ab6594f046614417",
+   "sha256_changed": false,
+   "tag": "v6.1.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-10-27",
+   "checked_at": "2026-12-25T14:33:19Z"
+  },
+  "florisboard/florisboard": {
+   "pkg": "dev.patrickgold.florisboard.beta",
+   "code": "117",
+   "ver": "0.5.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "FlorisBoard Beta",
+   "size": 14753694,
+   "sha256": "a39ae28b9841e2f19a61471d83b2e7a0761206f03ac5ae8bd7d2d2a92d6eb5f1",
+   "sha256_changed": false,
+   "tag": "v0.5.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-11-28",
+   "checked_at": "2026-12-25T14:33:20Z"
+  },
+  "d4rken-org/sdmaid-se": {
+   "pkg": "eu.darken.sdmse",
+   "code": "20300000",
+   "ver": "2.3.0-rc0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SD Maid SE",
+   "size": 18359855,
+   "sha256": "547dc9a0d4c03c83a7d2e62eaa8e537338858c9e76cbf69715b3ad811ddaaf39",
+   "sha256_changed": false,
+   "tag": "v2.3.0-rc0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-11",
+   "checked_at": "2026-12-25T14:33:21Z"
+  },
+  "samolego/Canta": {
+   "pkg": "io.github.samolego.canta",
+   "code": "227",
+   "ver": "4.1.0",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Canta",
+   "size": 5187699,
+   "sha256": "a115c2e1f069d1bf5cf451fdf05d4eeaeba66bfdf32eed9776ae4e1ff492e7ab",
+   "sha256_changed": false,
+   "tag": "v4.1.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-29",
+   "checked_at": "2026-12-25T14:33:22Z"
+  },
+  "ComicSparks/pikapika": {
+   "pkg": "opensource.pic2acg",
+   "code": "2055",
+   "ver": "1.8.32",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "pic2acg",
+   "size": 40709224,
+   "sha256": "ef16b55c20c4e063b2196a949ea397d05a01c05c5ba2ee32fe65b8a496309d8c",
+   "sha256_changed": false,
+   "tag": "v1.8.32",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-25T14:33:23Z"
+  },
+  "bmax121/APatch": {
+   "pkg": "me.bmax.apatch",
+   "code": "11307",
+   "ver": "6ccd02f",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "APatch",
+   "size": 7415690,
+   "sha256": "ebe74d0c404d438bae4a3195708463ec70e9e4e54450b51a991cc9e735e57be5",
+   "sha256_changed": false,
+   "tag": "11307",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-09",
+   "checked_at": "2026-12-25T14:33:24Z"
+  },
+  "OpenSelena/libreget": {
+   "pkg": "com.openselena.libreget",
+   "code": "10001",
+   "ver": "1.0.1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "LibreGet",
+   "size": 29233911,
+   "sha256": "72c0922f2ee2466b23e79a93204d7676b9fbb34e582317c8bf3b72b8f8db2955",
+   "sha256_changed": false,
+   "tag": "v1.0.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-15",
+   "checked_at": "2026-12-25T14:33:24Z"
+  },
+  "Kunzisoft/KeePassDX": {
+   "pkg": "com.kunzisoft.keepass.free",
+   "code": "46300",
+   "ver": "4.6.3",
+   "minSdk": 19,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "KeePassDX",
+   "size": 16381366,
+   "sha256": "57910c13233b90b298aaa2b688bf266a22c2a0b7f4c5f28b379a6f9dfc4647b4",
+   "sha256_changed": false,
+   "tag": "4.6.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-25T14:33:25Z"
+  },
+  "mullvad/mullvadvpn-app": {
+   "pkg": "net.mullvad.mullvadvpn",
+   "code": "26149000",
+   "ver": "2026.14",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Mullvad VPN",
+   "size": 40923486,
+   "sha256": "af64644eb2562df1377c9242c56e5debe55393862b89f6aa0ab2bf95ffe658ab",
+   "sha256_changed": false,
+   "tag": "android/2026.14",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-16",
+   "checked_at": "2026-12-25T14:33:26Z"
+  },
+  "Droid-ify/client": {
+   "pkg": "com.looker.droidify",
+   "code": "780",
+   "ver": "0.7.8",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Droid-ify",
+   "size": 5997579,
+   "sha256": "3e7934ff9b811c2f77794793381241095a02bac2d163bf922cb5a5a0ed25ca82",
+   "sha256_changed": false,
+   "tag": "v0.7.8",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-12",
+   "checked_at": "2026-12-25T14:33:27Z"
+  },
+  "aistra0528/Hail": {
+   "pkg": "com.aistra.hail",
+   "code": "35",
+   "ver": "1.11.0",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Hail",
+   "size": 5760575,
+   "sha256": "3be0c4a210b0472198ea3b675fcbd5720fa16288dcff119557644ea947003236",
+   "sha256_changed": false,
+   "tag": "v1.11.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-26",
+   "checked_at": "2026-12-25T14:33:28Z"
+  },
+  "ReadYouApp/ReadYou": {
+   "pkg": "me.ash.reader",
+   "code": "47",
+   "ver": "0.16.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Read You",
+   "size": 11213788,
+   "sha256": "a27f6da6961f2d5cd27b515349dc71844a0d20cfacc38b5fc398152fa034ce5e",
+   "sha256_changed": false,
+   "tag": "0.16.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-03",
+   "checked_at": "2026-12-25T14:33:28Z"
+  },
+  "XayahSuSuSu/Android-DataBackup": {
+   "pkg": "com.xayah.databackup.foss",
+   "code": "3501194",
+   "ver": "2.0.12",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "DataBackup",
+   "size": 14497657,
+   "sha256": "3a7b9ab820ea33d02a84ee5403d99dc8e35c73b7c3705615bfa371c958f57b4e",
+   "sha256_changed": false,
+   "tag": "2.0.12",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-09-20",
+   "checked_at": "2026-12-25T14:33:29Z"
+  },
+  "InukaAsith/TwinDesk": {
+   "pkg": "com.twindesk.android",
+   "code": "30402",
+   "ver": "3.4.2",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "TwinDesk",
+   "size": 31190282,
+   "sha256": "d679ecca9ac974d29e170d3df434764963a100b5e7d8c9d28a27ab29e33733f7",
+   "sha256_changed": false,
+   "tag": "v3.4.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-25T14:33:30Z"
+  },
+  "00-Evan/shattered-pixel-dungeon": {
+   "pkg": "com.shatteredpixel.shatteredpixeldungeon",
+   "code": "937",
+   "ver": "4.0.4",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Shattered Pixel Dungeon",
+   "size": 30575830,
+   "sha256": "04660408c27e9bcb8d30f209d08c18d830aea172b63a382ad48647658c2e7eba",
+   "sha256_changed": false,
+   "tag": "v4.0.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-17",
+   "checked_at": "2026-12-25T14:33:31Z"
+  },
+  "czy0729/Bangumi": {
+   "pkg": "com.czy0729.bangumi",
+   "code": "3001392",
+   "ver": "8.42.4",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Bangumi",
+   "size": 34710374,
+   "sha256": "f9125a8377ae9cf17c8c3a04787531ea005eb0e4934eb055737b89bd70c6e902",
+   "sha256_changed": false,
+   "tag": "8.42.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-02",
+   "checked_at": "2026-12-25T14:33:32Z"
+  },
+  "0x44616D69616E/Datum": {
+   "pkg": "org.freemaps.datum",
+   "code": "10611",
+   "ver": "1.6.11",
+   "minSdk": 22,
+   "abis": [],
+   "label": "Datum",
+   "size": 3046430,
+   "sha256": "837758e269d6021b901c4532b33ccecd77b43dfea8fb7ec2cc76b78c97e6dd65",
+   "sha256_changed": false,
+   "tag": "v1.6.11",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-23",
+   "checked_at": "2026-12-25T14:33:33Z"
+  },
+  "0x56dev/0x56erify": {
+   "pkg": "dev.x56.verify",
+   "code": "4",
+   "ver": "0.1.3",
+   "minSdk": 26,
+   "abis": [],
+   "label": "0x56erify",
+   "size": 5910726,
+   "sha256": "1d493463e651843baba4a30e64611038f1fb3cee463684715b96e472493fdb1a",
+   "sha256_changed": false,
+   "tag": "v0.1.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-29",
+   "checked_at": "2026-12-25T14:33:33Z"
+  },
+  "0xZhangKe/Fread": {
+   "pkg": "com.zhangke.fread",
+   "code": "109015",
+   "ver": "1.10.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Fread",
+   "size": 22946140,
+   "sha256": "35a0973eb3b6a8a130c1a2d96b0db15387e33c9b6b67a078b8849e46d3c6c1bf",
+   "sha256_changed": false,
+   "tag": "1.10.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-19",
+   "checked_at": "2026-12-25T14:33:34Z"
+  },
+  "0xbad1d3a5/Kaku": {
+   "pkg": "ca.fuwafuwa.kaku",
+   "code": "66",
+   "ver": "1.3.66",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Kaku",
+   "size": 63284382,
+   "sha256": "f15f29912a7db9647063ba230699b68a930f03a086de5a116371d9a44c74e705",
+   "sha256_changed": false,
+   "tag": "v1.3.66-beta",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2019-06-30",
+   "checked_at": "2026-12-25T14:33:36Z"
+  },
+  "100nandoo/shelfdroid": {
+   "pkg": "dev.halim.shelfdroid",
+   "code": "28",
+   "ver": "0.6.4",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "ShelfDroid",
+   "size": 10911265,
+   "sha256": "f410611dc9d0ed79dc1bfed4a3eef93c677d512fb0ec169da64e754d7b593b0d",
+   "sha256_changed": false,
+   "tag": "0.6.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-11",
+   "checked_at": "2026-12-25T14:33:37Z"
+  },
+  "10miaomiao/bili-down-out": {
+   "pkg": "cn.a10miaomiao.bilidown",
+   "code": "1004",
+   "ver": "1.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "BiliDownOut",
+   "size": 18498478,
+   "sha256": "0956c3bdf636e3cb1dbf873077ac72ea4bcab1be40bdb9f167db66f8e690edbd",
+   "sha256_changed": false,
+   "tag": "v1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-10-28",
+   "checked_at": "2026-12-25T14:33:38Z"
+  },
+  "10miaomiao/bilimiao2": {
+   "pkg": "com.a10miaomiao.bilimiao",
+   "code": "125",
+   "ver": "2.5.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "bilimiao",
+   "size": 9887998,
+   "sha256": "16d149d5ce863c09801ec3214a46eab151bd2bf0a886cbaa816e1864a0dec21e",
+   "sha256_changed": false,
+   "tag": "2.5.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-25T14:33:38Z"
+  },
+  "1260er/AppStow": {
+   "pkg": "de.pritcloud.appstow",
+   "code": "16",
+   "ver": "3.0.3",
+   "minSdk": 33,
+   "abis": [],
+   "label": "AppStow",
+   "size": 2945145,
+   "sha256": "4d35588e6fd680e4fa77202b79a7ae5b3b64575dbba9d3fc5d53f271beb55dd4",
+   "sha256_changed": false,
+   "tag": "v3.0.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-15",
+   "checked_at": "2026-12-25T14:33:39Z"
+  },
+  "1260er/ScaleLauncher": {
+   "pkg": "de.pritcloud.scalelauncher",
+   "code": "10",
+   "ver": "3.3.0",
+   "minSdk": 31,
+   "abis": [],
+   "label": "ScaleLauncher",
+   "size": 14162764,
+   "sha256": "c4debc9edffa520b4cf1fdde9c2b6636fc1198f570ae410935d2c8053b6b3b67",
+   "sha256_changed": false,
+   "tag": "v3.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-16",
+   "checked_at": "2026-12-25T14:33:40Z"
+  },
+  "132ikl/liteshort-android": {
+   "pkg": "sh.ikl.liteshort",
+   "code": "5",
+   "ver": "v1.1.2",
+   "minSdk": 19,
+   "abis": [],
+   "label": "liteshort",
+   "size": 2104082,
+   "sha256": "17c0551b78eedf1e5232333cf59f357b1b5ed0cd84ed3ae6b11280d811b9598e",
+   "sha256_changed": false,
+   "tag": "v1.1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2020-12-27",
+   "checked_at": "2026-12-25T14:33:41Z"
+  },
+  "14790897/sleep-secret": {
+   "pkg": "com.sleepsecret.sleep_secret",
+   "code": "235012",
+   "ver": "2.35.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Sleep Secret",
+   "size": 28481746,
+   "sha256": "09b3b1f70dd9819eece06369187962ceb07bf46e354290a188d93d1590d53ba0",
+   "sha256_changed": false,
+   "tag": "v2.35.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-05",
+   "checked_at": "2026-12-25T14:33:42Z"
+  },
+  "20genesis14-sys/StudyBible": {
+   "pkg": "dev.studybible",
+   "code": "7061",
+   "ver": "1.1.2",
+   "minSdk": 26,
+   "abis": [
+    "armeabi-v7a"
+   ],
+   "label": "studybible",
+   "size": 55816389,
+   "sha256": "f662d8ac7cf99fa02849b8206c1553e7283c9ec91f7793195f2b93e3e16ad66d",
+   "sha256_changed": false,
+   "tag": "v1.1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-26",
+   "checked_at": "2026-12-25T14:33:44Z"
+  },
+  "22pumba22/BlocksTV": {
+   "pkg": "com.alexcantini.blockstv",
+   "code": "15",
+   "ver": "1.1.1",
+   "minSdk": 23,
+   "abis": [],
+   "label": "BlocksTV",
+   "size": 1738136,
+   "sha256": "2015264eb686a32f251912ba56fb1d8fe58695743ca6a4f5cb95385063759919",
+   "sha256_changed": false,
+   "tag": "v1.1.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-14",
+   "checked_at": "2026-12-25T14:33:45Z"
+  },
+  "23rd/Scrib": {
+   "pkg": "org.scrib.transcriber",
+   "code": "46",
+   "ver": "0.46",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Scrib",
+   "size": 14763712,
+   "sha256": "5bf9c7b8f7a805f121dd89a9dc5c0c95093427ad8b71e417d198efb6803a0eee",
+   "sha256_changed": false,
+   "tag": "v0.46",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-25T14:33:45Z"
+  },
+  "26JATIN/SecureOTP": {
+   "pkg": "com.otpextractor.secureotp",
+   "code": "5",
+   "ver": "1.0.4",
+   "minSdk": 26,
+   "abis": [],
+   "label": "SecureOTP",
+   "size": 2427956,
+   "sha256": "10aceb7e8eda162287fbff3507b5d2ce4fa75e26d7e30e58fb7032f3be291634",
+   "sha256_changed": false,
+   "tag": "1.0.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-10-09",
+   "checked_at": "2026-12-25T14:33:46Z"
+  },
+  "2Ra66it/updater-for-spotify": {
+   "pkg": "ru.ra66it.updaterforspotify",
+   "code": "21",
+   "ver": "1.38",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Updater for Spotify",
+   "size": 4629084,
+   "sha256": "f8ea95d36eb2990eb4daac2d1800ae28c103b38281926b029bbd4345bd3a3e6f",
+   "sha256_changed": false,
+   "tag": "1.38",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-07-25",
+   "checked_at": "2026-12-25T14:33:47Z"
+  },
+  "2bllw8/anemo": {
+   "pkg": "exe.bbllw8.anemo",
+   "code": "19",
+   "ver": "2.7.2",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Anemo",
+   "size": 79618,
+   "sha256": "4f5a888366e614e0a978f1d338e2a7ecff657725445b65c72990fe533bde7238",
+   "sha256_changed": false,
+   "tag": "v2.7.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-12",
+   "checked_at": "2026-12-25T14:33:48Z"
+  },
+  "39aldo39/DecSyncCC": {
+   "pkg": "org.decsync.cc",
+   "code": "35",
+   "ver": "2.2.3",
+   "minSdk": 21,
+   "abis": [],
+   "label": "DecSync CC",
+   "size": 7668672,
+   "sha256": "0134471f2f1e47e43992c3aaed841cb454ae3d806ecfb43c09919a1b87fefa87",
+   "sha256_changed": false,
+   "tag": "v2.2.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-12-30",
+   "checked_at": "2026-12-25T14:33:49Z"
+  },
+  "39aldo39/Flym-DecSync": {
+   "pkg": "org.decsync.flym",
+   "code": "46",
+   "ver": "2.7.2",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Flym DecSync",
+   "size": 4378088,
+   "sha256": "c46fde4b9febeb6993fb73eac78cbe70f6895693b0dc9bc306db2b3c3c45e6cb",
+   "sha256_changed": false,
+   "tag": "v2.7.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-12-30",
+   "checked_at": "2026-12-25T14:33:50Z"
+  },
+  "39aldo39/spaRSS-DecSync": {
+   "pkg": "org.decsync.sparss.floss",
+   "code": "99",
+   "ver": "1.17.0",
+   "minSdk": 21,
+   "abis": [],
+   "label": "spaRSS DecSync",
+   "size": 2973359,
+   "sha256": "42913d900cc12a7b2d4443724f206647be30f3c43708c3a7c0f1ffeae2e9ec65",
+   "sha256_changed": false,
+   "tag": "v1.17.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-10-28",
+   "checked_at": "2026-12-25T14:33:50Z"
+  },
+  "3zpnix/WriteOn": {
+   "pkg": "com.ezpnix.writeon",
+   "code": "9",
+   "ver": "1.8",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "WriteOn",
+   "size": 4541472,
+   "sha256": "42029e49b64a92d55531aa4f0a033c4e20c91bdaaf697309939a568216cafe95",
+   "sha256_changed": false,
+   "tag": "v1.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-09-05",
+   "checked_at": "2026-12-25T14:33:51Z"
+  },
+  "44114/android-room": {
+   "pkg": "com.chatroom.app",
+   "code": "202",
+   "ver": "2.0.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "聊天室",
+   "size": 7594513,
+   "sha256": "842144c2b745c0a1029f843d38e0f263f64bd3bf84498a697fe2805ae6e4e6ca",
+   "sha256_changed": false,
+   "tag": "v2.0.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-07",
+   "checked_at": "2026-12-25T14:33:52Z"
+  },
+  "44114/gpgapp": {
+   "pkg": "com.gpgapp",
+   "code": "200",
+   "ver": "2.0.0",
+   "minSdk": 26,
+   "abis": [],
+   "label": "GPG Key Manager",
+   "size": 4225848,
+   "sha256": "527b9361ef675ef007ca6e3f5163d24123940bf2aad5f578a0300b21f6e4a719",
+   "sha256_changed": false,
+   "tag": "v2.0.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-27",
+   "checked_at": "2026-12-25T14:33:53Z"
+  },
+  "44114/socks5": {
+   "pkg": "com.socks5",
+   "code": "303",
+   "ver": "3.0.3",
+   "minSdk": 24,
+   "abis": [],
+   "label": "Socks5 Proxy",
+   "size": 5902293,
+   "sha256": "4ea0c6089bd748215e10b160942967fa44b925deddc3cd78fc3780fd7123d1e0",
+   "sha256_changed": false,
+   "tag": "v3.0.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-28",
+   "checked_at": "2026-12-25T14:33:53Z"
+  },
+  "508-dev/soundboard": {
+   "pkg": "dev.co508.soundboard",
+   "code": "3000",
+   "ver": "0.3.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "508.dev Soundboard",
+   "size": 2252641,
+   "sha256": "7f02f941c95f4c0b47c79bcc48d0330aa7247b93072bd535add60e241b251efa",
+   "sha256_changed": false,
+   "tag": "soundboard-v0.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-17",
+   "checked_at": "2026-12-25T14:33:55Z"
+  },
+  "5seunghoon/PreviewMaker": {
+   "pkg": "com.tistory.deque.previewmaker",
+   "code": "22",
+   "ver": "1.4.2",
+   "minSdk": 23,
+   "abis": [],
+   "label": "심플 프리뷰 메이커",
+   "size": 4583034,
+   "sha256": "206fbc63ee3940f29097a42b195bd2470bca60dd157754c95edd561bccf626c5",
+   "sha256_changed": false,
+   "tag": "1.4.2-fdroid",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2020-01-05",
+   "checked_at": "2026-12-25T14:33:55Z"
+  },
+  "619dev/ppl-android": {
+   "pkg": "com.fm619.paperphonelite",
+   "code": "30108",
+   "ver": "3.1.8",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "PaperPhoneLite",
+   "size": 38696066,
+   "sha256": "d84e90d72bfc5c49be77cb0c39fab4475d81a60dade2cd81bb7e577655a589ce",
+   "sha256_changed": false,
+   "tag": "v3.1.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-25",
+   "checked_at": "2026-12-25T14:33:56Z"
+  },
+  "619dev/ppp-f-droid": {
+   "pkg": "com.fm619.paperphoneplus",
+   "code": "28005",
+   "ver": "2.8.5",
+   "minSdk": 24,
+   "abis": [],
+   "label": "PaperPhonePlus",
+   "size": 3930464,
+   "sha256": "82c2a1808db8d7551fcda2bfa082ef6864e47a00f1b9643bb11e5c66cdf747db",
+   "sha256_changed": false,
+   "tag": "v2.8.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-25T14:33:57Z"
+  },
+  "6eero/NewPass": {
+   "pkg": "com.gero.newpass",
+   "code": "13",
+   "ver": "1.2.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "NewPass",
+   "size": 19875081,
+   "sha256": "4ff9a69e6ee507152892ab4d54356c6f9cbc1a865d9a1c97f41bd9e373018665",
+   "sha256_changed": false,
+   "tag": "v1.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-06-17",
+   "checked_at": "2026-12-25T14:33:58Z"
+  },
+  "7Ds7/AODLed": {
+   "pkg": "com.binaryunit.aodled",
+   "code": "6",
+   "ver": "0.6",
+   "minSdk": 31,
+   "abis": [],
+   "label": "AODLed",
+   "size": 1989880,
+   "sha256": "bd6610f56fa3cf00fbdd4760796e763282cf53a2f0f8307c38185dc8e6cdf999",
+   "sha256_changed": false,
+   "tag": "v0.6",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-17",
+   "checked_at": "2026-12-25T14:33:59Z"
+  },
+  "7FM/GPXIT": {
+   "pkg": "dev.gpxit.app",
+   "code": "5",
+   "ver": "0.3.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "GPXIT",
+   "size": 3138406,
+   "sha256": "a44807d076fe025f0f38c978f0849e062b30fae714c99f9fcf9ac457232d75a0",
+   "sha256_changed": false,
+   "tag": "v0.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-17",
+   "checked_at": "2026-12-25T14:34:00Z"
+  },
+  "7FM/bodycheck": {
+   "pkg": "com.bodycheck",
+   "code": "2",
+   "ver": "1.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "BodyCheck",
+   "size": 2006605,
+   "sha256": "8db883a728f98d0345f97e1b0125dbc23d47a4e06e357fd5d50e5cd219952b78",
+   "sha256_changed": false,
+   "tag": "v1.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-05-11",
+   "checked_at": "2026-12-25T14:34:00Z"
+  },
+  "8VIM/8VIM": {
+   "pkg": "inc.flide.vi8",
+   "code": "170500",
+   "ver": "0.17.5",
+   "minSdk": 24,
+   "abis": [],
+   "label": "8Vim",
+   "size": 6724744,
+   "sha256": "084ed2ff2fb930c489831210114128a405f88d5ce4ad558b3bf198a6f6d26ffa",
+   "sha256_changed": false,
+   "tag": "v0.17.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-06-28",
+   "checked_at": "2026-12-25T14:34:01Z"
+  },
+  "8dmusichannels-star/terminator": {
+   "pkg": "com.terminator.app",
+   "code": "27",
+   "ver": "3.4.1",
+   "minSdk": 33,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Terminator",
+   "size": 5626293,
+   "sha256": "9739fd99ea63b5bbcdbaafd5671fff5d5bb7e3a3e5c5d9f4df93ee76353325ad",
+   "sha256_changed": false,
+   "tag": "v3.4.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-08",
+   "checked_at": "2026-12-25T14:34:02Z"
+  },
+  "8izzle/page": {
+   "pkg": "com.page.bizzle",
+   "code": "1",
+   "ver": "1.2",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Page",
+   "size": 21028,
+   "sha256": "6ecae494b167f23f17540aade60bd2221e5f0a6439df9e4fd387485d1d0c438e",
+   "sha256_changed": false,
+   "tag": "1.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-11-02",
+   "checked_at": "2026-12-25T14:34:03Z"
+  },
+  "9001/party-up": {
+   "pkg": "me.ocv.partyup_dbg",
+   "code": "10900",
+   "ver": "1.9.0",
+   "minSdk": 28,
+   "abis": [],
+   "label": "Party UP! dbg",
+   "size": 12661546,
+   "sha256": "7b4268c4691b36284e50fe9fce55c139d7d444e0aba69c9370d4d728930d352d",
+   "sha256_changed": false,
+   "tag": "v1.9.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-01-08",
+   "checked_at": "2026-12-25T14:34:04Z"
+  },
+  "99keshav99/CaptureSposed": {
+   "pkg": "com.keshav.capturesposed",
+   "code": "11",
+   "ver": "1.1.1",
+   "minSdk": 34,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "CaptureSposed",
+   "size": 1664365,
+   "sha256": "1dc87da06d838c7fe4773332a2326cc0820f449764a092373d4cb853dc03814c",
+   "sha256_changed": false,
+   "tag": "1.1.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-01",
+   "checked_at": "2026-12-25T14:34:04Z"
+  },
+  "AEFeinstein/mtg-familiar": {
+   "pkg": "com.gelakinetic.mtgfam",
+   "code": "100",
+   "ver": "3.9.17",
+   "minSdk": 23,
+   "abis": [],
+   "label": "MTG Familiar",
+   "size": 36107619,
+   "sha256": "f2875a96a014814e7f0bfe04e177766c86687f19627a81f2c582546f25c211a7",
+   "sha256_changed": false,
+   "tag": "v3.9.17",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-23",
+   "checked_at": "2026-12-25T14:34:05Z"
+  },
+  "AKS-Labs/CircleToSearch": {
+   "pkg": "com.akslabs.circletosearch",
+   "code": "82",
+   "ver": "0.6",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "CircleToSearch",
+   "size": 72565587,
+   "sha256": "3cc92f96be911b5a6630d77f6030b681c447992a3283b801fcb116c7e763e54b",
+   "sha256_changed": false,
+   "tag": "v0.6",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-03",
+   "checked_at": "2026-12-25T14:34:07Z"
+  },
+  "AKS-Labs/CloudGallery": {
+   "pkg": "com.akslabs.cloudgallery",
+   "code": "8",
+   "ver": "0.7",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Chitralaya",
+   "size": 9871192,
+   "sha256": "57d38d474f87c126cd6375c36f91c07029a91cc1d0d7ad09b76dd1b6c875fae3",
+   "sha256_changed": false,
+   "tag": "v0.7",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-13",
+   "checked_at": "2026-12-25T14:34:07Z"
+  },
+  "AKS-Labs/Tulsi": {
+   "pkg": "com.aks_labs.tulsi",
+   "code": "103",
+   "ver": "v1.1.0",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Gallery",
+   "size": 29769446,
+   "sha256": "ed34911bb60c312ad6af1838bceceedfd0f9d8bd50c3b4d730ffdbb5b6c8f82d",
+   "sha256_changed": false,
+   "tag": "v1.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-07-09",
+   "checked_at": "2026-12-25T14:34:08Z"
+  },
+  "AP-Atul/music_player_lite": {
+   "pkg": "com.atul.musicplayer",
+   "code": "18",
+   "ver": "0.18",
+   "minSdk": 23,
+   "abis": [],
+   "label": "Music Player Lite",
+   "size": 1899896,
+   "sha256": "fde61357803f2b5a01faea9c98d523505942476a072cf9cefc822f177a7988c8",
+   "sha256_changed": false,
+   "tag": "v0.18",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-25T14:34:09Z"
+  },
+  "APECSdev/sidecoin": {
+   "pkg": "app.sidecoin",
+   "code": "20261218",
+   "ver": "26.12.18",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Sidecoin",
+   "size": 20816672,
+   "sha256": "7ba135e351d2e17685b10782fc96a009591b67ee9fed7a430bb84616e6f060da",
+   "sha256_changed": false,
+   "tag": "v26.12.18",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-25T14:34:10Z"
+  },
+  "APN-Pucky/mTUO": {
+   "pkg": "de.neuwirthinformatik.alexander.mtuo",
+   "code": "32",
+   "ver": "6.5.1-r4",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "mTUO",
+   "size": 11277258,
+   "sha256": "1aa5d5c8222dbce0ea550053ab762fbc174cc2ccc5e149239ab1b4f85d44548f",
+   "sha256_changed": false,
+   "tag": "6.5.1-r4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-04-27",
+   "checked_at": "2026-12-25T14:34:11Z"
+  },
+  "AbelLykens/org.cheeserobot.btcwidget": {
+   "pkg": "org.cheeserobot.btcwidget",
+   "code": "17",
+   "ver": "5.0",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Cheese BTC Widget",
+   "size": 157075,
+   "sha256": "98ad03eb56e764fad3b22736e3f981874c2e47dde439ac8001b927d35a42e480",
+   "sha256_changed": false,
+   "tag": "v5.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-12",
+   "checked_at": "2026-12-25T14:34:12Z"
+  },
+  "Abez-B/thirukkural-daily-widget-": {
+   "pkg": "com.abezb.thirukuraldaily",
+   "code": "27",
+   "ver": "1.3.1",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Thirukural Daily",
+   "size": 13078291,
+   "sha256": "ded557234f5bfabad98311b3adf28104a7162820199db996e648aea46d4291c6",
+   "sha256_changed": false,
+   "tag": "v1.3.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-25T14:34:13Z"
+  },
+  "AbhinavXT/debforge": {
+   "pkg": "com.abhinavxt.debforge",
+   "code": "13000",
+   "ver": "1.30.0",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "DebForge",
+   "size": 19488953,
+   "sha256": "4338721f59033fc73efc146ab20c1771c546e481865caf450e607d1b03e577dc",
+   "sha256_changed": false,
+   "tag": "v1.30.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-25T14:34:14Z"
+  },
+  "Abrynos/ShoppingList": {
+   "pkg": "pl.edu.pjwstk.s999844.shoppinglist",
+   "code": "23",
+   "ver": "v1.21.0",
+   "minSdk": 25,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "ShoppingList",
+   "size": 1373886,
+   "sha256": "bb5af3cc097dc2a333f39a3e51c6602a3f9bd4534d948d6fe86e14337cd46fab",
+   "sha256_changed": false,
+   "tag": "v1.21.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-16",
+   "checked_at": "2026-12-25T14:34:14Z"
+  },
+  "Acamol/Captain-qBit": {
+   "pkg": "dev.acamol.qbit",
+   "code": "23",
+   "ver": "2.1.1",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Captain qBit",
+   "size": 8801371,
+   "sha256": "817b8b6297e4a496b48fd646cc91ab05e59b3d0a6f90e1a7319ded9f44187a4a",
+   "sha256_changed": false,
+   "tag": "v2.1.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-25T14:34:15Z"
+  },
+  "Acclorite/book-story": {
+   "pkg": "ua.acclorite.book_story",
+   "code": "14",
+   "ver": "1.8.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Book",
+   "size": 27921420,
+   "sha256": "b0b6ace124be6461c83f4f4124833b13fe42b4cd7461aaef465f67baa4b4719d",
+   "sha256_changed": false,
+   "tag": "v1.8.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-10-13",
+   "checked_at": "2026-12-25T14:34:16Z"
+  },
+  "AcideFluorhydrique/carrot": {
+   "pkg": "io.github.acidefluorhydrique.carrot",
+   "code": "14",
+   "ver": "1.2.9",
+   "minSdk": 26,
+   "abis": [],
+   "label": "The Last Carrot",
+   "size": 2767550,
+   "sha256": "ea30476e2be2cb9c04cf0076bd11d56ae8334882bca4f0fd0d8833ebabc44184",
+   "sha256_changed": false,
+   "tag": "v1.2.9",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-13",
+   "checked_at": "2026-12-25T14:34:17Z"
+  },
+  "AcideFluorhydrique/geminiAssist": {
+   "pkg": "io.github.acidefluorhydrique.geminiassist",
+   "code": "7",
+   "ver": "1.6",
+   "minSdk": 21,
+   "abis": [],
+   "label": "geminiAssist",
+   "size": 837020,
+   "sha256": "d1e148d8e626c628cf50b2d90c3949cfb962773fabc19d8676d78c29dee8513f",
+   "sha256_changed": false,
+   "tag": "v1.6",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-15",
+   "checked_at": "2026-12-25T14:34:17Z"
+  },
+  "AcideFluorhydrique/v2rayNG": {
+   "pkg": "io.github.acidefluorhydrique.v2rayng",
+   "code": "5076800",
+   "ver": "2.4.8",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Forkray",
+   "size": 64242032,
+   "sha256": "70b7f751a5a562c1cb053340e623100ee26fde19418d482e9114e27e6933dd90",
+   "sha256_changed": false,
+   "tag": "v2.4.8",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-25T14:34:18Z"
+  },
+  "AcideFluorhydrique/voicememos": {
+   "pkg": "io.github.acidefluorhydrique.voicememos",
+   "code": "5",
+   "ver": "1.0.4",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Voice Memos",
+   "size": 8064016,
+   "sha256": "ca71a10dc891df53d98729b80232608f4236997814d873d568385545820754bd",
+   "sha256_changed": false,
+   "tag": "v1.0.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-05",
+   "checked_at": "2026-12-25T14:34:19Z"
+  },
+  "ActivityWatch/aw-android": {
+   "pkg": "net.activitywatch.android",
+   "code": "48",
+   "ver": "0.14.3",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "ActivityWatch",
+   "size": 70556931,
+   "sha256": "c95210f8b7cceff6951052f03a6a64e11687aff44a7298e00940670598c279d3",
+   "sha256_changed": false,
+   "tag": "v0.14.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-11",
+   "checked_at": "2026-12-25T14:34:20Z"
+  },
+  "Addymore/Texto": {
+   "pkg": "app.texto.sms",
+   "code": "2345",
+   "ver": "1.8.1",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Texto",
+   "size": 53666607,
+   "sha256": "923a6c237884516b534dfc79fbd447490acb6d49e6b451a286ac8019a6447cf7",
+   "sha256_changed": false,
+   "tag": "v1.8.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-24",
+   "checked_at": "2026-12-25T14:34:21Z"
+  },
+  "Aefyr/SAI": {
+   "pkg": "com.aefyr.sai",
+   "code": "60",
+   "ver": "4.5",
+   "minSdk": 21,
+   "abis": [],
+   "label": "SAI",
+   "size": 5130176,
+   "sha256": "632ce65cc6cde1fb5704375b18bccffd0bfa4d476385375ab8088bc21f5f8f11",
+   "sha256_changed": false,
+   "tag": "4.5",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2021-02-25",
+   "checked_at": "2026-12-25T14:34:23Z"
+  },
+  "AhmetCanArslan/ShizuWall": {
+   "pkg": "com.arslan.shizuwall",
+   "code": "56",
+   "ver": "4.7.2",
+   "minSdk": 30,
+   "abis": [],
+   "label": "ShizuWall",
+   "size": 5395680,
+   "sha256": "64fa4d55c4776e62bd05ab3bea23cc76f1073c6ecc34dd7dd9b2d55afc4dcac9",
+   "sha256_changed": false,
+   "tag": "v4.7.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-21",
+   "checked_at": "2026-12-25T14:34:24Z"
+  },
+  "AirLyrics/AirLyrics": {
+   "pkg": "com.andsi.airlyrics",
+   "code": "23",
+   "ver": "1.2.12",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "AirLyrics",
+   "size": 14099961,
+   "sha256": "7d6be5730bf5b03a49903bd14a5ef64fd549fb2986b772162330b3451caa1b39",
+   "sha256_changed": false,
+   "tag": "v1.2.12",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-13",
+   "checked_at": "2026-12-25T14:34:24Z"
+  },
+  "AkariMarisa/Tumblr-Downloader": {
+   "pkg": "io.github.akarimarisa.tumblrdownloader",
+   "code": "9",
+   "ver": "1.0.8",
+   "minSdk": 30,
+   "abis": [],
+   "label": "Tumblr Downloader",
+   "size": 7830745,
+   "sha256": "f9b89bf362e1b6c2448f65b58fb05c8bffea300530ba8a2940bfe497a8710ea0",
+   "sha256_changed": false,
+   "tag": "v1.0.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-17",
+   "checked_at": "2026-12-25T14:34:25Z"
+  },
+  "Akylas/OSS-Dict": {
+   "pkg": "com.akylas.aard2",
+   "code": "80",
+   "ver": "2.1.0",
+   "minSdk": 24,
+   "abis": [],
+   "label": "OSS Dict",
+   "size": 2910799,
+   "sha256": "a3e771e0dbf4c8669c7d7db292756de7a54824ac087e241c3576f30a58958c08",
+   "sha256_changed": false,
+   "tag": "v2.1.0/80",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-28",
+   "checked_at": "2026-12-25T14:34:26Z"
+  },
+  "AlainKnaff/Android-SFTP-Documents-Provider": {
+   "pkg": "lu.knaff.alain.saf_sftp",
+   "code": "230",
+   "ver": "0.2.30",
+   "minSdk": 26,
+   "abis": [],
+   "label": "SFTP Documents Provider",
+   "size": 8805541,
+   "sha256": "12fc4bf96e6d2f767949b82ca466294c8542a2aad1442fe003053a7664e70dcc",
+   "sha256_changed": false,
+   "tag": "0.2.30",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-25T14:34:27Z"
+  },
+  "AlainKnaff/hackerskeyboard": {
+   "pkg": "lu.knaff.alain.son_of_hacker",
+   "code": "1043016",
+   "ver": "1.43.16",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Son of Hacker",
+   "size": 2431286,
+   "sha256": "e6b5f0e979640acae58d1cf7b06dca3ad8b4f35966f5230ead67962d2c136edf",
+   "sha256_changed": false,
+   "tag": "1.43.16",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-09",
+   "checked_at": "2026-12-25T14:34:27Z"
+  }
+ },
+ "verified_total": 82,
+ "schema": "pkg/code/ver/minSdk/abis/label/size/sha256/tag/tv/tv_proof/checked_at"
+}
