@@ -11,7 +11,10 @@ on:
         default: "2500"
       apkbudget:
         description: "How many APKs to parse this run"
-        default: "150"
+        default: "600"
+      jobs:
+        description: "Parallel APK verifier threads"
+        default: "8"
   push:
     branches: [main]
     paths:
@@ -25,13 +28,13 @@ concurrency:
   group: platform-index
   cancel-in-progress: false
 
-env:
-  APK_SCRIPT_URL: https://aka.doubaocdn.com/s/yqPX2okOW6
-
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 50
+    env:
+      # 每小时 600 个、每天一轮 3000 个；8 线程并行，全量 4100 条约一夜核完，之后每天复查
+      JOBS: ${{ github.event.inputs.jobs || '8' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,6 +42,8 @@ jobs:
           python-version: "3.12"
       - name: Install aapt
         run: sudo apt-get update -qq && sudo apt-get install -y -qq aapt
+      - name: Lint verifier
+        run: python -m py_compile tools/verify_apks.py && echo "verifier ok"
       - name: Collect catalog candidates
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -47,18 +52,30 @@ jobs:
         env:
           LIMIT: ${{ github.event.inputs.limit || '2500' }}
         run: python tools/enrich_releases.py --limit "$LIMIT" --max-seconds 700
-      - name: Fetch APK verifier
-        run: curl -fsSL --http1.1 --retry 5 --retry-all-errors "$APK_SCRIPT_URL" -o tools/verify_apks.py
-      - name: Verify APKs (rolling, all platforms)
+      - name: Verify APKs (rolling, parallel)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BUDGET: ${{ github.event.inputs.apkbudget || (github.event.schedule == '17 3 * * *' && '700' || '150') }}
-        run: python tools/verify_apks.py --token "$GITHUB_TOKEN" --budget "$BUDGET" --max-seconds 2000 || echo "apk verify step failed, keep previous data"
+          BUDGET: ${{ github.event.inputs.apkbudget || (github.event.schedule == '17 3 * * *' && '3000' || '600') }}
+          MAXSEC: ${{ github.event.schedule == '17 3 * * *' && '2200' || '1500' }}
+        run: |
+          set -eo pipefail
+          python tools/verify_apks.py --token "$GITHUB_TOKEN" --budget "$BUDGET" \
+            --max-seconds "$MAXSEC" --jobs "$JOBS" \
+            || echo "apk verify step failed, keep previous data"
+      - name: Report coverage
+        run: |
+          python - <<'PY'
+          import json
+          v = json.load(open('data/verify.json', encoding='utf-8'))
+          g = v.get('gate') or {}
+          print('verified_total', v.get('verified_total'))
+          print('gate', json.dumps(g, ensure_ascii=False))
+          PY
       - name: Commit index
         run: |
           git config user.name "starscout-index"
           git config user.email "actions@github.com"
-          git add -A data
+          git add -A data tools
           if git diff --cached --quiet; then
             echo "no change"
           else
