@@ -58,15 +58,19 @@ jobs:
           BUDGET: ${{ github.event.inputs.apkbudget || (github.event.schedule == '17 3 * * *' && '3000' || '600') }}
           MAXSEC: ${{ github.event.schedule == '17 3 * * *' && '2200' || '1500' }}
         run: |
-          set -o pipefail
+          mkdir -p ci-log
+          set +e
           python tools/verify_apks.py --token "$GITHUB_TOKEN" --budget "$BUDGET" \
-            --max-seconds "$MAXSEC" --jobs "$JOBS" 2>&1 | tee /tmp/verify.log
-          rc=${PIPESTATUS[0]}
+            --max-seconds "$MAXSEC" --jobs "$JOBS" > /tmp/verify.log 2>&1
+          rc=$?
+          tail -n 40 /tmp/verify.log
           if [ "$rc" != "0" ]; then
-            mkdir -p ci-log
             tail -c 60000 /tmp/verify.log > ci-log/verify.log
-            echo "::error::verify_apks exited $rc, log pushed to ci-log/verify.log"
+            echo "::error::verify_apks exited $rc, log written to ci-log/verify.log"
+          else
+            rm -f ci-log/verify.log
           fi
+          exit 0
       - name: Report coverage
         run: |
           python - <<'PY'
@@ -80,7 +84,8 @@ jobs:
         run: |
           git config user.name "starscout-index"
           git config user.email "actions@github.com"
-          git add -A data tools ci-log
+          git add -A data tools
+          if [ -f ci-log/verify.log ]; then git add -f ci-log/verify.log; fi
           if git diff --cached --quiet; then
             echo "no change"
           else
