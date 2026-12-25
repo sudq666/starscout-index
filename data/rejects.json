@@ -13,7 +13,7 @@
    "at": "2026-12-25"
   },
   "SunshineStream/Sunshine": {
-   "why": "apk-error: aapt: 12-25 16:29:34.113  2491  2491 W zipro   : Error opening archive /tmp/apkv-u7zl_6e9.",
+   "why": "apk-error: aapt: 12-25 20:45:13.139  2474  2474 W zipro   : Error opening archive /tmp/apkv-p35j9kb8.",
    "at": "2026-12-25"
   },
   "Anuken/Mindustry": {
@@ -133,11 +133,11 @@
    "at": "2026-12-25"
   },
   "derailed/k9s": {
-   "why": "apk-error: aapt: 12-25 16:29:34.649  2492  2492 W zipro   : Error opening archive /tmp/apkv-9ohdikfy.",
+   "why": "apk-error: aapt: 12-25 20:45:13.375  2475  2475 W zipro   : Error opening archive /tmp/apkv-tv6oi15u.",
    "at": "2026-12-25"
   },
   "pranshuparmar/witr": {
-   "why": "apk-error: aapt: 12-25 16:29:34.662  2493  2493 W zipro   : Error opening archive /tmp/apkv-9hslprug.",
+   "why": "apk-error: aapt: 12-25 20:45:13.455  2476  2476 W zipro   : Error opening archive /tmp/apkv-wx0ah12o.",
    "at": "2026-12-25"
   },
   "material-components/material-components-android": {
@@ -145,11 +145,11 @@
    "at": "2026-12-25"
   },
   "quickemu-project/quickemu": {
-   "why": "apk-error: aapt: 12-25 16:29:35.332  2494  2494 W zipro   : Error opening archive /tmp/apkv-69qp7yir.",
+   "why": "apk-error: aapt: 12-25 20:45:14.137  2477  2477 W zipro   : Error opening archive /tmp/apkv-t9jqt59o.",
    "at": "2026-12-25"
   },
   "muesli/duf": {
-   "why": "apk-error: aapt: 12-25 16:29:35.905  2495  2495 W zipro   : Error opening archive /tmp/apkv-27xa1zmq.",
+   "why": "apk-error: aapt: 12-25 20:45:14.654  2478  2478 W zipro   : Error opening archive /tmp/apkv-7o66czu7.",
    "at": "2026-12-25"
   },
   "pwndbg/pwndbg": {
@@ -336,44 +336,12 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Crustack/NotallyX": {
-   "why": "apk-error: <urlopen error timed out>",
-   "at": "2026-12-25"
-  },
   "Cunibon/recipath": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "CuSO4Deposit/regex-crossword": {
-   "why": "apk-error: <urlopen error timed out>",
-   "at": "2026-12-25"
-  },
-  "Cuchulain/spayd-decoder-android": {
-   "why": "apk-error: <urlopen error timed out>",
-   "at": "2026-12-25"
-  },
   "CypherpunkArmory/UserLAnd": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "CurryPlayer/quick-settings-sound-profile": {
-   "why": "apk-error: <urlopen error timed out>",
-   "at": "2026-12-25"
-  },
-  "CryZo/PaintballNotificator": {
-   "why": "apk-error: <urlopen error timed out>",
-   "at": "2026-12-25"
-  },
-  "Cynosure-North/Debate_Timer": {
-   "why": "apk-error: <urlopen error timed out>",
-   "at": "2026-12-25"
-  },
-  "D3SOX/pdf-docket": {
-   "why": "apk-error: <urlopen error timed out>",
-   "at": "2026-12-25"
-  },
-  "D4vRAM369/PillMate": {
-   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "Dacid99/LinkDroid-for-Linkwarden": {
@@ -703,8 +671,376 @@
   "KevinCFechtel/FluxNews": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
+  },
+  "KomodoPlatform/komodo-wallet": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Ledjlale/Nutrixious": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "LibreShift/OpenShift": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "LinwoodDev/Flow": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "LithiumSR/openstud_client": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "LuK1337/TimeTable2": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "LukeNeedham/Vibrator": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "LukeStonehm/LogicalDefence": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "MATHEMA-GmbH/privacyblur": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "MBach/LeMondeRssReader": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MCMrARM/revolution-irc": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MOIMOB/drinkable": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MOROway/moroway-app-oc": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "MalcolmScruggs/CircoIconPack": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ManApart/palette-cycle": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ManeraKai/simplytranslate_mobile": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MarcelJurtz/LifeCounter": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MarcusWolschon/osmeditor4android": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Marlinski/Rumble": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "MartiniMoe/MIDICtrl": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MaxDac/fpink": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MetatransApps/Android_APK_2DBalloons": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MetatransApps/Android_APK_2DGravity": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MetatransApps/Android_APK_ChessEngineBagatur": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MichaelEvans/NightModeEnabler": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "MihrabHQ/Mihrab": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Monica-Pass/Monica-Fdroid": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MrJohn6774/SkyPulse": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "MrMannWood/launcher": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MuntashirAkon/Metro": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "MusicPlayerDaemon/MPD": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "MuzSumer/windvolt": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "NathanielMotus/Cavevin": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "NathanielMotus/UmlClassEditor": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "National-Digital/how2vote.au": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "NicksPatties/timeclock": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "NiranjanNlc/Kotilin-Quiz": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Nongfsq/usb-debug-guard": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "NyxTrail/aksharam": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "OGRECave/ogre": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "OdyseeTeam/odysee-android": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "OpenArchive/Save-app-android": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "OpenMW/android-port": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "PROTO-fish/slashfacts": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Peter-St/Android-UVC-Camera": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Pheonyxior/Pirate-Solitaire-Git-Repo": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Pierre-21-git/chiffreslettres": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Pierre-21-git/rando-gpx": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "PixelPlayerHQ/PixelPlayerOSS": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "PleaseInconvenienceMe/pim": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ProtonLumo/android-lumo": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Px3XjG6P/NetflixtoIMDb": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "R00tedbrain/ThreadScoopOnionChatV2": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "RHVoice/RHVoice": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "RHazDev/Sweet-IPFS": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "RHeimb/berlin-bike-theft-warning": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Ra-Na/NightLightApp": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Raidenxd2/always_on_clock_normal": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "RainbowC0/TermuC": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Reepeecheep/NumberGuesser": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Reminimalism/MaterialsLiveWallpaper": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Reminimalism/ParticlesLiveWallpaper": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Renard1911/BaiApp": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Revold1985/secureqrshare": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Robby-Blue/SimpleFolderLauncher": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "RodrigoDavy/PixelArtist": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "RogerioDoCarmo/mirror_app": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "RogerioDoCarmo/morse_app": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Rohithkvsp/Form-N-Fun": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Ruan625Br/FileManagerSphere": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Rudloff/lineageos-updater-shortcut": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Rudloff/search-to-browser": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "RyuzakiKK/NoteCrypt": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "SCOTT-HAMILTON/Trollslate": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "SchildiChat/SchildiChat-android": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "SchildiChat/schildichat-android-next": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "ScreamingHawk/android-slideshow": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "ScreamingHawk/fate-sheets": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "ScreamingHawk/phone-saver": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Scriptbash/Wispar": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Seva-coder/Finder": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ShacharHarshuv/open-ear": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ShiftHackZ/SDAI-KMP": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ShrekBytes/waqfah": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "SibDev/BadPixels": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "SimpolCo/Permissions-Summary": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Sitavi/Seenema-movie-tracker": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Slion/Fulguris": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Smarzaro/Foss4g2024Schedule": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Softcatala/TraductorSoftcatalaAndroid": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "SoltauFintel/blockpuzzle": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "Starcommander/StreamRadio": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
   }
  },
- "generated_at": "2026-12-25T16:35:21Z",
- "total": 176
+ "generated_at": "2026-12-25T20:47:41Z",
+ "total": 260
 }

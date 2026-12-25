@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T16:35:21Z",
- "verified_tv": 45,
+ "generated_at": "2026-12-25T20:47:41Z",
+ "verified_tv": 67,
  "rule": "release 里的 APK 用 aapt 读 manifest，必须有 LEANBACK_LAUNCHER / leanback feature / live_tv 之一",
  "items": [
   {
@@ -1088,6 +1088,568 @@
    "sha256_changed": false,
    "version_regressed": false,
    "first_checked_at": "2026-12-25T16:35:07Z"
+  },
+  {
+   "full": "LUC4N3X/Levyra-deepsound",
+   "pkg": "com.luc4n3x.levyra",
+   "code": "3021300",
+   "ver": "3.2.13",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Levyra",
+   "size": 63153377,
+   "sha256": "e03512b45eed25d129cd819e9919ee45779d3607917cbee4b2e913c97b87ea1f",
+   "asset": "LEVYRA-3.2.13.apk",
+   "tag": "v3.2.13",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-25T20:45:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:45:57Z"
+  },
+  {
+   "full": "Leadaxe/LxBox",
+   "pkg": "com.leadaxe.lxbox",
+   "code": "22700502",
+   "ver": "2.27.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "L×Box",
+   "size": 48317600,
+   "sha256": "8b185d73dfec2c2247773f014bce13b503ff836384bf9760241685a2d7aba81c",
+   "asset": "LxBox-v2.27.0-arm64-v8a.apk",
+   "tag": "v2.27.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-25T20:45:59Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:45:59Z"
+  },
+  {
+   "full": "Legvan/tv-remote",
+   "pkg": "com.porter.tvremote",
+   "code": "9",
+   "ver": "1.8",
+   "minSdk": 26,
+   "abis": [],
+   "label": "TV Remote",
+   "size": 4051595,
+   "sha256": "005eeec699c49504f33d1982f84faaf97c46cfed51d8b7524b06f4648543129f",
+   "asset": "tv-remote-v1.8.apk",
+   "tag": "v1.8",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-14",
+   "checked_at": "2026-12-25T20:46:00Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:00Z"
+  },
+  {
+   "full": "LeenHawk/gproxy",
+   "pkg": "com.leenhawk.gproxy.desktop",
+   "code": "4003006",
+   "ver": "4.3.6",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "GPROXY",
+   "size": 44758611,
+   "sha256": "0a26226721e2f6f9b5f850c456c7db3995641e16298ae8536f1ae1d3868b3426",
+   "asset": "gproxy-fdroid-universal.apk",
+   "tag": "v4.3.6",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-25T20:46:00Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:00Z"
+  },
+  {
+   "full": "LivingWithHippos/unchained-android",
+   "pkg": "com.github.livingwithhippos.unchained",
+   "code": "62",
+   "ver": "1.8.1",
+   "minSdk": 27,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Unchained",
+   "size": 4428469,
+   "sha256": "c973409a056426b398b1f0ed60fec04ff567baddd2ac85d7e91019c18f2f44a3",
+   "asset": "unchained-release-v1.8.1.apk",
+   "tag": "v1.8.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-02",
+   "checked_at": "2026-12-25T20:46:05Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:05Z"
+  },
+  {
+   "full": "M374LX/alexvsbus",
+   "pkg": "com.github.m374lx.alexvsbus",
+   "code": "5",
+   "ver": "2025.06.16.0",
+   "minSdk": 16,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Alex vs Bus: The Race",
+   "size": 2104856,
+   "sha256": "ecec13afdae16e9f7c362673c74c2915839a95b48adc8c74e77fb8fb2d709e89",
+   "asset": "alexvsbus-android-2025.06.16.0.apk",
+   "tag": "2025.06.16.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2025-06-17",
+   "checked_at": "2026-12-25T20:46:09Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:09Z"
+  },
+  {
+   "full": "MadeinTaly/midnightbeam",
+   "pkg": "dev.midnightbeam",
+   "code": "42",
+   "ver": "1.15.1",
+   "minSdk": 26,
+   "abis": [],
+   "label": "MidnightBeam",
+   "size": 468068,
+   "sha256": "6b6fbe3348b1d3eb6fc3130115404522539a4717e683e614fa0354585705337f",
+   "asset": "midnightbeam.apk",
+   "tag": "v1.15.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-25T20:46:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:13Z"
+  },
+  {
+   "full": "Materialious/Materialious",
+   "pkg": "us.materialio.app",
+   "code": "325",
+   "ver": "1.19.20",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Materialious",
+   "size": 55223219,
+   "sha256": "0493a43e30ecdad703f6adc9a2b2b8607e29d088163d6288322e92c358c222a6",
+   "asset": "app-arm64-v8a-release-signed.apk",
+   "tag": "1.19.20",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-25T20:46:16Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:16Z"
+  },
+  {
+   "full": "MetaCubeX/ClashMetaForAndroid",
+   "pkg": "com.github.metacubex.clash.meta",
+   "code": "211039",
+   "ver": "2.11.39.Meta",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Clash Meta for Android",
+   "size": 50107935,
+   "sha256": "1c35ee84dde491883e0a9df8200bb76a29481156333c3328ebe3c7b26033736b",
+   "asset": "cmfa-2.11.39-meta-arm64-v8a-release.apk",
+   "tag": "v2.11.39",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-25T20:46:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:19Z"
+  },
+  {
+   "full": "N-Zik-Group/N-Zik",
+   "pkg": "com.nevar.nzik.foss",
+   "code": "100",
+   "ver": "8.7.3-r64",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "N-Zik-Foss",
+   "size": 59558327,
+   "sha256": "f9c170612b596f0bdd5019fcaee3f612222753d14f3d014adf904c7f58aca7cc",
+   "asset": "N-Zik-foss.apk",
+   "tag": "v8.7.3",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-18",
+   "checked_at": "2026-12-25T20:46:30Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:30Z"
+  },
+  {
+   "full": "NeoApplications/Neo-Backup",
+   "pkg": "com.machiav3lli.backup",
+   "code": "8401",
+   "ver": "8.4.0-1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Neo Backup",
+   "size": 10376177,
+   "sha256": "5a1430525cf89f10e0b081d2992678aa19d32d88abdbede4f38a840e839a78e4",
+   "asset": "Neo_Backup_8.4.0-1_release.apk",
+   "tag": "8.4.0-1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-27",
+   "checked_at": "2026-12-25T20:46:33Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:33Z"
+  },
+  {
+   "full": "Nemu-x/ClashFest",
+   "pkg": "com.nemu.clashfest.clash.alpha",
+   "code": "10501000",
+   "ver": "1.5.1.Alpha",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "ClashFest",
+   "size": 51080073,
+   "sha256": "419af1ecd1239794988249efb246137b3bb4bd8211a87250e2930f7d3f63063d",
+   "asset": "clashfest-alpha-arm64-v8a.apk",
+   "tag": "v1.5.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-25T20:46:33Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:33Z"
+  },
+  {
+   "full": "Project-Mandarin/DumDum",
+   "pkg": "app.dumdum",
+   "code": "15",
+   "ver": "1.1.6",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "DumDum",
+   "size": 41548380,
+   "sha256": "79808eb5249dd3e9568744d387acadf1988f8fa47dd5c33ee3072d111b387589",
+   "asset": "DumDum-1.1.6.apk",
+   "tag": "1.1.6",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-17",
+   "checked_at": "2026-12-25T20:46:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:57Z"
+  },
+  {
+   "full": "PubDeer/astro-loop",
+   "pkg": "com.astroloop.game",
+   "code": "6",
+   "ver": "1.5",
+   "minSdk": 24,
+   "abis": [],
+   "label": "Astro Loop",
+   "size": 52950747,
+   "sha256": "79aa83482f64f7ae0bc245aa3550bc0e231fecdc046cb783b818917e418f6cf7",
+   "asset": "astro-loop-1.5.apk",
+   "tag": "1.5",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-23",
+   "checked_at": "2026-12-25T20:46:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:57Z"
+  },
+  {
+   "full": "ProtonVPN/android-app",
+   "pkg": "ch.protonvpn.android",
+   "code": "605223800",
+   "ver": "5.22.38.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Proton VPN",
+   "size": 60059559,
+   "sha256": "b3ba263f29afb22623b2e169a5d8b9e3b5a6d24ca7da69c58ef1a13ad361bc75",
+   "asset": "ProtonVPN-5.22.38.0.605223800.-production-vanilla-direct-release.apk",
+   "tag": "5.22.38.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-15",
+   "checked_at": "2026-12-25T20:46:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:46:57Z"
+  },
+  {
+   "full": "Rabbit-Company/Passky-Client",
+   "pkg": "com.rabbitcompany.passky",
+   "code": "10006000",
+   "ver": "10.6.0",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Passky",
+   "size": 22393013,
+   "sha256": "a08bd67a2208c5d9360c6af10bd36043ce3d1719126e74e08fa1e7b504e42838",
+   "asset": "Passky_10.6.0_android.apk",
+   "tag": "v10.6.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-13",
+   "checked_at": "2026-12-25T20:47:03Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:47:03Z"
+  },
+  {
+   "full": "Radiokot/photoprism-android-client",
+   "pkg": "ua.com.radiokot.photoprism",
+   "code": "74",
+   "ver": "1.47.2",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "PhotoPrism Gallery",
+   "size": 19230243,
+   "sha256": "96b795c41f1d7b813a226362ebc8985ffb9e209d956f40e911befd73df8b598b",
+   "asset": "ua.com.radiokot.photoprism-1.47.2.apk",
+   "tag": "1.47.2(74)",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-25T20:47:03Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:47:03Z"
+  },
+  {
+   "full": "SANDRO00O/ConsoleFlow-mobile",
+   "pkg": "space.karrarnazim.ConsoleFlow",
+   "code": "15",
+   "ver": "2.2.11",
+   "minSdk": 24,
+   "abis": [],
+   "label": "ConsoleFlow",
+   "size": 3314423,
+   "sha256": "6e9ecc913429c5da6842222af8506c1be69c594dd653a5a9a583d04730e67123",
+   "asset": "ConsoleFlow_v2.2.11.apk",
+   "tag": "v2.2.11",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-29",
+   "checked_at": "2026-12-25T20:47:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:47:13Z"
+  },
+  {
+   "full": "SaeedDev94/Xray",
+   "pkg": "io.github.saeeddev94.xray",
+   "code": "1331",
+   "ver": "13.5.0",
+   "minSdk": 26,
+   "abis": [
+    "armeabi-v7a"
+   ],
+   "label": "Xray",
+   "size": 42496855,
+   "sha256": "20d96cb7bc27b47c910a92a75c68a27fe280c5f25234db9cfec64be224c64af5",
+   "asset": "Xray-v13.5.0-1331.apk",
+   "tag": "v13.5.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-25T20:47:14Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:47:14Z"
+  },
+  {
+   "full": "Safrone/track-exploder",
+   "pkg": "com.safrone.trackexploder",
+   "code": "1001015",
+   "ver": "1.1.15",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Track Exploder",
+   "size": 13891858,
+   "sha256": "ef7a7e3452d4304e01b224b32548184d53b2acf6fe332d3b659755714f8c83e1",
+   "asset": "Track-Exploder_v1.1.15_android-arm64.apk",
+   "tag": "v1.1.15",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-04",
+   "checked_at": "2026-12-25T20:47:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:47:15Z"
+  },
+  {
+   "full": "Sakayorii/sakayori-music",
+   "pkg": "com.sakayori.music",
+   "code": "153",
+   "ver": "2.1.7",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Sakayori Music",
+   "size": 24104840,
+   "sha256": "e7f9b62ca6f8ed20ee72064f74580a9a7a9c365d653250f887f2694d353c988e",
+   "asset": "SakayoriMusic-Izzy.apk",
+   "tag": "v2.1.7",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-21",
+   "checked_at": "2026-12-25T20:47:16Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:47:16Z"
+  },
+  {
+   "full": "SkyTubeTeam/SkyTube",
+   "pkg": "free.rm.skytube.extra",
+   "code": "67",
+   "ver": "3.007",
+   "minSdk": 19,
+   "abis": [],
+   "label": "SkyTube Extra",
+   "size": 9787731,
+   "sha256": "1def6def9b527328b430822a6d8acfc02a8ec505e8ccf7bbb0407f9d55b233b9",
+   "asset": "SkyTube-Extra-3.007.apk",
+   "tag": "v3.007",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-18",
+   "checked_at": "2026-12-25T20:47:34Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T20:47:34Z"
   }
  ]
 }
