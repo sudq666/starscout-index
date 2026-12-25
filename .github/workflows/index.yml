@@ -2,14 +2,16 @@ name: platform index
 
 on:
   schedule:
-    # Hourly: the release pages are read without API quota, so a run can cover a few
-    # thousand repositories, and the 2-day refresh window keeps them current.
     - cron: "23 * * * *"
+    - cron: "17 3 * * *"
   workflow_dispatch:
     inputs:
       limit:
         description: "How many candidates to read this run"
         default: "2500"
+      tvlimit:
+        description: "How many APKs to verify for TV this run"
+        default: "150"
   push:
     branches: [main]
     paths:
@@ -23,10 +25,13 @@ concurrency:
   group: platform-index
   cancel-in-progress: false
 
+env:
+  TV_SCRIPT_URL: https://aka.doubaocdn.com/s/ybcxU2iCr3
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,6 +45,18 @@ jobs:
         env:
           LIMIT: ${{ github.event.inputs.limit || '2500' }}
         run: python tools/enrich_releases.py --limit "$LIMIT" --max-seconds 900
+      - name: Install aapt
+        if: github.event_name != 'schedule' || github.event.schedule == '17 3 * * *'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq aapt
+      - name: Fetch TV verifier
+        if: github.event_name != 'schedule' || github.event.schedule == '17 3 * * *'
+        run: curl -fsSL --http1.1 --retry 5 --retry-all-errors "$TV_SCRIPT_URL" -o tools/verify_tv.py
+      - name: Verify Android TV apps
+        if: github.event_name != 'schedule' || github.event.schedule == '17 3 * * *'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TVLIMIT: ${{ github.event.inputs.tvlimit || '150' }}
+        run: python tools/verify_tv.py --token "$GITHUB_TOKEN" --max-download "$TVLIMIT" --max-seconds 1500 || echo "tv verify failed, keep previous data/tv.json"
       - name: Commit index
         run: |
           git config user.name "starscout-index"
