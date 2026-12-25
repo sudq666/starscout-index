@@ -14,7 +14,10 @@ on:
         default: "600"
       jobs:
         description: "Parallel APK verifier threads"
-        default: "8"
+        default: "6"
+      rate:
+        description: "API requests per second (global)"
+        default: "4"
   push:
     branches: [main]
     paths:
@@ -33,8 +36,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
-      # 每小时 600 个、每天一轮 3000 个；8 线程并行，全量 4100 条约一夜核完，之后每天复查
-      JOBS: ${{ github.event.inputs.jobs || '8' }}
+      # 每小时 600 个、每天一轮 3000 个；6 线程 + 全局限速 4 次/秒，硬限流会直接跳过而不写排除
+      JOBS: ${{ github.event.inputs.jobs || '6' }}
+      RATE: ${{ github.event.inputs.rate || '4' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -52,7 +56,7 @@ jobs:
         env:
           LIMIT: ${{ github.event.inputs.limit || '2500' }}
         run: python tools/enrich_releases.py --limit "$LIMIT" --max-seconds 700
-      - name: Verify APKs (rolling, parallel)
+      - name: Verify APKs (rolling, parallel, rate-limited)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BUDGET: ${{ github.event.inputs.apkbudget || (github.event.schedule == '17 3 * * *' && '3000' || '600') }}
@@ -61,14 +65,12 @@ jobs:
           mkdir -p ci-log
           set +e
           python tools/verify_apks.py --token "$GITHUB_TOKEN" --budget "$BUDGET" \
-            --max-seconds "$MAXSEC" --jobs "$JOBS" > /tmp/verify.log 2>&1
+            --max-seconds "$MAXSEC" --jobs "$JOBS" --rate "$RATE" > /tmp/verify.log 2>&1
           rc=$?
           tail -n 40 /tmp/verify.log
           if [ "$rc" != "0" ]; then
             tail -c 60000 /tmp/verify.log > ci-log/verify.log
             echo "::error::verify_apks exited $rc, log written to ci-log/verify.log"
-          else
-            rm -f ci-log/verify.log
           fi
           exit 0
       - name: Report coverage
