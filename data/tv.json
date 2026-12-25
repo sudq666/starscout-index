@@ -1,8 +1,54 @@
 {
- "generated_at": "2026-12-25T15:02:59Z",
- "verified_tv": 15,
+ "generated_at": "2026-12-25T16:01:26Z",
+ "verified_tv": 22,
  "rule": "release 里的 APK 用 aapt 读 manifest，必须有 LEANBACK_LAUNCHER / leanback feature / live_tv 之一",
  "items": [
+  {
+   "full": "localsend/localsend",
+   "pkg": "org.localsend.localsend_app",
+   "code": "663",
+   "ver": "1.19.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "LocalSend",
+   "size": 46890169,
+   "sha256": "9e392521bab55d38a893b506da66700a5712b874fea63182932ed0b8aa8ccf2d",
+   "sha256_changed": false,
+   "tag": "v1.19.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-12",
+   "checked_at": "2026-12-25T16:00:10Z"
+  },
+  {
+   "full": "concord-net/FlClash",
+   "pkg": "com.follow.clash",
+   "code": "2026124018",
+   "ver": "0.9.7",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "FlClash",
+   "size": 49893320,
+   "sha256": "691d481b8d6737070501470db54590cee123d3730170466b35f1615f61a8d5ce",
+   "sha256_changed": false,
+   "tag": "v0.9.7",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-25T16:00:12Z"
+  },
   {
    "full": "2dust/v2rayNG",
    "pkg": "com.v2ray.ang.fdroid",
@@ -117,6 +163,119 @@
    },
    "tag_published": "2026-02-10",
    "checked_at": "2026-12-25T15:02:06Z"
+  },
+  {
+   "full": "hiddify/hiddify-app",
+   "pkg": "app.hiddify.com",
+   "code": "50915",
+   "ver": "5.9.15",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Hiddify",
+   "size": 67260345,
+   "sha256": "d769cc01418df7b3871f4930b57527c00b4bc58ea10522d674b30c35e37f8bd9",
+   "sha256_changed": false,
+   "tag": "v5.9.15",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-19",
+   "checked_at": "2026-12-25T16:00:15Z"
+  },
+  {
+   "full": "ImranR98/Obtainium",
+   "pkg": "dev.imranr.obtainium.fdroid",
+   "code": "33643",
+   "ver": "1.7.6",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Obtainium",
+   "size": 34351790,
+   "sha256": "a4259bc2b4c105e925e3d7104efea77f07e68a714fd601baecfc511644be7e26",
+   "sha256_changed": false,
+   "tag": "v1.7.6",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-18",
+   "checked_at": "2026-12-25T16:00:24Z"
+  },
+  {
+   "full": "MetrolistGroup/Metrolist",
+   "pkg": "com.metrolist.music",
+   "code": "157",
+   "ver": "14.2.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Metrolist",
+   "size": 17420527,
+   "sha256": "a6441aa41b2be4b6b3aa55eb396533006c6d10a094abf971a0046ab1160d7a30",
+   "sha256_changed": false,
+   "tag": "v14.2.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-18",
+   "checked_at": "2026-12-25T16:00:34Z"
+  },
+  {
+   "full": "Minireel/HGhub",
+   "pkg": "com.hghub.player",
+   "code": "11",
+   "ver": "0.0.11",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "HGhub",
+   "size": 14557901,
+   "sha256": "eaa165edba5b537a020b4da98b155449e2b14c5602db889127c019daa00b6b05",
+   "sha256_changed": false,
+   "tag": "v0.0.11",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-14",
+   "checked_at": "2026-12-25T16:00:39Z"
+  },
+  {
+   "full": "libre-tube/LibreTube",
+   "pkg": "com.github.libretube",
+   "code": "72",
+   "ver": "32.1",
+   "minSdk": 26,
+   "abis": [],
+   "label": "LibreTube",
+   "size": 9253519,
+   "sha256": "437dbb55540ac573f864938fc3595f69fc13df5d568b237aded9935559fe1353",
+   "sha256_changed": false,
+   "tag": "v32.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-20",
+   "checked_at": "2026-12-25T16:00:45Z"
   },
   {
    "full": "MuntashirAkon/AppManager",

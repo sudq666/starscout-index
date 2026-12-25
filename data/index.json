@@ -1,5 +1,5 @@
 {
- "v": "2026-12-25T15:02:59Z",
+ "v": "2026-12-25T16:01:26Z",
  "r": {
   "0-AI-UG/cate": {
    "p": [
@@ -16,7 +16,7 @@
    "at": "2026-12-25"
   },
   "00-Evan/shattered-pixel-dungeon": {
-   "s": 7008,
+   "s": 7011,
    "f": 1839,
    "l": "Java",
    "u": "2026-12-19",
@@ -59,7 +59,7 @@
    "v": "2026-12-25"
   },
   "0x192/universal-android-debloater": {
-   "s": 20718,
+   "s": 20721,
    "f": 1083,
    "l": "Rust",
    "u": "2024-08-02",
@@ -573,7 +573,7 @@
    "sz": 5.6
   },
   "4gray/iptvnator": {
-   "s": 8185,
+   "s": 8187,
    "f": 1147,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -2000,7 +2000,7 @@
   },
   "AntennaPod/AntennaPod": {
    "s": 8489,
-   "f": 1944,
+   "f": 1945,
    "l": "Java",
    "u": "2026-12-23",
    "c": "2012-07-31",
@@ -2070,7 +2070,7 @@
    "v": "2026-12-25"
   },
   "Anuken/Mindustry": {
-   "s": 30234,
+   "s": 30235,
    "f": 3863,
    "l": "Java",
    "u": "2026-12-22",
@@ -2146,7 +2146,7 @@
    "at": "2026-12-25"
   },
   "AppFlowy-IO/AppFlowy": {
-   "s": 80894,
+   "s": 80895,
    "f": 6533,
    "l": "Dart",
    "u": "2026-12-23",
@@ -2174,8 +2174,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "10.0",
+   "v": "2026-12-25",
+   "pk": "io.github.landwarderer.futon",
+   "sz": 34.2
   },
   "AppOutlet/GameOutlet": {
    "p": [
@@ -2211,8 +2213,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.0",
+   "v": "2026-12-25",
+   "pk": "io.payanam",
+   "sz": 14.8
   },
   "Arcachofo/SimuliDE-1": {
    "p": [
@@ -2227,8 +2231,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.73.0",
+   "v": "2026-12-25",
+   "pk": "chat.delta.lite",
+   "sz": 24.5
   },
   "Archeb/opentrace": {
    "p": [
@@ -2243,8 +2249,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "16.0.0",
+   "v": "2026-12-25",
+   "pk": "com.donnnno.arcticons.light",
+   "sz": 69.1
   },
   "Arctosoft/Valv-Android": {
    "p": [
@@ -2283,7 +2291,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AronCalvert/workouts": {
    "p": [
@@ -2297,14 +2307,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ArtifexSoftware/mupdf-android-viewer-mini": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ArtifexSoftware/urw-base35-fonts": {
    "p": [
@@ -2318,14 +2332,20 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Aryan-Raj3112/episteme": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "t": "1.0.62-oss",
+   "v": "2026-12-25",
+   "pk": "com.aryan.reader.oss",
+   "sz": 31.7
   },
   "AsamK/signal-cli": {
    "p": [
@@ -2830,7 +2850,7 @@
    "at": "2026-12-25"
   },
   "Beingpax/VoiceInk": {
-   "s": 7455,
+   "s": 7456,
    "f": 1069,
    "l": "Swift",
    "u": "2026-12-23",
@@ -3562,10 +3582,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v15.0.0",
+   "t": "15.0.0",
    "a": "2026-12-16",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.example.gsyvideoplayer",
+   "sz": 89.1
   },
   "CarGuo/gsy_github_app_flutter": {
    "s": 15521,
@@ -3589,10 +3610,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "8.2.2",
+   "t": "8.2.3",
    "a": "2026-12-17",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.shuyu.gsygithub.gsygithubappflutter",
+   "sz": 16.9
   },
   "CarVac/filmulator-gui": {
    "p": [
@@ -3714,7 +3736,7 @@
    "at": "2026-12-25"
   },
   "CherryHQ/cherry-studio": {
-   "s": 54807,
+   "s": 54809,
    "f": 5451,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -3969,7 +3991,7 @@
    "at": "2026-12-25"
   },
   "ClickHouse/ClickHouse": {
-   "s": 51770,
+   "s": 51769,
    "f": 9533,
    "l": "C++",
    "u": "2026-12-25",
@@ -5457,7 +5479,7 @@
    "at": "2026-12-25"
   },
   "Droid-ify/client": {
-   "s": 7962,
+   "s": 7961,
    "f": 250,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -5518,10 +5540,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v1.4.7",
+   "t": "1.4.7",
    "a": "2026-12-13",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "ch.duartesantos.opengym",
+   "sz": 30.7
   },
   "DubsterDev/HamTestAndroid": {
    "p": [
@@ -5926,7 +5949,7 @@
   },
   "Eugeny/tabby": {
    "s": 75972,
-   "f": 4406,
+   "f": 4407,
    "l": "TypeScript",
    "u": "2026-12-23",
    "c": "2016-12-23",
@@ -6735,7 +6758,7 @@
    "at": "2026-12-25"
   },
   "FreeCAD/FreeCAD": {
-   "s": 36931,
+   "s": 36934,
    "f": 6669,
    "l": "C++",
    "u": "2026-12-25",
@@ -6767,7 +6790,7 @@
   },
   "FreeRDP/FreeRDP": {
    "s": 14213,
-   "f": 15646,
+   "f": 15647,
    "l": "C",
    "u": "2026-12-22",
    "c": "2011-06-30",
@@ -7400,8 +7423,8 @@
    "at": "2026-12-25"
   },
   "GopeedLab/gopeed": {
-   "s": 30481,
-   "f": 2000,
+   "s": 30487,
+   "f": 2001,
    "l": "Go",
    "u": "2026-12-25",
    "c": "2019-04-21",
@@ -7715,7 +7738,7 @@
    "at": "2026-12-25"
   },
   "Hammerspoon/hammerspoon": {
-   "s": 16614,
+   "s": 16615,
    "f": 741,
    "l": "Objective-C",
    "u": "2026-12-24",
@@ -8388,7 +8411,7 @@
    "at": "2026-12-25"
   },
   "ImranR98/Obtainium": {
-   "s": 23053,
+   "s": 23059,
    "f": 788,
    "l": "Dart",
    "u": "2026-12-23",
@@ -8409,8 +8432,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7.6",
+   "v": "2026-12-25",
+   "pk": "dev.imranr.obtainium.fdroid",
+   "tv": true,
+   "sz": 32.8
   },
   "Imtiaz-Official/Smart-Edge": {
    "p": [
@@ -8539,8 +8565,8 @@
    "at": "2026-12-25"
   },
   "InterceptSuite/ProxyBridge": {
-   "s": 7969,
-   "f": 503,
+   "s": 7970,
+   "f": 504,
    "l": "C",
    "u": "2026-12-21",
    "c": "2025-10-13",
@@ -9115,7 +9141,7 @@
    "at": "2026-12-25"
   },
   "JetBrains/kotlin": {
-   "s": 53700,
+   "s": 53699,
    "f": 6536,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -9341,10 +9367,10 @@
    "at": "2026-12-25"
   },
   "JunkFood02/Seal": {
-   "s": 31973,
+   "s": 31974,
    "f": 1680,
    "l": "Kotlin",
-   "u": "2026-11-25",
+   "u": "2026-12-25",
    "c": "2022-04-15",
    "d": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
    "k": [
@@ -9362,8 +9388,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.13.1",
+   "v": "2026-12-25",
+   "pk": "com.junkfood.seal",
+   "sz": 41.1
   },
   "Jurgler95/daylight": {
    "p": [
@@ -10101,8 +10129,9 @@
    "at": "2026-12-23",
    "t": "1.2.0.1884",
    "a": "2018-07-23",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "ch.deletescape.lawnchair",
+   "sz": 4.1
   },
   "Lawstorant/boxflat": {
    "p": [
@@ -11401,10 +11430,12 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v14.2.0",
+   "t": "14.2.0",
    "a": "2026-12-18",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.metrolist.music",
+   "tv": true,
+   "sz": 16.6
   },
   "MhdHejazi/CoronaTracker": {
    "p": [
@@ -11556,10 +11587,12 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v0.0.11",
+   "t": "0.0.11",
    "a": "2026-12-14",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.hghub.player",
+   "tv": true,
+   "sz": 13.9
   },
   "Mintplex-Labs/anything-llm": {
    "s": 69531,
@@ -11984,7 +12017,7 @@
    "at": "2026-12-25"
   },
   "MuntashirAkon/AppManager": {
-   "s": 10058,
+   "s": 10060,
    "f": 553,
    "l": "Java",
    "u": "2026-11-03",
@@ -12227,8 +12260,8 @@
    "at": "2026-12-25"
   },
   "NationalSecurityAgency/ghidra": {
-   "s": 103980,
-   "f": 11980,
+   "s": 103981,
+   "f": 11982,
    "l": "Java",
    "u": "2026-12-23",
    "c": "2019-03-01",
@@ -12712,10 +12745,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "0.9.115",
+   "t": "0.9.115 ",
    "a": "2026-12-13",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.perol.pixez",
+   "sz": 19.2
   },
   "NucleusFramework/Nucleus": {
    "p": [
@@ -13041,7 +13075,7 @@
    "at": "2026-12-25"
   },
   "OpenEmu/OpenEmu": {
-   "s": 17907,
+   "s": 17908,
    "f": 1372,
    "l": "Swift",
    "u": "2025-10-22",
@@ -13286,8 +13320,8 @@
    "at": "2026-12-25"
   },
   "OpenWhispr/openwhispr": {
-   "s": 14143,
-   "f": 1878,
+   "s": 14148,
+   "f": 1880,
    "l": "JavaScript",
    "u": "2026-12-25",
    "c": "2025-06-19",
@@ -13478,7 +13512,7 @@
    "at": "2026-12-25"
   },
   "ParadevAI/Paradev": {
-   "s": 17710,
+   "s": 17711,
    "f": 1610,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -13876,7 +13910,7 @@
    "at": "2026-12-25"
   },
   "Predidit/Kazumi": {
-   "s": 46974,
+   "s": 46981,
    "f": 1635,
    "l": "Dart",
    "u": "2026-12-25",
@@ -13911,7 +13945,7 @@
    "at": "2026-12-25"
   },
   "PrismLauncher/PrismLauncher": {
-   "s": 11479,
+   "s": 11480,
    "f": 1811,
    "l": "C++",
    "u": "2026-12-25",
@@ -14468,7 +14502,7 @@
    "at": "2026-12-25"
   },
   "RSSNext/Folo": {
-   "s": 39566,
+   "s": 39568,
    "f": 2173,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -14750,10 +14784,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v2.6.0",
+   "t": "2.6.0",
    "a": "2026-04-26",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "app.revanced.manager.flutter",
+   "sz": 44.7
   },
   "React-Proto/react-proto": {
    "p": [
@@ -15404,7 +15439,7 @@
    "at": "2026-12-25"
   },
   "SagerNet/sing-box": {
-   "s": 41296,
+   "s": 41299,
    "f": 5147,
    "l": "Go",
    "u": "2026-12-24",
@@ -16689,8 +16724,8 @@
    "at": "2026-12-25"
   },
   "Stirling-Tools/Stirling-PDF": {
-   "s": 99814,
-   "f": 8897,
+   "s": 99816,
+   "f": 8900,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2023-01-27",
@@ -17371,7 +17406,7 @@
    "at": "2026-12-25"
   },
   "TeamNewPipe/NewPipe": {
-   "s": 41616,
+   "s": 41618,
    "f": 4146,
    "l": "Java",
    "u": "2026-12-22",
@@ -18069,8 +18104,8 @@
    "at": "2026-12-25"
   },
   "TriliumNext/Trilium": {
-   "s": 39664,
-   "f": 2706,
+   "s": 39665,
+   "f": 2707,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2017-05-23",
@@ -19134,7 +19169,7 @@
    "at": "2026-12-25"
   },
   "WerWolv/ImHex": {
-   "s": 56447,
+   "s": 56448,
    "f": 2682,
    "l": "C++",
    "u": "2026-12-22",
@@ -19382,7 +19417,7 @@
    "s": 7733,
    "f": 368,
    "l": "Kotlin",
-   "u": "2026-12-23",
+   "u": "2026-12-25",
    "c": "2021-11-22",
    "d": "DataBackup for Android 7.0+",
    "k": [
@@ -19696,10 +19731,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v2.7.2",
+   "t": "2.7.2",
    "a": "2026-12-23",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.zcs.virtgo",
+   "sz": 68.1
   },
   "ZDoom/gzdoom": {
    "p": [
@@ -19744,8 +19780,8 @@
    "at": "2026-12-25"
   },
   "Zackriya-Solutions/meetily": {
-   "s": 33718,
-   "f": 3719,
+   "s": 33719,
+   "f": 3720,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2024-12-26",
@@ -20053,7 +20089,7 @@
    "a": "2026-12-17"
   },
   "aandrew-me/ytDownloader": {
-   "s": 10910,
+   "s": 10911,
    "f": 958,
    "l": "JavaScript",
    "u": "2026-12-24",
@@ -20217,7 +20253,7 @@
    "at": "2026-12-25"
   },
   "abue-ammar/tinycast": {
-   "s": 11015,
+   "s": 11020,
    "f": 731,
    "l": "Swift",
    "u": "2026-12-23",
@@ -20755,7 +20791,7 @@
    "at": "2026-12-25"
   },
   "agalwood/Motrix": {
-   "s": 60112,
+   "s": 60113,
    "f": 5259,
    "l": "TypeScript",
    "u": "2026-12-24",
@@ -21017,7 +21053,7 @@
    "at": "2026-12-25"
   },
   "aistra0528/Hail": {
-   "s": 7900,
+   "s": 7902,
    "f": 320,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -21159,7 +21195,7 @@
    "at": "2026-12-25"
   },
   "alacritty/alacritty": {
-   "s": 66660,
+   "s": 66661,
    "f": 3763,
    "l": "Rust",
    "u": "2026-12-20",
@@ -21633,7 +21669,7 @@
    "at": "2026-12-25"
   },
   "altic-dev/FluidVoice": {
-   "s": 13787,
+   "s": 13789,
    "f": 1069,
    "l": "Swift",
    "u": "2026-12-25",
@@ -21801,8 +21837,8 @@
    "at": "2026-12-25"
   },
   "amir1376/ab-download-manager": {
-   "s": 20067,
-   "f": 1067,
+   "s": 20068,
+   "f": 1068,
    "l": "Kotlin",
    "u": "2026-12-14",
    "c": "2024-07-07",
@@ -22217,8 +22253,8 @@
    "at": "2026-12-25"
   },
   "ankidroid/Anki-Android": {
-   "s": 12536,
-   "f": 3128,
+   "s": 12538,
+   "f": 3129,
    "l": "Kotlin",
    "u": "2026-12-25",
    "c": "2013-01-20",
@@ -22238,8 +22274,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.25.3",
+   "v": "2026-12-25",
+   "pk": "com.ichi2.anki",
+   "sz": 39.3
   },
   "ankitects/anki": {
    "p": [
@@ -22257,7 +22295,7 @@
    "at": "2026-12-25"
   },
   "anomalyco/hex": {
-   "s": 11853,
+   "s": 11856,
    "f": 942,
    "l": "Rust",
    "u": "2026-12-25",
@@ -22280,8 +22318,8 @@
    "at": "2026-12-25"
   },
   "anomalyco/opencode": {
-   "s": 236221,
-   "f": 32662,
+   "s": 236234,
+   "f": 32664,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2025-04-30",
@@ -23476,7 +23514,7 @@
    "at": "2026-12-25"
   },
   "balena-io/etcher": {
-   "s": 34982,
+   "s": 34983,
    "f": 2457,
    "l": "TypeScript",
    "u": "2026-12-14",
@@ -23763,8 +23801,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.4.3",
+   "v": "2026-12-25",
+   "pk": "com.beemdevelopment.aegis",
+   "sz": 6.6
   },
   "belelaritra/Neumorphic_Calculator": {
    "p": [
@@ -23958,10 +23998,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "2.2.1",
+   "t": "2.2.1-217fb54f5",
    "a": "2026-11-14",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.example.piliplus",
+   "sz": 24.2
   },
   "bgrabitmap/lazpaint": {
    "p": [
@@ -24277,7 +24318,7 @@
   },
   "bitcoin/bitcoin": {
    "s": 92537,
-   "f": 39619,
+   "f": 39618,
    "l": "C++",
    "u": "2026-12-23",
    "c": "2010-12-19",
@@ -25105,7 +25146,7 @@
    "at": "2026-12-25"
   },
   "browseros-ai/BrowserOS": {
-   "s": 14811,
+   "s": 14812,
    "f": 1620,
    "l": "Rust",
    "u": "2026-12-25",
@@ -26351,7 +26392,7 @@
    "at": "2026-12-25"
   },
   "cjpais/Handy": {
-   "s": 43835,
+   "s": 43841,
    "f": 4269,
    "l": "Rust",
    "u": "2026-12-22",
@@ -26391,8 +26432,8 @@
    "at": "2026-12-25"
   },
   "clash-verge-rev/clash-verge-rev": {
-   "s": 167546,
-   "f": 11951,
+   "s": 167565,
+   "f": 11955,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2023-11-21",
@@ -26522,7 +26563,7 @@
    "at": "2026-12-25"
   },
   "cline/cline": {
-   "s": 72350,
+   "s": 72351,
    "f": 8243,
    "l": "TypeScript",
    "u": "2026-12-23",
@@ -26947,10 +26988,12 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v0.9.7",
+   "t": "0.9.7",
    "a": "2026-12-20",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.follow.clash",
+   "tv": true,
+   "sz": 47.6
   },
   "concourse/concourse": {
    "p": [
@@ -27023,7 +27066,7 @@
    "at": "2026-12-25"
   },
   "consolelabs/hidden": {
-   "s": 15964,
+   "s": 15967,
    "f": 565,
    "l": "Swift",
    "u": "2026-12-25",
@@ -27442,7 +27485,7 @@
    "at": "2026-12-25"
   },
   "crynta/terax-ai": {
-   "s": 9542,
+   "s": 9541,
    "f": 1082,
    "l": "TypeScript",
    "u": "2026-12-24",
@@ -27748,7 +27791,7 @@
    "at": "2026-12-25"
   },
   "czy0729/Bangumi": {
-   "s": 6366,
+   "s": 6367,
    "f": 170,
    "l": "TypeScript",
    "u": "2026-12-24",
@@ -28537,7 +28580,7 @@
    "a": "2025-12-21"
   },
   "deepseek-ai/deepseek-harness": {
-   "s": 300203,
+   "s": 300224,
    "f": 37844,
    "l": "TypeScript",
    "u": "2026-12-23",
@@ -28689,7 +28732,7 @@
    "at": "2026-12-25"
   },
   "deniscerri/ytdlnis": {
-   "s": 11819,
+   "s": 11821,
    "f": 590,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -29701,7 +29744,7 @@
    "at": "2026-12-25"
   },
   "dortania/OpenCore-Legacy-Patcher": {
-   "s": 19386,
+   "s": 19387,
    "f": 2113,
    "l": "Python",
    "u": "2026-12-25",
@@ -30962,7 +31005,7 @@
    "at": "2026-12-25"
   },
   "ente/ente": {
-   "s": 31331,
+   "s": 31330,
    "f": 2031,
    "l": "Dart",
    "u": "2026-12-25",
@@ -31207,10 +31250,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v0.13.0",
+   "t": "0.13.0",
    "a": "2026-12-23",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "net.oxog.phonebox.deskpanel",
+   "sz": 4.2
   },
   "espanso/espanso": {
    "s": 15013,
@@ -31815,8 +31859,8 @@
    "at": "2026-12-25"
   },
   "farion1231/cc-switch": {
-   "s": 164016,
-   "f": 10621,
+   "s": 164027,
+   "f": 10622,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2025-08-04",
@@ -41127,7 +41171,7 @@
    "at": "2026-12-25"
   },
   "florisboard/florisboard": {
-   "s": 8871,
+   "s": 8870,
    "f": 803,
    "l": "Kotlin",
    "u": "2026-12-23",
@@ -41912,7 +41956,7 @@
    "at": "2026-12-25"
   },
   "ganeshrvel/openmtp": {
-   "s": 7942,
+   "s": 7944,
    "f": 357,
    "l": "JavaScript",
    "u": "2026-09-23",
@@ -42377,7 +42421,7 @@
    "at": "2026-12-25"
   },
   "getpaseo/paseo": {
-   "s": 28891,
+   "s": 28892,
    "f": 3631,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -43012,8 +43056,8 @@
    "at": "2026-12-25"
   },
   "godotengine/godot": {
-   "s": 122790,
-   "f": 28104,
+   "s": 122794,
+   "f": 28105,
    "l": "C++",
    "u": "2026-12-22",
    "c": "2014-01-04",
@@ -43137,6 +43181,34 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "google/filament": {
+   "s": 20948,
+   "f": 2340,
+   "l": "C++",
+   "u": "2026-12-23",
+   "c": "2018-08-03",
+   "d": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
+   "k": [
+    "3d-graphics",
+    "android",
+    "gltf",
+    "gltf-viewer",
+    "graphics",
+    "metal",
+    "opengl",
+    "opengl-es"
+   ],
+   "p": [
+    "android"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.82.0",
+   "a": "2026-12-14",
+   "v": "2026-12-25",
+   "pk": "",
+   "sz": 38.9
+  },
   "google/fonts": {
    "p": [
     "macos"
@@ -43239,12 +43311,62 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "grafana/grafana": {
+   "s": 78578,
+   "f": 15123,
+   "l": "Go",
+   "u": "2026-12-25",
+   "c": "2013-12-11",
+   "d": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Promet",
+   "k": [
+    "alerting",
+    "analytics",
+    "business-intelligence",
+    "dashboard",
+    "data-visualization",
+    "elasticsearch",
+    "go",
+    "grafana"
+   ],
+   "p": [
+    "linux"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v13.4.1",
+   "a": "2026-12-22"
+  },
   "grafana/k6-studio": {
    "p": [
     "macos"
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "grafana/pyroscope": {
+   "s": 11775,
+   "f": 857,
+   "l": "Go",
+   "u": "2026-12-25",
+   "c": "2020-12-31",
+   "d": "Continuous Profiling Platform. Debug performance issues down to a single line of code",
+   "k": [
+    "continuous-profiling",
+    "developer-tools",
+    "devops",
+    "find-bottlenecks",
+    "golang",
+    "hacktoberfest",
+    "linux",
+    "monitoring"
+   ],
+   "p": [
+    "linux"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v2.5.1",
+   "a": "2026-12-03"
   },
   "gramps-project/gramps": {
    "p": [
@@ -43260,6 +43382,33 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "grapedjuice/ytm-rs": {
+   "s": 6492,
+   "f": 578,
+   "l": "Rust",
+   "u": "2026-12-25",
+   "c": "2026-10-06",
+   "d": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+   "k": [
+    "cross-platform",
+    "desktop-app",
+    "discord-rich-presence",
+    "egui",
+    "electron-alternative",
+    "lastfm",
+    "linux",
+    "lyrics"
+   ],
+   "p": [
+    "linux",
+    "windows",
+    "macos"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v0.5.0",
+   "a": "2026-12-21"
   },
   "grassmunk/chicago95": {
    "p": [
@@ -44108,7 +44257,7 @@
    "at": "2026-12-25"
   },
   "helix-editor/helix": {
-   "s": 47423,
+   "s": 47426,
    "f": 4031,
    "l": "Rust",
    "u": "2026-11-30",
@@ -44168,12 +44317,87 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "hellzerg/optimizer": {
+   "s": 19028,
+   "f": 1257,
+   "l": "C#",
+   "u": "2026-12-19",
+   "c": "2017-09-13",
+   "d": "The finest Windows Optimizer",
+   "k": [
+    "cleanup",
+    "hosts-file",
+    "optimize",
+    "privacy",
+    "registry-hacks",
+    "registry-tweaks",
+    "startup-items",
+    "toolbox"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "18.1",
+   "a": "2026-12-19"
+  },
   "henriquecouto/calendar-sync": {
    "p": [
     "android"
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "henrypp/memreduct": {
+   "s": 11900,
+   "f": 671,
+   "l": "C",
+   "u": "2026-12-25",
+   "c": "2014-12-15",
+   "d": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+   "k": [
+    "cleaner",
+    "foss",
+    "mem-reduct",
+    "memory",
+    "memory-management",
+    "memory-monitoring",
+    "monitor",
+    "windows"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v.3.5.2",
+   "a": "2025-04-01"
+  },
+  "henrypp/simplewall": {
+   "s": 9543,
+   "f": 683,
+   "l": "C",
+   "u": "2026-12-24",
+   "c": "2016-08-18",
+   "d": "Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer.",
+   "k": [
+    "arm64",
+    "firewall",
+    "foss",
+    "network",
+    "simplewall",
+    "wfp",
+    "win64",
+    "windows"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v.3.8.7",
+   "a": "2025-08-08"
   },
   "hensm/fx_cast": {
    "p": [
@@ -44301,6 +44525,39 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "hiddify/hiddify-app": {
+   "s": 35415,
+   "f": 3378,
+   "l": "Dart",
+   "u": "2026-12-25",
+   "c": "2023-05-21",
+   "d": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-f",
+   "k": [
+    "clash",
+    "clashmeta",
+    "ech",
+    "hysteria",
+    "hysteria2",
+    "proxy",
+    "reality",
+    "shadowsocks"
+   ],
+   "p": [
+    "android",
+    "linux",
+    "ios",
+    "macos",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "5.9.15",
+   "a": "2026-11-19",
+   "v": "2026-12-25",
+   "pk": "app.hiddify.com",
+   "tv": true,
+   "sz": 64.1
+  },
   "highagency/pen-desktop-releases": {
    "p": [
     "macos"
@@ -44329,12 +44586,57 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "hindsightai/hindsight": {
+   "s": 76393,
+   "f": 9308,
+   "l": "Python",
+   "u": "2026-12-24",
+   "c": "2025-10-30",
+   "d": "Hindsight: Agent Memory That Learns",
+   "k": [
+    "agentic-ai",
+    "agents",
+    "ai-memory",
+    "memory"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.4.1",
+   "a": "2026-12-22"
+  },
   "hiraethclub/FlareEnough": {
    "p": [
     "android"
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "hiroi-sora/Umi-OCR": {
+   "s": 49711,
+   "f": 4849,
+   "l": "Python",
+   "u": "2025-11-20",
+   "c": "2022-03-28",
+   "d": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
+   "k": [
+    "ocr",
+    "ocr-python",
+    "paddleocr",
+    "qml",
+    "qt",
+    "screenshot",
+    "umi-ocr"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v2.1.5",
+   "a": "2025-03-25"
   },
   "hiroshiyui/GuilelessBopomofo": {
    "p": [
@@ -44670,6 +44972,32 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "huanghaibin-dev/CalendarView": {
+   "s": 9414,
+   "f": 1832,
+   "l": "Java",
+   "u": "2025-12-04",
+   "c": "2017-03-11",
+   "d": "RecyclerView? ListView or ViewGroup? No, it's Canvas! Ultra performance and free customization interface! Vertical and horizontal, Fast rend",
+   "k": [
+    "android",
+    "calendar",
+    "calendar-api",
+    "calendar-component",
+    "calendar-view",
+    "calendar-widget",
+    "calendarview"
+   ],
+   "p": [
+    "android"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "latest",
+   "a": "2025-02-07",
+   "x": 1,
+   "v": "2026-12-25"
+  },
   "huanguan1978/ft": {
    "p": [
     "linux"
@@ -44937,6 +45265,31 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "iOfficeAI/OfficeCLI": {
+   "s": 34331,
+   "f": 2362,
+   "l": "C#",
+   "u": "2026-12-22",
+   "c": "2026-03-15",
+   "d": "OfficeCLI is the first and best Office suite purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free",
+   "k": [
+    "agent",
+    "ai",
+    "claude-code",
+    "cli",
+    "codex",
+    "docx",
+    "excel",
+    "office"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.0.166",
+   "a": "2026-12-22"
   },
   "iSlammedMyKindle/godotGem": {
    "p": [
@@ -45253,6 +45606,29 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "iina/iina": {
+   "s": 47684,
+   "f": 3048,
+   "l": "Swift",
+   "u": "2026-12-24",
+   "c": "2016-12-19",
+   "d": "The modern video player for macOS.",
+   "k": [
+    "hacktoberfest",
+    "macos",
+    "mpv",
+    "swift",
+    "video",
+    "video-player"
+   ],
+   "p": [
+    "macos"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.5.2",
+   "a": "2026-11-29"
+  },
   "iionel/Visu": {
    "p": [
     "linux"
@@ -45387,8 +45763,8 @@
    "at": "2026-12-25"
   },
   "immich-app/immich": {
-   "s": 124006,
-   "f": 8086,
+   "s": 124011,
+   "f": 8087,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2022-02-03",
@@ -45408,8 +45784,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.1",
+   "v": "2026-12-25",
+   "pk": "app.alextran.immich",
+   "sz": 70.6
   },
   "imolorhe/altair": {
    "p": [
@@ -45509,6 +45887,31 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "infiniflow/ragflow": {
+   "s": 95884,
+   "f": 11720,
+   "l": "Go",
+   "u": "2026-12-25",
+   "c": "2023-12-12",
+   "d": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+   "k": [
+    "agent-harness",
+    "agent-native-database",
+    "agentic-ai",
+    "agentic-retrieval",
+    "agentic-search",
+    "ai",
+    "ai-agents",
+    "context-engine"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.1.0",
+   "a": "2026-12-07"
+  },
   "infinitered/reactotron": {
    "p": [
     "macos"
@@ -45588,7 +45991,7 @@
    "at": "2026-12-25"
   },
   "insidegui/VirtualBuddy": {
-   "s": 9227,
+   "s": 9226,
    "f": 286,
    "l": "Swift",
    "u": "2026-12-23",
@@ -45988,6 +46391,31 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "itsfatduck/optimizerDuck": {
+   "s": 14967,
+   "f": 657,
+   "l": "C#",
+   "u": "2026-12-24",
+   "c": "2025-10-31",
+   "d": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+   "k": [
+    "csharp",
+    "debloat",
+    "dotnet",
+    "gaming",
+    "open-source",
+    "optimization",
+    "optimizer",
+    "optimizerduck"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v2.30.0",
+   "a": "2026-12-05"
+  },
   "itsluminous/ClearSMS": {
    "p": [
     "android"
@@ -46282,6 +46710,33 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "jamiepine/voicebox": {
+   "s": 63704,
+   "f": 8100,
+   "l": "Python",
+   "u": "2026-12-16",
+   "c": "2026-01-25",
+   "d": "The open-source AI voice studio. Clone, dictate, create.",
+   "k": [
+    "ai",
+    "cuda",
+    "mlx",
+    "qwen3-tts",
+    "qwen3-tts-ui",
+    "voice-ai",
+    "voice-clone",
+    "whisper"
+   ],
+   "p": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v0.7.3",
+   "a": "2026-12-11"
+  },
   "jamovi/jamovi": {
    "p": [
     "linux"
@@ -46333,7 +46788,7 @@
    "at": "2026-12-25"
   },
   "janhq/jan": {
-   "s": 46877,
+   "s": 46876,
    "f": 3376,
    "l": "Rust",
    "u": "2026-11-23",
@@ -46617,6 +47072,22 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "jdx/mise": {
+   "s": 37404,
+   "f": 1583,
+   "l": "Rust",
+   "u": "2026-12-25",
+   "c": "2023-01-09",
+   "d": "dev tools, env vars, task runner",
+   "k": [],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v2026.12.18",
+   "a": "2026-12-25"
+  },
   "jeff-schumann/EasyDMG": {
    "p": [
     "macos"
@@ -46681,7 +47152,7 @@
    "at": "2026-12-25"
   },
   "jellyfin/jellyfin": {
-   "s": 60906,
+   "s": 60908,
    "f": 6048,
    "l": "C#",
    "u": "2026-12-25",
@@ -46881,6 +47352,33 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "jev-chat/jev-chat-jarvis": {
+   "s": 8741,
+   "f": 1372,
+   "l": "Kotlin",
+   "u": "2026-11-05",
+   "c": "2026-09-21",
+   "d": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You ",
+   "k": [
+    "accessibility-service",
+    "ai-assistant",
+    "android",
+    "chat-assistant",
+    "chat-copilot",
+    "llm",
+    "ocr",
+    "qq"
+   ],
+   "p": [
+    "android"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.7",
+   "a": "2026-10-05",
+   "x": 1,
+   "v": "2026-12-25"
+  },
   "jevonlongdell/nztides": {
    "p": [
     "android"
@@ -46929,6 +47427,33 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "jgm/pandoc": {
+   "s": 47383,
+   "f": 4086,
+   "l": "Haskell",
+   "u": "2026-12-24",
+   "c": "2010-03-20",
+   "d": "Universal markup converter",
+   "k": [
+    "commonmark",
+    "converter",
+    "document",
+    "haskell",
+    "markdown",
+    "markup",
+    "pandoc",
+    "presentation"
+   ],
+   "p": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "3.15",
+   "a": "2026-12-17"
   },
   "jgraph/drawio-desktop": {
    "s": 64607,
@@ -47386,7 +47911,7 @@
    "at": "2026-12-25"
   },
   "jordanbaird/Ice": {
-   "s": 30286,
+   "s": 30287,
    "f": 1095,
    "l": "Swift",
    "u": "2026-10-06",
@@ -47674,6 +48199,24 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "jqlang/jq": {
+   "s": 36542,
+   "f": 2045,
+   "l": "C",
+   "u": "2026-12-23",
+   "c": "2012-07-18",
+   "d": "Command-line JSON processor",
+   "k": [
+    "jq"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "jq-1.8.2",
+   "a": "2026-06-20"
+  },
   "jqssun/android-airplay-server": {
    "p": [
     "android"
@@ -47835,6 +48378,27 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "juanfont/headscale": {
+   "s": 47351,
+   "f": 2697,
+   "l": "Go",
+   "u": "2026-12-25",
+   "c": "2020-06-21",
+   "d": "An open source, self-hosted implementation of the Tailscale control server",
+   "k": [
+    "tailscale",
+    "tailscale-control-server",
+    "tailscale-server",
+    "wireguard"
+   ],
+   "p": [
+    "linux"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v0.29.9",
+   "a": "2026-12-22"
+  },
   "juanro49/FeedTV": {
    "p": [
     "android"
@@ -47885,10 +48449,10 @@
    "at": "2026-12-25"
   },
   "jundot/omlx": {
-   "s": 26284,
+   "s": 26288,
    "f": 2537,
    "l": "Python",
-   "u": "2026-12-23",
+   "u": "2026-12-25",
    "c": "2026-02-13",
    "d": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
    "k": [
@@ -47904,6 +48468,32 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "junegunn/fzf": {
+   "s": 85004,
+   "f": 3111,
+   "l": "Go",
+   "u": "2026-12-25",
+   "c": "2013-10-23",
+   "d": ":cherry_blossom: A command-line fuzzy finder",
+   "k": [
+    "bash",
+    "cli",
+    "fish",
+    "fzf",
+    "go",
+    "neovim",
+    "tmux",
+    "unix"
+   ],
+   "p": [
+    "windows",
+    "linux"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v0.76.0",
+   "a": "2026-12-14"
   },
   "junjunguo/PocketMaps": {
    "p": [
@@ -48273,7 +48863,7 @@
    "at": "2026-12-25"
   },
   "kando-menu/kando": {
-   "s": 6879,
+   "s": 6880,
    "f": 276,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -48330,6 +48920,34 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "karlstav/cava": {
+   "s": 6610,
+   "f": 310,
+   "l": "C",
+   "u": "2026-12-19",
+   "c": "2014-03-16",
+   "d": "Cross-platform Audio Visualizer",
+   "k": [
+    "alsa",
+    "audio-visualizer",
+    "freebsd",
+    "glsl-shaders",
+    "linux",
+    "macos",
+    "ncurses",
+    "pipewire"
+   ],
+   "p": [
+    "android",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "1.0.0",
+   "a": "2026-06-13",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "karmugilen/torrent-player": {
    "p": [
@@ -48402,7 +49020,7 @@
    "at": "2026-12-25"
   },
   "keepassxreboot/keepassxc": {
-   "s": 30853,
+   "s": 30854,
    "f": 2172,
    "l": "C++",
    "u": "2026-12-23",
@@ -48783,7 +49401,7 @@
    "at": "2026-12-25"
   },
   "kingToolbox/WindTerm": {
-   "s": 32932,
+   "s": 32933,
    "f": 2531,
    "l": "C",
    "u": "2025-03-11",
@@ -48860,6 +49478,31 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "kivy/kivy": {
+   "s": 19031,
+   "f": 3165,
+   "l": "Python",
+   "u": "2026-12-25",
+   "c": "2010-11-03",
+   "d": "Open source UI framework written in Python, running on Windows, Linux, macOS, Android and iOS",
+   "k": [
+    "android",
+    "app",
+    "framework",
+    "games-development",
+    "ios",
+    "kivy",
+    "linux",
+    "macos"
+   ],
+   "p": [
+    "macos"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "2.3.2",
+   "a": "2026-11-08"
   },
   "kiwix/kiwix-android": {
    "p": [
@@ -48981,6 +49624,33 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "koala73/worldmonitor": {
+   "s": 96186,
+   "f": 14737,
+   "l": "TypeScript",
+   "u": "2026-12-25",
+   "c": "2026-01-08",
+   "d": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ",
+   "k": [
+    "agent",
+    "ai",
+    "dashboard",
+    "gemini-cli-extension",
+    "geopolitics",
+    "mcp",
+    "mcp-server",
+    "monitoring"
+   ],
+   "p": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v2.11.11",
+   "a": "2026-12-07"
+  },
   "koelleChristian/trickytripper": {
    "p": [
     "android"
@@ -49017,7 +49687,7 @@
    "at": "2026-12-25"
   },
   "komi-store/komi-store": {
-   "s": 26825,
+   "s": 26831,
    "f": 983,
    "l": "Kotlin",
    "u": "2026-12-19",
@@ -49038,8 +49708,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.4",
+   "v": "2026-12-25",
+   "pk": "zed.rainxch.githubstore",
+   "sz": 42.7
   },
   "kong/insomnia": {
    "p": [
@@ -49186,7 +49858,7 @@
    "at": "2026-12-25"
   },
   "kovidgoyal/kitty": {
-   "s": 36231,
+   "s": 36230,
    "f": 1704,
    "l": "Go",
    "u": "2026-12-25",
@@ -49235,6 +49907,28 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "krallin/tini": {
+   "s": 11346,
+   "f": 555,
+   "l": "C",
+   "u": "2025-05-08",
+   "c": "2015-02-27",
+   "d": "A tiny but valid `init` for containers",
+   "k": [
+    "c",
+    "docker",
+    "init",
+    "init-system",
+    "linux"
+   ],
+   "p": [
+    "linux"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v0.19.0",
+   "a": "2020-04-19"
   },
   "kravich/notepadng": {
    "p": [
@@ -49622,7 +50316,7 @@
    "at": "2026-12-25"
   },
   "langflow-ai/langflow": {
-   "s": 157491,
+   "s": 157492,
    "f": 10540,
    "l": "Python",
    "u": "2026-12-25",
@@ -49642,6 +50336,31 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "langgenius/dify": {
+   "s": 163705,
+   "f": 25981,
+   "l": "Python",
+   "u": "2026-12-25",
+   "c": "2023-04-12",
+   "d": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho",
+   "k": [
+    "agent",
+    "agentic-ai",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "automation",
+    "claude",
+    "deepseek"
+   ],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "1.21.1",
+   "a": "2026-12-25"
+  },
   "lanmessenger/lanmessenger": {
    "p": [
     "linux"
@@ -49657,7 +50376,7 @@
    "at": "2026-12-25"
   },
   "lapce/lapce": {
-   "s": 39280,
+   "s": 39281,
    "f": 1373,
    "l": "Rust",
    "u": "2026-12-25",
@@ -49773,6 +50492,27 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "lbjlaq/Antigravity-Manager": {
+   "s": 35878,
+   "f": 3721,
+   "l": "Rust",
+   "u": "2026-12-25",
+   "c": "2025-11-26",
+   "d": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React",
+   "k": [
+    "account-manager",
+    "antigravity"
+   ],
+   "p": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v5.0.8",
+   "a": "2026-12-21"
   },
   "lbockaj/DumberKit-Calculator": {
    "p": [
@@ -49941,6 +50681,60 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "lencx/ChatGPT": {
+   "s": 54831,
+   "f": 6159,
+   "l": "Rust",
+   "u": "2024-08-29",
+   "c": "2022-12-07",
+   "d": "❄️ ChatGPT Desktop Application (Mac, Windows and Linux)",
+   "k": [
+    "ai",
+    "app",
+    "application",
+    "chatgpt",
+    "desktop-app",
+    "gpt",
+    "gpt-3",
+    "linux"
+   ],
+   "p": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.1.0",
+   "a": "2023-08-03"
+  },
+  "lencx/Noi": {
+   "s": 9093,
+   "f": 715,
+   "l": "TypeScript",
+   "u": "2026-08-21",
+   "c": "2023-10-16",
+   "d": "🚀 Less chaos. More flow.",
+   "k": [
+    "ai",
+    "application",
+    "browser",
+    "chatgpt",
+    "claude",
+    "copilot",
+    "deepseek",
+    "extension"
+   ],
+   "p": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v1.1.0",
+   "a": "2026-01-15"
   },
   "lendl/quiet-grid": {
    "p": [
@@ -50126,7 +50920,7 @@
    "at": "2026-12-25"
   },
   "libracoder/kiri": {
-   "s": 19004,
+   "s": 19003,
    "f": 951,
    "l": "Rust",
    "u": "2026-12-25",
@@ -50155,7 +50949,7 @@
    "at": "2026-12-25"
   },
   "libre-tube/LibreTube": {
-   "s": 13234,
+   "s": 13235,
    "f": 758,
    "l": "Kotlin",
    "u": "2026-12-16",
@@ -50175,8 +50969,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "32.1",
+   "v": "2026-12-25",
+   "pk": "com.github.libretube",
+   "tv": true,
+   "sz": 8.8
   },
   "librekeys/picoforge": {
    "p": [
@@ -50184,6 +50981,34 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "librepods-org/librepods": {
+   "s": 31396,
+   "f": 1986,
+   "l": "Kotlin",
+   "u": "2026-12-07",
+   "c": "2024-09-26",
+   "d": "AirPods liberated from Apple's ecosystem.",
+   "k": [
+    "accessiblity",
+    "airpods",
+    "android",
+    "battery-monitor",
+    "conversational-awareness",
+    "ear-detection",
+    "hearing-aid",
+    "hearing-aids"
+   ],
+   "p": [
+    "android"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "1.0.4",
+   "a": "2026-10-16",
+   "v": "2026-12-25",
+   "pk": "me.kavishdevar.librepods",
+   "sz": 13.0
   },
   "librerandonaut/librerandonaut": {
    "p": [
@@ -50262,6 +51087,31 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "lightpanda-io/browser": {
+   "s": 43856,
+   "f": 2254,
+   "l": "Zig",
+   "u": "2026-12-25",
+   "c": "2023-02-07",
+   "d": "Lightpanda: the headless browser designed for AI and automation",
+   "k": [
+    "browser",
+    "browser-automation",
+    "cdp",
+    "headless",
+    "lightpanda",
+    "playwright",
+    "puppeteer",
+    "zig"
+   ],
+   "p": [
+    "linux"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "1.0.10",
+   "a": "2026-12-18"
   },
   "ligi/IPFSDroid": {
    "p": [
@@ -50368,6 +51218,31 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "linearmouse/linearmouse": {
+   "s": 7381,
+   "f": 221,
+   "l": "Swift",
+   "u": "2026-12-23",
+   "c": "2021-06-10",
+   "d": "The mouse and trackpad utility for Mac.",
+   "k": [
+    "acceleration",
+    "cursor",
+    "mac",
+    "macos",
+    "mouse",
+    "productivity",
+    "scrolling",
+    "sensitivity"
+   ],
+   "p": [
+    "macos"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v0.14.0",
+   "a": "2026-12-19"
+  },
   "linesoft2/open2share": {
    "p": [
     "android"
@@ -50381,6 +51256,33 @@
    ],
    "src": "catalog",
    "at": "2026-12-25"
+  },
+  "linshenkx/prompt-optimizer": {
+   "s": 44104,
+   "f": 4921,
+   "l": "TypeScript",
+   "u": "2026-12-25",
+   "c": "2025-02-12",
+   "d": "An AI prompt optimizer for writing better prompts and getting better AI results.",
+   "k": [
+    "ai-prompts",
+    "ai-tools",
+    "llm",
+    "prompt",
+    "prompt-engineering",
+    "prompt-optimization",
+    "prompt-optimizer",
+    "prompt-testing"
+   ],
+   "p": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "v2.19.4",
+   "a": "2026-12-22"
   },
   "linux-colonel/AdminControl": {
    "p": [
@@ -50537,6 +51439,22 @@
    "src": "catalog",
    "at": "2026-12-25"
   },
+  "llvm/llvm-project": {
+   "s": 41976,
+   "f": 20408,
+   "l": "LLVM",
+   "u": "2026-12-25",
+   "c": "2016-12-07",
+   "d": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
+   "k": [],
+   "p": [
+    "windows"
+   ],
+   "src": "releases+github",
+   "at": "2026-12-25",
+   "t": "llvmorg-23.1.8",
+   "a": "2026-12-15"
+  },
   "lmj0011/save-on-device": {
    "p": [
     "android"
@@ -50600,8 +51518,8 @@
    "a": "2026-12-20"
   },
   "localsend/localsend": {
-   "s": 106231,
-   "f": 6257,
+   "s": 106239,
+   "f": 6258,
    "l": "Dart",
    "u": "2026-12-14",
    "c": "2022-12-16",
@@ -50619,8 +51537,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.19.1",
+   "v": "2026-12-25",
+   "pk": "org.localsend.localsend_app",
+   "tv": true,
+   "sz": 44.7
   },
   "lockbook/lockbook": {
    "p": [
@@ -50666,7 +51587,7 @@
    "at": "2026-12-25"
   },
   "logseq/logseq": {
-   "s": 46062,
+   "s": 46066,
    "f": 2932,
    "l": "Clojure",
    "u": "2026-12-25",
@@ -51279,7 +52200,7 @@
    "at": "2026-12-25"
   },
   "lyswhut/lx-music-desktop": {
-   "s": 56764,
+   "s": 56766,
    "f": 7233,
    "l": "TypeScript",
    "u": "2026-12-12",
@@ -52133,7 +53054,7 @@
    "at": "2026-12-25"
   },
   "marktext/marktext": {
-   "s": 65292,
+   "s": 65291,
    "f": 4858,
    "l": "TypeScript",
    "u": "2026-12-16",
@@ -52646,8 +53567,8 @@
    "at": "2026-12-25"
   },
   "maxrave-dev/SimpMusic": {
-   "s": 15156,
-   "f": 923,
+   "s": 15161,
+   "f": 924,
    "l": "Kotlin",
    "u": "2026-12-22",
    "c": "2023-04-15",
@@ -52667,8 +53588,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.9.0",
+   "v": "2026-12-25",
+   "pk": "com.maxrave.simpmusic",
+   "sz": 54.8
   },
   "maxwhipw/marmalade-stt-android": {
    "p": [
@@ -53298,10 +54221,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v0.3.19.252432",
+   "t": "0.3.19.52225-hw",
    "a": "2026-12-21",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.android.vending",
+   "sz": 4.0
   },
   "microg/NominatimGeocoderBackend": {
    "p": [
@@ -53407,7 +54331,7 @@
   },
   "microsoft/vscode": {
    "s": 194658,
-   "f": 43494,
+   "f": 43493,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2015-09-03",
@@ -53475,7 +54399,7 @@
    "at": "2026-12-25"
   },
   "mifi/lossless-cut": {
-   "s": 47568,
+   "s": 47574,
    "f": 2479,
    "l": "TypeScript",
    "u": "2026-12-16",
@@ -53547,10 +54471,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v0.21.3",
+   "t": "0.21.3",
    "a": "2026-10-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "app.mihon",
+   "sz": 26.5
   },
   "miiton/Cica": {
    "p": [
@@ -54325,8 +55250,8 @@
    "at": "2026-12-25"
   },
   "moeru-ai/airi": {
-   "s": 52588,
-   "f": 5321,
+   "s": 52589,
+   "f": 5322,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2024-12-01",
@@ -54418,8 +55343,8 @@
    "at": "2026-12-25"
   },
   "momenbasel/PureMac": {
-   "s": 8905,
-   "f": 508,
+   "s": 8907,
+   "f": 509,
    "l": "Swift",
    "u": "2026-12-25",
    "c": "2026-04-08",
@@ -54751,7 +55676,7 @@
    "at": "2026-12-25"
   },
   "mpv-player/mpv": {
-   "s": 38771,
+   "s": 38772,
    "f": 3786,
    "l": "C",
    "u": "2026-12-21",
@@ -55281,7 +56206,7 @@
    "at": "2026-12-25"
   },
   "mullvad/mullvadvpn-app": {
-   "s": 7965,
+   "s": 7966,
    "f": 602,
    "l": "Rust",
    "u": "2026-12-25",
@@ -56027,8 +56952,8 @@
    "at": "2026-12-25"
   },
   "neovim/neovim": {
-   "s": 104514,
-   "f": 7408,
+   "s": 104517,
+   "f": 7409,
    "l": "Vim Script",
    "u": "2026-12-25",
    "c": "2014-01-31",
@@ -56285,7 +57210,7 @@
    "at": "2026-12-25"
   },
   "nexu-io/open-design": {
-   "s": 113509,
+   "s": 113516,
    "f": 12688,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -57340,7 +58265,7 @@
    "at": "2026-12-25"
   },
   "nukeop/nuclear": {
-   "s": 19217,
+   "s": 19218,
    "f": 1366,
    "l": "TypeScript",
    "u": "2026-12-23",
@@ -57663,8 +58588,8 @@
    "at": "2026-12-25"
   },
   "obsproject/obs-studio": {
-   "s": 81673,
-   "f": 11723,
+   "s": 81676,
+   "f": 11724,
    "l": "C",
    "u": "2026-12-24",
    "c": "2013-10-01",
@@ -57896,7 +58821,7 @@
    "at": "2026-12-25"
   },
   "olive-editor/olive": {
-   "s": 9178,
+   "s": 9179,
    "f": 626,
    "l": "C++",
    "u": "2024-12-05",
@@ -57941,7 +58866,7 @@
    "at": "2026-12-25"
   },
   "ollama/ollama": {
-   "s": 191364,
+   "s": 191366,
    "f": 19884,
    "l": "Go",
    "u": "2026-12-25",
@@ -58014,7 +58939,7 @@
    "at": "2026-12-25"
   },
   "omlahore/RemoveMacAI": {
-   "s": 6959,
+   "s": 6961,
    "f": 200,
    "l": "Swift",
    "u": "2026-12-25",
@@ -58213,10 +59138,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v6.4.1",
+   "t": "6.4.1",
    "a": "2026-11-18",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "me.him188.ani",
+   "sz": 64.5
   },
   "open-cogsci/OpenSesame": {
    "p": [
@@ -58276,8 +59202,8 @@
    "at": "2026-12-25"
   },
   "openai/codex": {
-   "s": 140026,
-   "f": 22179,
+   "s": 140032,
+   "f": 22180,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2025-04-13",
@@ -58364,7 +59290,7 @@
    "at": "2026-12-25"
   },
   "openclaw/openclaw": {
-   "s": 396785,
+   "s": 396788,
    "f": 83292,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -58569,7 +59495,7 @@
    "at": "2026-12-25"
   },
   "openscad/openscad": {
-   "s": 10999,
+   "s": 11001,
    "f": 1802,
    "l": "C++",
    "u": "2026-12-25",
@@ -58718,8 +59644,8 @@
    "at": "2026-12-25"
   },
   "organicmaps/organicmaps": {
-   "s": 16434,
-   "f": 1818,
+   "s": 16435,
+   "f": 1819,
    "l": "C++",
    "u": "2026-12-25",
    "c": "2020-12-27",
@@ -58740,8 +59666,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2026.12.23-1-Web",
+   "v": "2026-12-25",
+   "pk": "app.organicmaps.web",
+   "sz": 63.1
   },
   "orgsonai/z2term": {
    "p": [
@@ -60090,8 +61018,8 @@
    "at": "2026-12-25"
   },
   "pingdotgg/t3code": {
-   "s": 111769,
-   "f": 18444,
+   "s": 111832,
+   "f": 18449,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2026-02-08",
@@ -60578,10 +61506,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v3.5.0",
+   "t": "3.5.0.260224",
    "a": "2026-02-14",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "cn.ppps.forwarder",
+   "sz": 18.5
   },
   "ppy/osu": {
    "p": [
@@ -61280,8 +62209,8 @@
    "at": "2026-12-25"
   },
   "qarmin/czkawka": {
-   "s": 36579,
-   "f": 1327,
+   "s": 36581,
+   "f": 1328,
    "l": "Rust",
    "u": "2026-12-24",
    "c": "2020-09-01",
@@ -61310,7 +62239,7 @@
    "at": "2026-12-25"
   },
   "qbittorrent/qBittorrent": {
-   "s": 43068,
+   "s": 43069,
    "f": 5110,
    "l": "C++",
    "u": "2026-12-24",
@@ -61384,8 +62313,8 @@
    "at": "2026-12-25"
   },
   "qier222/YesPlayMusic": {
-   "s": 34197,
-   "f": 4690,
+   "s": 34198,
+   "f": 4691,
    "l": "Go",
    "u": "2026-12-21",
    "c": "2020-10-09",
@@ -63770,8 +64699,8 @@
    "at": "2026-12-25"
   },
   "rustdesk/rustdesk": {
-   "s": 137537,
-   "f": 22751,
+   "s": 137542,
+   "f": 22753,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2020-09-28",
@@ -63793,8 +64722,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.5",
+   "v": "2026-12-25",
+   "pk": "com.carriez.flutter_hbb",
+   "sz": 75.5
   },
   "rustemar/voice-keyboard": {
    "p": [
@@ -64203,7 +65134,7 @@
    "at": "2026-12-25"
   },
   "samolego/Canta": {
-   "s": 8798,
+   "s": 8799,
    "f": 218,
    "l": "Kotlin",
    "u": "2026-12-23",
@@ -65072,7 +66003,7 @@
    "at": "2026-12-25"
   },
   "shadowsocks/shadowsocks-android": {
-   "s": 36907,
+   "s": 36908,
    "f": 11350,
    "l": "Kotlin",
    "u": "2026-08-09",
@@ -65108,7 +66039,7 @@
    "at": "2026-12-25"
   },
   "shadps4-emu/shadPS4": {
-   "s": 34564,
+   "s": 34563,
    "f": 2972,
    "l": "C++",
    "u": "2026-12-25",
@@ -67163,7 +68094,7 @@
    "at": "2026-12-25"
   },
   "storytold/artcraft": {
-   "s": 44287,
+   "s": 44291,
    "f": 6706,
    "l": "Rust",
    "u": "2026-12-24",
@@ -67190,8 +68121,8 @@
    "at": "2026-12-25"
   },
   "storytold/craft-anything": {
-   "s": 55837,
-   "f": 10917,
+   "s": 55848,
+   "f": 10918,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2026-10-31",
@@ -67281,8 +68212,8 @@
    "at": "2026-12-25"
   },
   "storytold/photocraft": {
-   "s": 85934,
-   "f": 14860,
+   "s": 85945,
+   "f": 14864,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2026-09-30",
@@ -67725,7 +68656,7 @@
    "at": "2026-12-25"
   },
   "super-productivity/super-productivity": {
-   "s": 24930,
+   "s": 24931,
    "f": 2512,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -68042,7 +68973,7 @@
    "at": "2026-12-25"
   },
   "t8y2/dbx": {
-   "s": 34600,
+   "s": 34601,
    "f": 3096,
    "l": "Rust",
    "u": "2026-12-25",
@@ -68289,8 +69220,8 @@
    "at": "2026-12-25"
   },
   "tashfeenahmed/freellmapi": {
-   "s": 68884,
-   "f": 10575,
+   "s": 68911,
+   "f": 10579,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2026-04-21",
@@ -68464,7 +69395,7 @@
    "at": "2026-12-25"
   },
   "team-spotube/spotube": {
-   "s": 51540,
+   "s": 51543,
    "f": 2486,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -68697,8 +69628,8 @@
    "at": "2026-12-25"
   },
   "termux/termux-app": {
-   "s": 67852,
-   "f": 8854,
+   "s": 67857,
+   "f": 8855,
    "l": "Java",
    "u": "2026-12-19",
    "c": "2015-10-23",
@@ -68882,7 +69813,7 @@
   },
   "thaw-app/Thaw": {
    "s": 13407,
-   "f": 411,
+   "f": 412,
    "l": "Swift",
    "u": "2026-12-25",
    "c": "2026-01-29",
@@ -69236,7 +70167,7 @@
   },
   "thunderbird/thunderbird-android": {
    "s": 14457,
-   "f": 2960,
+   "f": 2961,
    "l": "Kotlin",
    "u": "2026-12-23",
    "c": "2011-02-04",
@@ -69252,8 +70183,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "26.1",
+   "v": "2026-12-25",
+   "pk": "com.fsck.k9",
+   "sz": 10.7
   },
   "thuryn/your-local-weather": {
    "p": [
@@ -69424,7 +70357,7 @@
    "at": "2026-12-25"
   },
   "tinyhumansai/openhuman": {
-   "s": 43331,
+   "s": 43332,
    "f": 4248,
    "l": "Rust",
    "u": "2026-12-15",
@@ -69730,7 +70663,7 @@
    "at": "2026-12-25"
   },
   "toeverything/AFFiNE": {
-   "s": 83307,
+   "s": 83305,
    "f": 6029,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -69890,7 +70823,7 @@
    "at": "2026-12-25"
   },
   "tonyantony300/dashbeam": {
-   "s": 10580,
+   "s": 10581,
    "f": 640,
    "l": "Rust",
    "u": "2026-12-18",
@@ -69927,8 +70860,8 @@
    "at": "2026-12-25"
   },
   "topjohnwu/Magisk": {
-   "s": 65081,
-   "f": 19958,
+   "s": 65084,
+   "f": 19959,
    "l": "Kotlin",
    "u": "2026-12-17",
    "c": "2016-09-08",
@@ -70263,7 +71196,7 @@
    "at": "2026-12-25"
   },
   "trycua/cua": {
-   "s": 37077,
+   "s": 37079,
    "f": 2822,
    "l": "Rust",
    "u": "2026-12-25",
@@ -70982,7 +71915,7 @@
    "at": "2026-12-25"
   },
   "unslothai/unsloth": {
-   "s": 85177,
+   "s": 85180,
    "f": 7996,
    "l": "Python",
    "u": "2026-12-25",
@@ -71019,8 +71952,8 @@
    "at": "2026-12-25"
   },
   "upscayl/upscayl": {
-   "s": 54889,
-   "f": 2934,
+   "s": 54892,
+   "f": 2935,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2022-07-30",
@@ -71092,7 +72025,7 @@
    "at": "2026-12-25"
   },
   "usebruno/bruno": {
-   "s": 49007,
+   "s": 49005,
    "f": 3296,
    "l": "JavaScript",
    "u": "2026-12-24",
@@ -71151,7 +72084,7 @@
    "at": "2026-12-25"
   },
   "utmapp/UTM": {
-   "s": 37610,
+   "s": 37611,
    "f": 1960,
    "l": "Swift",
    "u": "2026-11-18",
@@ -71712,7 +72645,7 @@
    "at": "2026-12-25"
   },
   "vim/vim": {
-   "s": 41555,
+   "s": 41556,
    "f": 6268,
    "l": "Vim Script",
    "u": "2026-12-25",
@@ -72091,7 +73024,7 @@
    "at": "2026-12-25"
   },
   "vorssaint/vorssaint-utils": {
-   "s": 39978,
+   "s": 39985,
    "f": 2262,
    "l": "Swift",
    "u": "2026-12-21",
@@ -72345,7 +73278,7 @@
    "at": "2026-12-25"
   },
   "waydabber/BetterDisplay": {
-   "s": 35107,
+   "s": 35108,
    "f": 669,
    "l": "",
    "u": "2026-12-22",
@@ -72452,7 +73385,7 @@
    "at": "2026-12-25"
   },
   "webadderallorg/Recordly": {
-   "s": 38883,
+   "s": 38886,
    "f": 3246,
    "l": "TypeScript",
    "u": "2026-12-24",
@@ -72503,7 +73436,7 @@
    "at": "2026-12-25"
   },
   "webtorrent/webtorrent-desktop": {
-   "s": 10162,
+   "s": 10164,
    "f": 1042,
    "l": "JavaScript",
    "u": "2026-12-19",
@@ -73674,7 +74607,7 @@
    "at": "2026-12-25"
   },
   "yairm210/Unciv": {
-   "s": 11770,
+   "s": 11771,
    "f": 2080,
    "l": "Kotlin",
    "u": "2026-12-24",
@@ -73728,7 +74661,7 @@
    "at": "2026-12-25"
   },
   "yang991178/fluent-reader": {
-   "s": 9844,
+   "s": 9845,
    "f": 555,
    "l": "TypeScript",
    "u": "2026-10-29",
@@ -74139,7 +75072,7 @@
    "at": "2026-12-25"
   },
   "yuliskov/SmartTube": {
-   "s": 37551,
+   "s": 37553,
    "f": 2453,
    "l": "Java",
    "u": "2026-12-25",
@@ -74485,7 +75418,7 @@
    "at": "2026-12-25"
   },
   "zed-industries/zed": {
-   "s": 97617,
+   "s": 97619,
    "f": 12250,
    "l": "Rust",
    "u": "2026-12-24",
@@ -74540,7 +75473,7 @@
    "at": "2026-12-25"
   },
   "zen-browser/desktop": {
-   "s": 46594,
+   "s": 46597,
    "f": 2149,
    "l": "C++",
    "u": "2026-12-25",
@@ -74679,7 +75612,7 @@
    "at": "2026-12-25"
   },
   "zhanghai/MaterialFiles": {
-   "s": 9877,
+   "s": 9878,
    "f": 838,
    "l": "Kotlin",
    "u": "2026-10-15",
@@ -75035,8 +75968,8 @@
    "at": "2026-12-25"
   }
  },
- "n": 9604,
- "verified": 232,
- "excluded": 139,
- "tv_verified": 15
+ "n": 9639,
+ "verified": 243,
+ "excluded": 114,
+ "tv_verified": 22
 }

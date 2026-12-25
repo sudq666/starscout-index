@@ -1,23 +1,7 @@
 {
  "items": {
-  "rustdesk/rustdesk": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "immich-app/immich": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "godotengine/godot": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "localsend/localsend": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "concord-net/FlClash": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "termux/termux-app": {
@@ -29,99 +13,23 @@
    "at": "2026-12-25"
   },
   "SunshineStream/Sunshine": {
-   "why": "apk-error: aapt: 12-25 15:02:01.406  3246  3246 W zipro   : Error opening archive /tmp/apkverify-ypw1",
-   "at": "2026-12-25"
-  },
-  "JunkFood02/Seal": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ReVanced/revanced-manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:00:14.092  2504  2504 W zipro   : Error opening archive /tmp/apkverify-76wz",
    "at": "2026-12-25"
   },
   "Anuken/Mindustry": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "DuarteSantos8/openGym": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "komi-store/komi-store": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ImranR98/Obtainium": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "bggRGjQaUbCoE/PiliPlus": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "xbmc/xbmc": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "CarGuo/GSYVideoPlayer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "MetrolistGroup/Metrolist": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "organicmaps/organicmaps": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "T8RIN/ImageToolbox": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "CarGuo/gsy_github_app_flutter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Minireel/HGhub": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "maxrave-dev/SimpMusic": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "thunderbird/thunderbird-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "LawnchairLauncher/lawnchair": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "FreeRDP/FreeRDP": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "beemdevelopment/Aegis": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Notsfsssf/pixez-flutter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "libre-tube/LibreTube": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ankidroid/Anki-Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ZCShou/GoGoGo": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Team-xManager/xManager": {
@@ -245,27 +153,11 @@
    "at": "2026-12-25"
   },
   "derailed/k9s": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "pppscn/SmsForwarder": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "mihonapp/mihon": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:00:16.791  2507  2507 W zipro   : Error opening archive /tmp/apkverify-76wz",
    "at": "2026-12-25"
   },
   "pranshuparmar/witr": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "open-ani/animeko": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ersinkoc/phonebox": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:00:24.335  2517  2517 W zipro   : Error opening archive /tmp/apkverify-76wz",
    "at": "2026-12-25"
   },
   "material-components/material-components-android": {
@@ -273,15 +165,11 @@
    "at": "2026-12-25"
   },
   "quickemu-project/quickemu": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "microg/GmsCore": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:00:33.386  2525  2525 W zipro   : Error opening archive /tmp/apkverify-76wz",
    "at": "2026-12-25"
   },
   "muesli/duf": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:00:38.651  2532  2532 W zipro   : Error opening archive /tmp/apkverify-76wz",
    "at": "2026-12-25"
   },
   "recloudstream/cloudstream": {
@@ -540,23 +428,35 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "AppFuton/Futon": {
+  "huanghaibin-dev/CalendarView": {
    "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
-  "Aravinth-Earth/Payanam": {
+  "jev-chat/jev-chat-jarvis": {
    "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
-  "ArcaneChat/android": {
+  "karlstav/cava": {
    "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
-  "Arcticons-Team/Arcticons": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+  "Arjun-sna/android-permission-checker-app": {
+   "why": "no-apk-asset",
+   "at": "2026-12-25"
+  },
+  "ArtifexSoftware/mupdf-android-viewer": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "ArtifexSoftware/mupdf-android-viewer-mini": {
+   "why": "no-release",
+   "at": "2026-12-25"
+  },
+  "Arturo254/OpenTune": {
+   "why": "no-release",
    "at": "2026-12-25"
   }
  },
- "generated_at": "2026-12-25T15:02:59Z",
- "total": 139
+ "generated_at": "2026-12-25T16:01:26Z",
+ "total": 114
 }
