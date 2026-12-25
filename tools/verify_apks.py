@@ -12,8 +12,11 @@
   * 体积小于 8KB / 读不到包名 / manifest 解析失败的，标记 excluded，客户端不再展示
   * TV 判定只认 manifest 证据：LEANBACK_LAUNCHER / android.software.leanback / live_tv
 
-滚动核验（v3 起并行）：
-  * --jobs 个线程同时取包，单轮吞吐从 ~150 提到 600+（CI 默认 8 线程）
+滚动核验（v3 起并行，v3.1 起限速）：
+  * --jobs 个线程同时取包，--rate 控制整体 API 请求频率（默认 4 次/秒）
+  * 限流/5xx/超时一律按「本轮跳过」处理，绝不写成 excluded ——
+    被限流误判成"没有 release"会让条目从客户端消失，这是最危险的错
+  * 单轮通过率低于 15% 视为疑似限流，整轮数据不写回，直接报错
   * 优先级：从没核验过的按星数从高到低先核；已核验过的按上次核验时间从旧到新补
   * 已核验超过 7 天的重新排队，全量 4100 条约一夜跑完，之后每天复查一轮
 
@@ -40,16 +43,42 @@ import time
 import urllib.error
 import urllib.request
 
-UA = "StarScout-Index/3.0 (+https://github.com/sudq666/StarScout)"
+UA = "StarScout-Index/3.1 (+https://github.com/sudq666/StarScout)"
 API = "https://api.github.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 MAX_APK_BYTES = 90 * 1024 * 1024
 MIN_APK_BYTES = 8 * 1024
 RECHECK_DAYS = 7
+MIN_PASS_RATE = 0.15
 
 STOP = threading.Event()
 LOCK = threading.Lock()
+LIMIT = None
+
+
+class RateLimited(Exception):
+    """被 GitHub 限流或临时不可用，本轮跳过该条目，不写结论。"""
+
+
+class Limiter:
+    """全局请求节流：保证整体不超过 per_sec 次/秒，避免撞 GitHub 二级限流。"""
+
+    def __init__(self, per_sec: float):
+        self.interval = 1.0 / max(0.5, float(per_sec))
+        self.next_at = 0.0
+
+    def wait(self):
+        with LOCK:
+            now = time.time()
+            if now < self.next_at:
+                delay = self.next_at - now
+                self.next_at += self.interval
+            else:
+                delay = 0.0
+                self.next_at = now + self.interval
+        if delay > 0:
+            time.sleep(delay)
 
 
 def today() -> str:
@@ -61,6 +90,8 @@ def now_iso() -> str:
 
 
 def gh(path: str, token: str):
+    if LIMIT is not None:
+        LIMIT.wait()
     req = urllib.request.Request(API + path, headers={
         "Accept": "application/vnd.github+json",
         "User-Agent": UA,
@@ -72,17 +103,27 @@ def gh(path: str, token: str):
 
 
 def gh_quiet(path: str, token: str):
-    for attempt in range(2):
+    """返回 (data, status)。status: ok / missing / transient。transient 绝不写成排除。"""
+    for attempt in range(4):
         try:
-            return gh(path, token)
+            return gh(path, token), "ok"
         except urllib.error.HTTPError as e:
-            if e.code == 403:
-                time.sleep(2 + attempt * 2)
+            if e.code in (404, 410, 422, 451):
+                return None, "missing"
+            if e.code == 401:
+                # 令牌失效时不能把整站条目判死，交给上层当临时问题跳过
+                return None, "transient"
+            if e.code in (403, 429):
+                time.sleep(3 + attempt * 4)
                 continue
-            return None
+            if e.code >= 500:
+                time.sleep(2 + attempt * 3)
+                continue
+            return None, "missing"
         except Exception:
-            return None
-    return None
+            time.sleep(1 + attempt * 2)
+            continue
+    return None, "transient"
 
 
 def pick_apk(release: dict):
@@ -103,15 +144,20 @@ def pick_apk(release: dict):
 def download(url: str, token: str, dst: str) -> int:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Authorization": "Bearer " + token})
     total = 0
-    with urllib.request.urlopen(req, timeout=120) as r, open(dst, "wb") as f:
-        while True:
-            chunk = r.read(1 << 16)
-            if not chunk:
-                break
-            total += len(chunk)
-            if total > MAX_APK_BYTES:
-                raise RuntimeError("apk too large")
-            f.write(chunk)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r, open(dst, "wb") as f:
+            while True:
+                chunk = r.read(1 << 16)
+                if not chunk:
+                    break
+                total += len(chunk)
+                if total > MAX_APK_BYTES:
+                    raise RuntimeError("apk too large")
+                f.write(chunk)
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429) or e.code >= 500:
+            raise RateLimited("http %d" % e.code)
+        raise
     return total
 
 
@@ -174,9 +220,14 @@ def due(rec: dict) -> bool:
 
 
 def check_one(full: str, meta: dict, token: str) -> tuple:
-    """取最新 release 里的 APK，解析 manifest，返回 (kind, payload)。纯事实，判定在回写阶段做。"""
-    rel = gh_quiet("/repos/%s/releases/latest" % full, token)
-    if rel is None:
+    """取最新 release 里的 APK，解析 manifest，返回 (kind, payload)。
+
+    kind: ok（有事实）/ reject（确定不能装）/ skip（限流等临时问题，本轮不动结论）
+    """
+    rel, status = gh_quiet("/repos/%s/releases/latest" % full, token)
+    if status == "transient":
+        return "skip", {}
+    if status == "missing":
         return "reject", {"why": "no-release", "at": today()}
     asset = pick_apk(rel)
     if not asset:
@@ -191,6 +242,8 @@ def check_one(full: str, meta: dict, token: str) -> tuple:
         if not info.get("pkg"):
             return "reject", {"why": "apk-no-package", "at": today()}
         digest = sha256(dst)
+    except RateLimited:
+        return "skip", {}
     except Exception as e:
         return "reject", {"why": "apk-error: " + str(e)[:90], "at": today()}
     finally:
@@ -222,16 +275,19 @@ def check_one(full: str, meta: dict, token: str) -> tuple:
 
 
 def main() -> int:
+    global LIMIT
     ap = argparse.ArgumentParser()
     ap.add_argument("--token", default=os.environ.get("GITHUB_TOKEN", ""))
     ap.add_argument("--budget", type=int, default=150)
     ap.add_argument("--max-seconds", type=int, default=1500)
-    ap.add_argument("--jobs", type=int, default=6)
+    ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--rate", type=float, default=4.0)
     ap.add_argument("--min-stars", type=int, default=0)
     args = ap.parse_args()
     if not args.token:
         print("need token", file=sys.stderr)
         return 2
+    LIMIT = Limiter(args.rate)
 
     started = time.time()
     index = load("index.json", {"v": "", "n": 0, "r": {}})
@@ -255,8 +311,8 @@ def main() -> int:
     fresh.sort(key=lambda kv: -(kv[1].get("s") or 0))
     stale.sort(key=lambda kv: (vitems[kv[0]].get("checked_at") or ""))
     work = (fresh + stale)[: args.budget]
-    print("android 条目 %d，未核验 %d，过期 %d，本轮排队 %d，预算 %d，并发 %d"
-          % (len(android), len(fresh), len(stale), len(work), args.budget, args.jobs))
+    print("android 条目 %d，未核验 %d，过期 %d，本轮排队 %d，预算 %d，并发 %d，限速 %.1f/s"
+          % (len(android), len(fresh), len(stale), len(work), args.budget, args.jobs, args.rate))
 
     results = []
     cursor = [0]
@@ -275,7 +331,8 @@ def main() -> int:
             try:
                 kind, payload = check_one(full, meta, args.token)
             except Exception as e:
-                kind, payload = "reject", {"why": "worker-error: " + str(e)[:90], "at": today()}
+                kind, payload = "skip", {}
+                print("  !! %s %s" % (full, str(e)[:80]))
             with LOCK:
                 results.append((full, kind, payload))
                 state["done"] += 1
@@ -292,8 +349,20 @@ def main() -> int:
     for t in threads:
         t.join()
 
-    ok = 0
+    ok = sum(1 for _, kind, _ in results if kind == "ok")
+    skipped = sum(1 for _, kind, _ in results if kind == "skip")
+    print("本轮结果：通过 %d，排除 %d，跳过 %d（共 %d）"
+          % (ok, len(results) - ok - skipped, skipped, len(results)))
+
+    # 安全阀：整体通过率过低多半是被限流或脚本出错，宁可这轮不写，也不要把条目成批踢掉
+    if len(results) >= 50 and ok < len(results) * MIN_PASS_RATE:
+        print("!! 通过率 %.1f%% 低于 %.0f%%，疑似被限流，本轮不写回数据"
+              % (100.0 * ok / len(results), 100.0 * MIN_PASS_RATE))
+        return 3
+
     for full, kind, rec in results:
+        if kind == "skip":
+            continue
         if kind == "reject":
             ritems[full] = rec
             vitems.pop(full, None)
@@ -310,7 +379,6 @@ def main() -> int:
         rec["first_checked_at"] = prev.get("first_checked_at") or rec["checked_at"]
         vitems[full] = rec
         ritems.pop(full, None)
-        ok += 1
 
     # 把核验事实写回 index.json（不删条目，只打标记：t 版本 / v 核验日 / pk 包名 / tv 电视 / sz 体积MB / x 排除）
     for full, rec in vitems.items():
@@ -354,13 +422,16 @@ def main() -> int:
             "sha256 + 体积 + ABI + 包名入库，sha256 变化记 sha256_changed",
             "versionCode 比上次小记 version_regressed（发布回退）",
             "TV 只认 LEANBACK_LAUNCHER / leanback feature / live_tv 证据",
+            "限流/5xx 只跳过不排除，单轮通过率 <15% 整轮不写",
         ],
         "android_total": len(android),
         "verified": len(vitems),
         "excluded": len(ritems),
         "coverage_pct": round(100.0 * len(vitems) / total, 1),
         "jobs": args.jobs,
+        "rate_per_sec": args.rate,
         "run_checked": ok,
+        "run_skipped": skipped,
         "run_seconds": int(time.time() - started),
     }
     save("verify.json", verify)
@@ -378,8 +449,8 @@ def main() -> int:
         "items": tv_items,
     })
 
-    print("本轮处理 %d，通过 %d；累计核验 %d / %d（%.1f%%），电视 %d，排除 %d，用时 %ds"
-          % (len(results), ok, len(vitems), len(android), 100.0 * len(vitems) / total,
+    print("累计核验 %d / %d（%.1f%%），电视 %d，排除 %d，用时 %ds"
+          % (len(vitems), len(android), 100.0 * len(vitems) / total,
              len(tv_items), len(ritems), int(time.time() - started)))
     return 0
 
