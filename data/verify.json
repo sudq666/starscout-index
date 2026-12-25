@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:01:26Z",
+ "generated_at": "2026-12-25T16:23:40Z",
  "items": {
   "PurpleDoubleD/locally-uncensored": {
    "pkg": "com.purpledoubled.locallyuncensored",
@@ -2769,5 +2769,24 @@
   }
  },
  "verified_total": 129,
- "schema": "pkg/code/ver/minSdk/abis/label/size/sha256/tag/tv/tv_proof/checked_at"
+ "schema": "pkg/code/ver/minSdk/abis/label/size/sha256/asset/tag/tv/tv_proof/checked_at",
+ "gate": {
+  "apk_min_bytes": 8192,
+  "apk_max_bytes": 94371840,
+  "recheck_days": 7,
+  "rules": [
+   "release 里必须有 .apk 资产（跳过 debug/source 与超过 90MB 的包）",
+   "必须 aapt 读出包名/versionCode/versionName/minSdk，读不到即排除",
+   "sha256 + 体积 + ABI + 包名入库，sha256 变化记 sha256_changed",
+   "versionCode 比上次小记 version_regressed（发布回退）",
+   "TV 只认 LEANBACK_LAUNCHER / leanback feature / live_tv 证据"
+  ],
+  "android_total": 4159,
+  "verified": 129,
+  "excluded": 600,
+  "coverage_pct": 3.1,
+  "jobs": 8,
+  "run_checked": 0,
+  "run_seconds": 24
+ }
 }

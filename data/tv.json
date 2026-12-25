@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:01:26Z",
+ "generated_at": "2026-12-25T16:23:40Z",
  "verified_tv": 22,
  "rule": "release 里的 APK 用 aapt 读 manifest，必须有 LEANBACK_LAUNCHER / leanback feature / live_tv 之一",
  "items": [

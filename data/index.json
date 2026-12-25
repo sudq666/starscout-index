@@ -1,5 +1,5 @@
 {
- "v": "2026-12-25T16:01:26Z",
+ "v": "2026-12-25T16:23:40Z",
  "r": {
   "0-AI-UG/cate": {
    "p": [
@@ -1240,7 +1240,7 @@
    "sz": 67.3
   },
   "AdAway/AdAway": {
-   "s": 9771,
+   "s": 9772,
    "f": 741,
    "l": "C",
    "u": "2026-11-11",
@@ -2146,7 +2146,7 @@
    "at": "2026-12-25"
   },
   "AppFlowy-IO/AppFlowy": {
-   "s": 80895,
+   "s": 80896,
    "f": 6533,
    "l": "Dart",
    "u": "2026-12-23",
@@ -2366,7 +2366,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AshBuk/FingerGo": {
    "p": [
@@ -2387,35 +2389,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AshkanRafiee/Libre-Contacts-Backup": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AshkanRafiee/Libre-SMS-Backup": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AshkanRafiee/balance": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Aster-Privacy/Aster-Android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Aster-Privacy/Aster-Mail": {
    "p": [
@@ -2429,7 +2441,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AstralVixen/GeForce-Infinity": {
    "p": [
@@ -2482,14 +2496,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AudileTeam/Audile": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Audio4Linux/JDSP4Linux": {
    "p": [
@@ -2517,14 +2535,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AurielSolaris/Nocean": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "AuroraWright/owocr": {
    "p": [
@@ -2538,7 +2560,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Auto-Explore/GitComet": {
    "p": [
@@ -2644,7 +2668,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Azure/aks-desktop": {
    "p": [
@@ -2665,7 +2691,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BCUninstaller/Bulk-Crap-Uninstaller": {
    "s": 23566,
@@ -2697,14 +2725,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BLumia/pineapple-lock-screen": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BLumia/pineapple-notepad": {
    "p": [
@@ -2733,28 +2765,36 @@
     "linux"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BURG3R5/Alarmetrics": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BURG3R5/FileFlow": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BURG3R5/NotiFilter": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BZFlag-Dev/bzflag": {
    "p": [
@@ -2768,7 +2808,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BaguetteEngineering/download.cashnotify.com": {
    "p": [
@@ -2790,42 +2832,54 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bartixxx32/Opflashcontrol-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bartixxx32/Parked": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bartixxx32/oparbcheckapp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bartuzen/qBitController": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BastianSetter/realmscore": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BatchDrake/SigDigger": {
    "p": [
@@ -2839,7 +2893,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Beaver-Notes/Beaver-Notes": {
    "p": [
@@ -2872,35 +2928,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BenediktBurger/cycle-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Benji377/Timety": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BennyKok/PxerStudio": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BenoitDuffez/AndroidCupsPrint": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Berny23/virtual-surround-manager": {
    "p": [
@@ -2957,21 +3023,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BibleNotify/BibleNotify": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BigDadEnergy39/do-the-thing": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BigPizzaV3/CodexPlusPlus": {
    "s": 33898,
@@ -2996,7 +3068,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BiglySoftware/BiglyBT": {
    "p": [
@@ -3011,21 +3085,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BillDietrich/fake_contacts": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Binabh/based-cooking-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bionus/imgbrd-grabber": {
    "p": [
@@ -3053,14 +3133,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bithack/principia": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bitmessage/PyBitmessage": {
    "p": [
@@ -3081,7 +3165,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BlackFoundry/InriaFonts": {
    "p": [
@@ -3095,7 +3181,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Blave-TW/blave-agent": {
    "p": [
@@ -3109,7 +3197,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BlazingHotCode/CircuitSim": {
    "p": [
@@ -3153,7 +3243,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BloodHoundAD/BloodHound": {
    "p": [
@@ -3174,7 +3266,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BlueBubblesApp/bluebubbles-app": {
    "p": [
@@ -3202,7 +3296,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Bollos00/LibreMines": {
    "p": [
@@ -3223,7 +3319,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BoostIO/BoostNote-App": {
    "p": [
@@ -3237,14 +3335,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Brailliac/BrailleKeyboard": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BrainScanMedia/SafeScript": {
    "p": [
@@ -3279,7 +3381,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BrisklyDev/brisk": {
    "p": [
@@ -3328,14 +3432,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BugeStudioTeam/Buge-Files": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "BujjuIsABee/shimelinux": {
    "p": [
@@ -3437,7 +3545,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "C-Yassin/Amethyst-Miner": {
    "p": [
@@ -3458,7 +3568,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CDrummond/melodeon": {
    "p": [
@@ -3472,7 +3584,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CE-Programming/CEmu": {
    "p": [
@@ -3486,14 +3600,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CNugteren/NLWeer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "COVESA/dlt-viewer": {
    "p": [
@@ -3507,14 +3625,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CachoCh/iperf3AndroidClient": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Caldis/Mos": {
    "s": 22225,
@@ -3544,21 +3666,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Cancelllls/Aya": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CappielloAntonio/tempo": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CarGuo/GSYVideoPlayer": {
    "s": 21523,
@@ -3628,21 +3756,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CarnetApp/CarnetFdroid": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CasperVerswijvelt/Better-Internet-Tiles": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Castro-Fidel/PortWINE": {
    "p": [
@@ -3691,14 +3825,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Catrobat/Paintroid": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CelestiaProject/Celestia": {
    "p": [
@@ -3764,21 +3902,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chesire/Pushie": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ChessCom/android-chessclock": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ChessMD/ChessMD": {
    "p": [
@@ -3792,7 +3936,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chia-Network/chia-blockchain": {
    "p": [
@@ -3806,21 +3952,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ChickenHook/StartFlagExploit": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ChihuahuaChain/huallet": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ChildishGiant/mixer": {
    "p": [
@@ -3841,28 +3993,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chiranth-Janardhan-moger/vaultx-offline-password-manager": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chiranth-Janardhan-moger/webstack": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chiu-xaH/HFUT-Schedule": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chnapy/PKVault": {
    "p": [
@@ -3876,7 +4036,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chowdhury-DSP/BYOD": {
    "p": [
@@ -3897,21 +4059,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ChristopherRogers1991/ExerciseReminders": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Chronosauros/contour": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ChurchApps/FreeShow": {
    "p": [
@@ -3925,14 +4093,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Cir0cuit/devtoys-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CityOfZion/neon-wallet": {
    "p": [
@@ -3946,28 +4118,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ClassicDIY/ClassicMonitor": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ClemPera/Nooto": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ClemPera/TTime": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CleoMenezesJr/Aurea": {
    "p": [
@@ -4018,7 +4198,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Clipy/Clipy": {
    "s": 9043,
@@ -4060,7 +4242,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Cockatrice/Cockatrice": {
    "p": [
@@ -4082,14 +4266,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CodeDead/DeadHash-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CodeDead/DeadHash-js": {
    "p": [
@@ -4103,7 +4291,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CodeEditApp/CodeEdit": {
    "s": 23162,
@@ -4133,21 +4323,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CodeSpire-Solutions/Password-Manager-Materiel-3-Expressive": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CodeWorksCreativeHub/mLauncher": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CodebuffAI/codebuff-community": {
    "p": [
@@ -4175,7 +4371,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Col-E/Recaf": {
    "p": [
@@ -4190,7 +4388,9 @@
     "macos"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CollaboraOnline/online": {
    "p": [
@@ -4204,7 +4404,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ComicSparks/pikapika": {
    "s": 8557,
@@ -4263,14 +4465,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ConcealNetwork/conceal-wallet-cordova": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CoocooFroggy/FutureRestore-GUI": {
    "p": [
@@ -4284,7 +4490,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Cookiiieee/WSelector": {
    "p": [
@@ -4298,7 +4506,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CopyTranslator/CopyTranslator": {
    "p": [
@@ -4312,7 +4522,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Corkscrews/fruit": {
    "p": [
@@ -4326,21 +4538,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CorruptedArk/did-i-take-my-meds": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CorruptedArk/open-chaos-chess": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CorsixTH/CorsixTH": {
    "p": [
@@ -4354,14 +4572,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CraftWorksMC/Chora": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CrankBoyHQ/crankboy-manager": {
    "p": [
@@ -4375,28 +4597,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crazy-Marvin/Flashy": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crazy-Marvin/FucksGiven": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crazy-Marvin/Halma": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crazy-Marvin/LibreLinkUpDesktop": {
    "p": [
@@ -4410,28 +4640,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crazy-Marvin/Morse": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crazy-Marvin/ToDont": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crazy-Marvin/VacationDays": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CrealityOfficial/CrealityPrint": {
    "p": [
@@ -4445,21 +4683,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Crissium/SilverDict-mobile": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CriticalMaps/criticalmaps-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CrossPaste/crosspaste-desktop": {
    "p": [
@@ -4473,14 +4717,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CryZo/PaintballNotificator": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CsoundQt/CsoundQt": {
    "p": [
@@ -4494,21 +4742,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Cuchulain/spayd-decoder-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Cunibon/recipath": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Cuperino/QPrompt-Teleprompter": {
    "p": [
@@ -4522,7 +4776,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CutWire-Studios/Drift": {
    "p": [
@@ -4550,35 +4806,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "CypherpunkArmory/UserLAnd": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "D3SOX/pdf-docket": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "D4vRAM369/PillMate": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DBase-In-Rs/Downloader": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DCCXXV/dolm": {
    "p": [
@@ -4592,7 +4858,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DEEIX-AI/Winc": {
    "p": [
@@ -4606,7 +4874,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DISTRHO/Cardinal": {
    "p": [
@@ -4635,7 +4905,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DRSchlaubi/Tonbrett": {
    "p": [
@@ -4663,21 +4935,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DaKlok/BibleLockScreen": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dacid99/LinkDroid-for-Linkwarden": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DadSchoorse/vkBasalt": {
    "p": [
@@ -4705,14 +4983,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Danesprite/tts-util-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Daniel15/WebCamControl": {
    "p": [
@@ -4747,14 +5029,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dariasteam/TowerJumper": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Darkatse/TauriTavern": {
    "p": [
@@ -4768,28 +5054,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Darkrock-Studios/hammer-editor": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Darshpreet2000/BookListingApp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dash1971/maia-chess-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DataDog/datadog-agent-dev": {
    "p": [
@@ -4803,7 +5097,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DaveDavenport/gpx-viewer": {
    "p": [
@@ -4817,28 +5113,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DavidNeurieder/ActivityTrace": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DavidNeurieder/LibreCrate": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DavidNeurieder/offline-currency-converter": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DavidPhillipOster/ThumbHost3mf": {
    "p": [
@@ -4852,21 +5156,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DavidVentura/motion-sickness-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DavidVentura/offline-translator": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DavidoTek/ProtonUp-Qt": {
    "p": [
@@ -4887,7 +5197,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DayuanJiang/next-ai-draw-io": {
    "s": 37678,
@@ -4921,7 +5233,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DeNA/PacketProxy": {
    "p": [
@@ -4935,28 +5249,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Decentricity/hitomi-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dee-Hem/GPA-Whiz": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dee-Hem/Split-Screen": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DeedleFake/trayscale": {
    "p": [
@@ -4984,7 +5306,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DeimosHall/Metamorphosis": {
    "p": [
@@ -5005,14 +5329,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Demizo/Daily_You": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DenBeke/YouTube-Downloader-for-macOS": {
    "p": [
@@ -5026,28 +5354,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DennisBauer/RecurringExpenseTracker": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DenserMeerkat/June": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DenyTheFlowerpot/Scrunch": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DenysMb/Klaro": {
    "p": [
@@ -5068,42 +5404,54 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DerDieDasLian/sinceus": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DerGenaue/BrownianParticles": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DerWeh/BayesianBahn": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DesarrolloAntonio/Shiori-Android-Client": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DesktopMascot/DesktopMascot_android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Deterous/Redumper-GUI": {
    "p": [
@@ -5117,28 +5465,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dev-Aditya-More/Stashly": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DevGitPit/supertonic-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DevLuuk/SleepyWifi": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DevToys-app/DevToys": {
    "s": 32433,
@@ -5168,7 +5524,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DeveloperMaris/ToolReleases": {
    "p": [
@@ -5209,14 +5567,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dhangofa/NetToggle": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Diego-Ivan/Flowtime": {
    "p": [
@@ -5251,7 +5613,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DigiDNA/Silicon": {
    "p": [
@@ -5265,21 +5629,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DigitallyRefined/android-ip-camera": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DimensionDev/Flare": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dimillian/CodexMonitor": {
    "p": [
@@ -5300,21 +5670,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DistintiveLab/wlvapp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DistriNet/lanshield": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DistroAV/DistroAV": {
    "p": [
@@ -5329,21 +5705,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dking08/croc-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dlex925/Bucharest-Transit": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dman95/SASM": {
    "p": [
@@ -5364,7 +5746,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DomestiqueBaston/DOMESTIQUE_BASTON": {
    "p": [
@@ -5385,28 +5769,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Domi04151309/BatteryTool": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Domi04151309/HomeApp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Domi04151309/PowerApp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DominikPeters/tikz-editor": {
    "p": [
@@ -5427,28 +5819,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Doubi88/SlideshowWallpaper": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Double77x/radioscout": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dozzeyy/FinTrack": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dr-Incognito/V2Ray-Desktop": {
    "p": [
@@ -5476,10 +5876,12 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Droid-ify/client": {
-   "s": 7961,
+   "s": 7962,
    "f": 250,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -5509,14 +5911,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Drumm3r/office-break": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DuarteSantos8/openGym": {
    "s": 27473,
@@ -5551,14 +5957,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "DubsterDev/Nightblast": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Duecki1/CalibRaw": {
    "p": [
@@ -5566,7 +5976,9 @@
     "linux"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Dvlv/BoxBuddyRS": {
    "p": [
@@ -5602,7 +6014,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EDCD/EDMarketConnector": {
    "p": [
@@ -5623,7 +6037,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EUA/wxHexEditor": {
    "p": [
@@ -5637,35 +6053,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EZ-eta/kinetica": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Earendel-lab/Tapbar": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eastcoast-Laboratories/Lalumo": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eastcoast-Laboratories/Roboyard": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EasyKiconverter/EasyKiConverter": {
    "p": [
@@ -5680,35 +6106,45 @@
     "linux"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eb43/bateryvoltagedisplay": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eb43/batterytemperature": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eb43/phonesignalstrength": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eb43/txtnotes": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EbonJaeger/bluejay": {
    "p": [
@@ -5762,7 +6198,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EkType/Baloo": {
    "p": [
@@ -5776,14 +6214,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ElDavoo/ylih": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Electron-Cash/Electron-Cash": {
    "p": [
@@ -5797,77 +6239,99 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ElijaxApps-org/android-xmrig-miner": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ElishaAz/Sayboard": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Elnix90/Dragon-Launcher": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EmmaTellblom/Mensinator": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EmmanuelMess/DeadlinesApp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EmmanuelMess/ItsDicey": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EmmanuelMess/Simple-Accounting": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EmmanuelMess/Simple-Cleanup": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EmmanuelMess/TicTacToeGame": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EmreO33/unmark": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Enigma-Game/Enigma": {
    "p": [
@@ -5903,7 +6367,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ErrorAtLine0/infinipaint": {
    "p": [
@@ -5917,38 +6383,48 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EsupPortail/esup-nfc-tag-droid": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Etar-Group/Etar-Calendar": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EtchDroid/EtchDroid": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Etregin/OPNsense_Manager": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eugeny/tabby": {
-   "s": 75972,
+   "s": 75973,
    "f": 4407,
    "l": "TypeScript",
    "u": "2026-12-23",
@@ -5986,84 +6462,108 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/3DStackTower": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/EVILSPIN": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/STRAWBERRY": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/WORM": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/cube-run": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/edge-roll": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/eve-game-tracker": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/paper-loop": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Eve-146T/paper-loop2": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EventFahrplan/EventFahrplan": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EventInfra/wifisetup": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "EverestAPI/Olympus": {
    "p": [
@@ -6084,14 +6584,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Ewoc2026/ewoc": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ExOK/Celeste64": {
    "p": [
@@ -6105,21 +6609,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Exclude0122/xivpn": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Exodus-Privacy/exodus-android-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ExpidusOS/calculator": {
    "p": [
@@ -6154,7 +6664,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FFMS/ffms2": {
    "p": [
@@ -6182,7 +6694,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FTBTeam/FTB-App": {
    "p": [
@@ -6196,14 +6710,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Fabi019/hid-barcode-scanner": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FailurePoint/RandomNumberFive": {
    "p": [
@@ -6217,7 +6735,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Falldaemon/EngPlayer": {
    "p": [
@@ -6231,21 +6751,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Fandroid745/Open-notes": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FaradayApp/Faraday-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FashionFreedom/Seamly2D": {
    "p": [
@@ -6274,7 +6800,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FedericoCalzoni/EventRecorder": {
    "p": [
@@ -6317,7 +6845,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FezLight/mine4ease": {
    "p": [
@@ -6439,7 +6969,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Floorp-Projects/Floorp": {
    "p": [
@@ -6479,21 +7011,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Flowit-Game/Flowit": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FoedusProgramme/Gramophone": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Foldex/AdwSteamGtk": {
    "p": [
@@ -6528,14 +7066,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Forkgram/TelegramAndroid": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Forkgram/tdesktop": {
    "p": [
@@ -6598,112 +7140,144 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Calendar": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Camera": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Clock": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Contacts": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Documents": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/File-Manager": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Gallery": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Keyboard": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Launcher": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Messages": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Music-Player": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Notes": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Paint": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Phone": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FossifyOrg/Voice-Recorder": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Foundry376/Mailspring": {
    "s": 18145,
@@ -6734,7 +7308,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FrancescoCeruti/linux-show-player": {
    "p": [
@@ -6758,7 +7334,7 @@
    "at": "2026-12-25"
   },
   "FreeCAD/FreeCAD": {
-   "s": 36934,
+   "s": 36935,
    "f": 6669,
    "l": "C++",
    "u": "2026-12-25",
@@ -6834,28 +7410,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FreetimeMaker/SuperSMP-Companion-App": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FreezeYou/FreezeYou": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FrequeNCy144/Frequent-Habits": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Friends-of-Apache-NetBeans/netbeans-installers": {
    "p": [
@@ -6870,7 +7454,9 @@
     "linux"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FrigadeHQ/yap": {
    "p": [
@@ -6906,42 +7492,54 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FurtherSecrets24680/chemsearch-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Futsch1/medTimer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FuturisticGoo/emotic": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FuturisticGoo/squealer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FuzionCD/dream-game-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "FuzzyIdeas/MusicDecoy": {
    "p": [
@@ -6969,7 +7567,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GGalya1/RiscvAdventure": {
    "p": [
@@ -6990,7 +7590,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GMOD/jbrowse-components": {
    "p": [
@@ -7011,21 +7613,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GPLaider/Ventoid": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GPLaider/rufid": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GPUOpen-LibrariesAndSDKs/AMF": {
    "p": [
@@ -7053,14 +7661,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GabryDX/MetaJammer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gahshomar/gahshomar": {
    "p": [
@@ -7074,14 +7686,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Galaxy-rio/SudokuYou": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GameTec-live/ChameleonUltraGUI": {
    "p": [
@@ -7095,14 +7711,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Garemat/lunachron": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Garrett-Webb/terminalpolyominos": {
    "p": [
@@ -7116,14 +7736,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GaryOderNichts/SimpleAppDowngrader": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gcenx/macOS_Wine_builds": {
    "p": [
@@ -7137,14 +7761,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gent8/Taison": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GeoDaCenter/geoda": {
    "p": [
@@ -7179,21 +7807,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GeorgeYT9769/cardabase-app": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GermainZ/Identiconizer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GerryFerdinandus/bittorrent-tracker-editor": {
    "p": [
@@ -7244,28 +7878,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gh05t-1337/Fall": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gh05t-1337/krassesSpiel": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Ghost-Applications/gizz-tapes": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GiovanH/unofficial-homestuck-collection": {
    "p": [
@@ -7279,14 +7921,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gishi1/kokoro-android-tts": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gisto/Gisto": {
    "p": [
@@ -7307,77 +7953,99 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GlasiDe/zahlenschatzjagd": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GlassOnTin/Haven": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GlassOnTin/fieldsmith": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GlassOnTin/iSpindlePlotter": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GlassOnTin/megalith-lidar": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GlassOnTin/opendsp-4x4": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Glenn-Dandy/BoatSpeedy": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Glenn-Dandy/fullscreendy": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Glitchy-Tozier/githo": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GlitterWare/Passy": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GloriousEggroll/proton-ge-custom": {
    "p": [
@@ -7391,14 +8059,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GnosiWorks/Kryfo": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Gnucash/gnucash": {
    "p": [
@@ -7423,7 +8095,7 @@
    "at": "2026-12-25"
   },
   "GopeedLab/gopeed": {
-   "s": 30487,
+   "s": 30490,
    "f": 2001,
    "l": "Go",
    "u": "2026-12-25",
@@ -7450,7 +8122,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Governikus/AusweisApp": {
    "p": [
@@ -7465,21 +8139,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GraceThings/bubble-notice-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GrakovNe/lissen-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GrandOrgue/grandorgue": {
    "p": [
@@ -7515,21 +8195,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Grigoriym/TaigaMobileNova": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Grigoriym/Wallosmobile": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Groestlcoin/BlueWallet": {
    "p": [
@@ -7550,21 +8236,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Groomiac/voicemailplayer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Guiforge/bati": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GuqierMcl/MailX": {
    "p": [
@@ -7585,21 +8277,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GuyOnWifi/heartwood": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GymLoga/GymLoga-Android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "GyulyVGC/sniffnet": {
    "s": 44164,
@@ -7658,7 +8356,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HDFGroup/hdf-compass": {
    "p": [
@@ -7707,35 +8407,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HackMyChurch/aelf-dailyreadings": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hale-MTU/OpenVitals": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hale-MTU/OpenWatch": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Halftab/BreakThrough": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hammerspoon/hammerspoon": {
    "s": 16615,
@@ -7765,21 +8475,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hamza417/Inure": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hamza417/Peristyle": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HandBrake/HandBrake": {
    "p": [
@@ -7800,14 +8516,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HardcodeCoder/PulseMusic": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HarlonWang/AVLoadingIndicatorView": {
    "s": 9728,
@@ -7837,7 +8557,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HarmonyHoney/CandyWrapper": {
    "p": [
@@ -7865,28 +8587,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HassanHeydariNasab/2-player-battle": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HassanHeydariNasab/atop-react-native": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HatsyRei/maid-native": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HaveAGitGat/Tdarr": {
    "p": [
@@ -7907,7 +8637,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HearthSim/HSTracker-Releases": {
    "p": [
@@ -7921,14 +8653,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Helium314/SCEE": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HelpSeeker/Gyre": {
    "p": [
@@ -7942,21 +8678,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HenriDellal/patolli": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HenriDellal/weather-overview": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HenriWahl/Nagstamon": {
    "p": [
@@ -7978,14 +8720,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HerkDev/KFZ-D": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Heroic-Games-Launcher/HeroicGamesLauncher": {
    "s": 13001,
@@ -8030,7 +8776,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hoisasa/SharksEmpire-English": {
    "p": [
@@ -8080,14 +8828,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HotshotJacko1/Open-Keep": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HuLaSpark/HuLa": {
    "s": 7911,
@@ -8121,7 +8873,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Huluti/Coulr": {
    "p": [
@@ -8149,7 +8903,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HurricanGame/Hurrican": {
    "p": [
@@ -8163,28 +8919,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hy4ri/hermes-mobile": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "HydeYYHH/litube": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Hypfer/valetudo-companion": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IBM/mac-ibm-notifications": {
    "p": [
@@ -8212,35 +8976,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IDEH-Labs/ethic-keyboard": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IDEH-Labs/ethic-notes": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IDEH-Labs/ethic-one-call": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IDEH-Labs/ethic-qr-scanner": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IENT/YUView": {
    "p": [
@@ -8254,14 +9028,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IITC-CE/ingress-intel-total-conversion": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IJHack/qtpass": {
    "p": [
@@ -8282,35 +9060,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IacobIonut01/Gallery": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IamAndelib/Tally-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IamRezaMousavi/Mafia": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IbrahimYousre/Resume-Builder": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Icalingua-plus-plus/Icalingua-plus-plus": {
    "p": [
@@ -8373,28 +9161,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Ignema/youtube-music-remover": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IgorKruchinin/AchieApp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IlyaPomaskin/h3lwp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Ilyomix/Cadran-releases": {
    "p": [
@@ -8411,7 +9207,7 @@
    "at": "2026-12-25"
   },
   "ImranR98/Obtainium": {
-   "s": 23059,
+   "s": 23061,
    "f": 788,
    "l": "Dart",
    "u": "2026-12-23",
@@ -8443,7 +9239,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Indev450/SRB2Kart-Saturn": {
    "p": [
@@ -8457,42 +9255,54 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Infomaniak/android-euria": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Infomaniak/android-infomaniak-meet": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Infomaniak/android-kDrive": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Infomaniak/android-kMail": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Infomaniak/android-kSync": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IngmarStein/Monolingual": {
    "p": [
@@ -8506,28 +9316,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Inky-developer/FitnessCalendar": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "InlitX/GymMane": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "InlitX/streak": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Inochi2D/inochi-creator": {
    "p": [
@@ -8562,7 +9380,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "InterceptSuite/ProxyBridge": {
    "s": 7970,
@@ -8656,7 +9476,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IsaacMarovitz/Whisky": {
    "p": [
@@ -8691,7 +9513,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Itaybre/CameraController": {
    "p": [
@@ -8705,14 +9529,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ItsAhadun/maCat": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ItsJamie9494/window-painter": {
    "p": [
@@ -8726,14 +9554,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "ItzSkyeYT/InterTune": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "IvanMathy/Boop": {
    "p": [
@@ -8747,21 +9579,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Iverlein/Zanshin_Calendar": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "J0s3f/Fechtkarte": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JChemPaint/jchempaint": {
    "p": [
@@ -8796,7 +9634,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JMBeresford/retrom": {
    "p": [
@@ -8832,28 +9672,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JSandomierz/pcis": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JSearra/ScrambledNet-Webapp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JStone2934/LiveGalGame": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JabRef/jabref": {
    "p": [
@@ -8881,21 +9729,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JackRushante/SOSRing": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JackRushante/argus": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JacobDev1/xl-converter": {
    "p": [
@@ -8916,21 +9770,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JaiminPatel345/AuraOrbit": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JairajJangle/motioneye-android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JakubMelka/PDF4QT": {
    "p": [
@@ -8944,28 +9804,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JamesSmartCell/android-1oom": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JanSvoboda/aeonsend-randomizer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JanmanX/EncryptTextApp": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JannisX11/blockbench": {
    "p": [
@@ -8987,7 +9855,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Javis603/token-monitor": {
    "p": [
@@ -9001,14 +9871,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Jayachandran-jayy/TU-Expense-Manager": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Jaysce/Jukebox": {
    "p": [
@@ -9064,7 +9938,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Jelmerro/Vieb": {
    "p": [
@@ -9079,7 +9955,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Jermolene/TiddlyDesktop": {
    "p": [
@@ -9182,7 +10060,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Ji4n1ng/OpenInTerminal": {
    "p": [
@@ -9196,7 +10076,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Jigsaw-Code/outline-client": {
    "p": [
@@ -9252,35 +10134,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JoeriKaiser/luteal": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JoestarLabs/nightjar": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JohanPy/DriveSoberly": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JohnLines/mediclog": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JonMagon/KDiskMark": {
    "p": [
@@ -9294,14 +10186,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JonasBernard/TU-Darmstadt-Moodle-Wrapper": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JordanL2/ModularCalculatorInterface": {
    "p": [
@@ -9322,14 +10218,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Juju-archy/Nas-Manager-App": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Julian-Hochhaus/LG4X-V2": {
    "p": [
@@ -9343,21 +10243,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Julow/Unexpected-Keyboard": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Jumas-Cola/FilmFlip": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JumpLink/Learn6502": {
    "p": [
@@ -9398,21 +10304,27 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "JustDeax/ComposeStopwatch": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Justwen/NGA-CLIENT-VER-OPEN-SOURCE": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "K9i-0/sozoro": {
    "p": [
@@ -9433,14 +10345,18 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KRTirtho/spotube": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KSP-CKAN/CKAN": {
    "p": [
@@ -9454,77 +10370,99 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KaeruCT/GLXY": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KaeruCT/Go-To-Sleep-Android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KaeruCT/RaumBaller": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KafuuNeko/BiliDownload": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KafuuNeko/RPClient": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kaljurand/K6nele": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kamui2040/Esca-Agnellis-Android": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kamui2040/K2040-GeoJoystick": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kamui2040/Vectorint": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kaned1as/Man-Man": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KangLin/RabbitCommon": {
    "p": [
@@ -9566,7 +10504,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KartikLabhshetwar/better-shot": {
    "p": [
@@ -9580,28 +10520,36 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Katsuyamaki/DroidOS": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KazumaProject/JapaneseKeyboard": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Keidan/HexViewer": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KelvinNovais/Kasasa": {
    "p": [
@@ -9615,35 +10563,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kenneth-Cho-InfoSec/Solipsism": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KerballOne/SpamBlocker-Extended": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KerlosGirgis/Todo": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kestutis-Z/World-Weather": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Ketok4321/speedtest": {
    "p": [
@@ -9664,7 +10622,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Keyamoon/IcoMoon-Free": {
    "p": [
@@ -9678,7 +10638,9 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KiCad/kicad-source-mirror": {
    "p": [
@@ -9692,35 +10654,45 @@
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kin69/Athena": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "Kin69/EasyNotes": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KingAlexGilbert/king-pong": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KingAlexGilbert/king-post": {
    "p": [
     "android"
    ],
    "src": "catalog",
-   "at": "2026-12-25"
+   "at": "2026-12-25",
+   "x": 1,
+   "v": "2026-12-25"
   },
   "KirillOsenkov/MSBuildStructuredLog": {
    "p": [
@@ -9836,7 +10808,7 @@
   },
   "Kong/insomnia": {
    "s": 40234,
-   "f": 2396,
+   "f": 2395,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2016-04-23",
@@ -12260,8 +13232,8 @@
    "at": "2026-12-25"
   },
   "NationalSecurityAgency/ghidra": {
-   "s": 103981,
-   "f": 11982,
+   "s": 103984,
+   "f": 11983,
    "l": "Java",
    "u": "2026-12-23",
    "c": "2019-03-01",
@@ -13910,8 +14882,8 @@
    "at": "2026-12-25"
   },
   "Predidit/Kazumi": {
-   "s": 46981,
-   "f": 1635,
+   "s": 46982,
+   "f": 1636,
    "l": "Dart",
    "u": "2026-12-25",
    "c": "2024-05-09",
@@ -13945,7 +14917,7 @@
    "at": "2026-12-25"
   },
   "PrismLauncher/PrismLauncher": {
-   "s": 11480,
+   "s": 11481,
    "f": 1811,
    "l": "C++",
    "u": "2026-12-25",
@@ -14502,7 +15474,7 @@
    "at": "2026-12-25"
   },
   "RSSNext/Folo": {
-   "s": 39568,
+   "s": 39569,
    "f": 2173,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -16724,8 +17696,8 @@
    "at": "2026-12-25"
   },
   "Stirling-Tools/Stirling-PDF": {
-   "s": 99816,
-   "f": 8900,
+   "s": 99818,
+   "f": 8901,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2023-01-27",
@@ -18104,7 +19076,7 @@
    "at": "2026-12-25"
   },
   "TriliumNext/Trilium": {
-   "s": 39665,
+   "s": 39666,
    "f": 2707,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -18590,7 +19562,7 @@
    "at": "2026-12-25"
   },
   "VSCodium/vscodium": {
-   "s": 34616,
+   "s": 34617,
    "f": 1968,
    "l": "Shell",
    "u": "2026-12-17",
@@ -20253,7 +21225,7 @@
    "at": "2026-12-25"
   },
   "abue-ammar/tinycast": {
-   "s": 11020,
+   "s": 11022,
    "f": 731,
    "l": "Swift",
    "u": "2026-12-23",
@@ -21053,7 +22025,7 @@
    "at": "2026-12-25"
   },
   "aistra0528/Hail": {
-   "s": 7902,
+   "s": 7904,
    "f": 320,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -21195,7 +22167,7 @@
    "at": "2026-12-25"
   },
   "alacritty/alacritty": {
-   "s": 66661,
+   "s": 66662,
    "f": 3763,
    "l": "Rust",
    "u": "2026-12-20",
@@ -21669,7 +22641,7 @@
    "at": "2026-12-25"
   },
   "altic-dev/FluidVoice": {
-   "s": 13789,
+   "s": 13788,
    "f": 1069,
    "l": "Swift",
    "u": "2026-12-25",
@@ -21837,7 +22809,7 @@
    "at": "2026-12-25"
   },
   "amir1376/ab-download-manager": {
-   "s": 20068,
+   "s": 20069,
    "f": 1068,
    "l": "Kotlin",
    "u": "2026-12-14",
@@ -22318,7 +23290,7 @@
    "at": "2026-12-25"
   },
   "anomalyco/opencode": {
-   "s": 236234,
+   "s": 236240,
    "f": 32664,
    "l": "Rust",
    "u": "2026-12-25",
@@ -25013,7 +25985,7 @@
    "at": "2026-12-25"
   },
   "brave/brave-browser": {
-   "s": 24595,
+   "s": 24597,
    "f": 3329,
    "l": "",
    "u": "2026-12-25",
@@ -25146,7 +26118,7 @@
    "at": "2026-12-25"
   },
   "browseros-ai/BrowserOS": {
-   "s": 14812,
+   "s": 14813,
    "f": 1620,
    "l": "Rust",
    "u": "2026-12-25",
@@ -26432,7 +27404,7 @@
    "at": "2026-12-25"
   },
   "clash-verge-rev/clash-verge-rev": {
-   "s": 167565,
+   "s": 167569,
    "f": 11955,
    "l": "Rust",
    "u": "2026-12-25",
@@ -26563,7 +27535,7 @@
    "at": "2026-12-25"
   },
   "cline/cline": {
-   "s": 72351,
+   "s": 72353,
    "f": 8243,
    "l": "TypeScript",
    "u": "2026-12-23",
@@ -27066,8 +28038,8 @@
    "at": "2026-12-25"
   },
   "consolelabs/hidden": {
-   "s": 15967,
-   "f": 565,
+   "s": 15968,
+   "f": 566,
    "l": "Swift",
    "u": "2026-12-25",
    "c": "2019-02-12",
@@ -28174,7 +29146,7 @@
    "at": "2026-12-25"
   },
   "darrylmorley/whatcable": {
-   "s": 9572,
+   "s": 9573,
    "f": 299,
    "l": "Swift",
    "u": "2026-12-21",
@@ -28580,8 +29552,8 @@
    "a": "2025-12-21"
   },
   "deepseek-ai/deepseek-harness": {
-   "s": 300224,
-   "f": 37844,
+   "s": 300237,
+   "f": 37847,
    "l": "TypeScript",
    "u": "2026-12-23",
    "c": "2026-08-13",
@@ -28733,7 +29705,7 @@
   },
   "deniscerri/ytdlnis": {
    "s": 11821,
-   "f": 590,
+   "f": 591,
    "l": "Kotlin",
    "u": "2026-12-25",
    "c": "2022-05-27",
@@ -30643,7 +31615,7 @@
    "at": "2026-12-25"
   },
   "electron/electron": {
-   "s": 124635,
+   "s": 124636,
    "f": 18015,
    "l": "C++",
    "u": "2026-12-25",
@@ -31859,7 +32831,7 @@
    "at": "2026-12-25"
   },
   "farion1231/cc-switch": {
-   "s": 164027,
+   "s": 164030,
    "f": 10622,
    "l": "Rust",
    "u": "2026-12-25",
@@ -41956,7 +42928,7 @@
    "at": "2026-12-25"
   },
   "ganeshrvel/openmtp": {
-   "s": 7944,
+   "s": 7945,
    "f": 357,
    "l": "JavaScript",
    "u": "2026-09-23",
@@ -42421,8 +43393,8 @@
    "at": "2026-12-25"
   },
   "getpaseo/paseo": {
-   "s": 28892,
-   "f": 3631,
+   "s": 28895,
+   "f": 3630,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2025-10-13",
@@ -43056,8 +44028,8 @@
    "at": "2026-12-25"
   },
   "godotengine/godot": {
-   "s": 122794,
-   "f": 28105,
+   "s": 122796,
+   "f": 28106,
    "l": "C++",
    "u": "2026-12-22",
    "c": "2014-01-04",
@@ -44257,7 +45229,7 @@
    "at": "2026-12-25"
   },
   "helix-editor/helix": {
-   "s": 47426,
+   "s": 47425,
    "f": 4031,
    "l": "Rust",
    "u": "2026-11-30",
@@ -45763,7 +46735,7 @@
    "at": "2026-12-25"
   },
   "immich-app/immich": {
-   "s": 124011,
+   "s": 124015,
    "f": 8087,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -46788,7 +47760,7 @@
    "at": "2026-12-25"
   },
   "janhq/jan": {
-   "s": 46876,
+   "s": 46877,
    "f": 3376,
    "l": "Rust",
    "u": "2026-11-23",
@@ -47152,7 +48124,7 @@
    "at": "2026-12-25"
   },
   "jellyfin/jellyfin": {
-   "s": 60908,
+   "s": 60909,
    "f": 6048,
    "l": "C#",
    "u": "2026-12-25",
@@ -47456,7 +48428,7 @@
    "a": "2026-12-17"
   },
   "jgraph/drawio-desktop": {
-   "s": 64607,
+   "s": 64608,
    "f": 5820,
    "l": "JavaScript",
    "u": "2026-12-23",
@@ -48449,7 +49421,7 @@
    "at": "2026-12-25"
   },
   "jundot/omlx": {
-   "s": 26288,
+   "s": 26289,
    "f": 2537,
    "l": "Python",
    "u": "2026-12-25",
@@ -49687,7 +50659,7 @@
    "at": "2026-12-25"
   },
   "komi-store/komi-store": {
-   "s": 26831,
+   "s": 26836,
    "f": 983,
    "l": "Kotlin",
    "u": "2026-12-19",
@@ -50920,7 +51892,7 @@
    "at": "2026-12-25"
   },
   "libracoder/kiri": {
-   "s": 19003,
+   "s": 19004,
    "f": 951,
    "l": "Rust",
    "u": "2026-12-25",
@@ -50949,7 +51921,7 @@
    "at": "2026-12-25"
   },
   "libre-tube/LibreTube": {
-   "s": 13235,
+   "s": 13236,
    "f": 758,
    "l": "Kotlin",
    "u": "2026-12-16",
@@ -51518,7 +52490,7 @@
    "a": "2026-12-20"
   },
   "localsend/localsend": {
-   "s": 106239,
+   "s": 106241,
    "f": 6258,
    "l": "Dart",
    "u": "2026-12-14",
@@ -54330,8 +55302,8 @@
    "a": "2026-12-22"
   },
   "microsoft/vscode": {
-   "s": 194658,
-   "f": 43493,
+   "s": 194659,
+   "f": 43492,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2015-09-03",
@@ -54399,7 +55371,7 @@
    "at": "2026-12-25"
   },
   "mifi/lossless-cut": {
-   "s": 47574,
+   "s": 47575,
    "f": 2479,
    "l": "TypeScript",
    "u": "2026-12-16",
@@ -54596,7 +55568,7 @@
    "at": "2026-12-25"
   },
   "milanvarady/Applite": {
-   "s": 7210,
+   "s": 7209,
    "f": 190,
    "l": "Swift",
    "u": "2026-09-12",
@@ -55250,7 +56222,7 @@
    "at": "2026-12-25"
   },
   "moeru-ai/airi": {
-   "s": 52589,
+   "s": 52591,
    "f": 5322,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -55676,7 +56648,7 @@
    "at": "2026-12-25"
   },
   "mpv-player/mpv": {
-   "s": 38772,
+   "s": 38773,
    "f": 3786,
    "l": "C",
    "u": "2026-12-21",
@@ -56206,7 +57178,7 @@
    "at": "2026-12-25"
   },
   "mullvad/mullvadvpn-app": {
-   "s": 7966,
+   "s": 7967,
    "f": 602,
    "l": "Rust",
    "u": "2026-12-25",
@@ -57210,7 +58182,7 @@
    "at": "2026-12-25"
   },
   "nexu-io/open-design": {
-   "s": 113516,
+   "s": 113517,
    "f": 12688,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -58588,8 +59560,8 @@
    "at": "2026-12-25"
   },
   "obsproject/obs-studio": {
-   "s": 81676,
-   "f": 11724,
+   "s": 81677,
+   "f": 11723,
    "l": "C",
    "u": "2026-12-24",
    "c": "2013-10-01",
@@ -58866,7 +59838,7 @@
    "at": "2026-12-25"
   },
   "ollama/ollama": {
-   "s": 191366,
+   "s": 191370,
    "f": 19884,
    "l": "Go",
    "u": "2026-12-25",
@@ -58939,7 +59911,7 @@
    "at": "2026-12-25"
   },
   "omlahore/RemoveMacAI": {
-   "s": 6961,
+   "s": 6962,
    "f": 200,
    "l": "Swift",
    "u": "2026-12-25",
@@ -59202,7 +60174,7 @@
    "at": "2026-12-25"
   },
   "openai/codex": {
-   "s": 140032,
+   "s": 140033,
    "f": 22180,
    "l": "Rust",
    "u": "2026-12-25",
@@ -59290,7 +60262,7 @@
    "at": "2026-12-25"
   },
   "openclaw/openclaw": {
-   "s": 396788,
+   "s": 396790,
    "f": 83292,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -61018,8 +61990,8 @@
    "at": "2026-12-25"
   },
   "pingdotgg/t3code": {
-   "s": 111832,
-   "f": 18449,
+   "s": 111847,
+   "f": 18450,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2026-02-08",
@@ -62239,7 +63211,7 @@
    "at": "2026-12-25"
   },
   "qbittorrent/qBittorrent": {
-   "s": 43069,
+   "s": 43073,
    "f": 5110,
    "l": "C++",
    "u": "2026-12-24",
@@ -62313,7 +63285,7 @@
    "at": "2026-12-25"
   },
   "qier222/YesPlayMusic": {
-   "s": 34198,
+   "s": 34199,
    "f": 4691,
    "l": "Go",
    "u": "2026-12-21",
@@ -64699,8 +65671,8 @@
    "at": "2026-12-25"
   },
   "rustdesk/rustdesk": {
-   "s": 137542,
-   "f": 22753,
+   "s": 137549,
+   "f": 22751,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2020-09-28",
@@ -65134,7 +66106,7 @@
    "at": "2026-12-25"
   },
   "samolego/Canta": {
-   "s": 8799,
+   "s": 8800,
    "f": 218,
    "l": "Kotlin",
    "u": "2026-12-23",
@@ -67591,7 +68563,7 @@
    "at": "2026-12-25"
   },
   "spacedriveapp/spacedrive": {
-   "s": 39953,
+   "s": 39954,
    "f": 1405,
    "l": "Rust",
    "u": "2026-12-25",
@@ -68094,7 +69066,7 @@
    "at": "2026-12-25"
   },
   "storytold/artcraft": {
-   "s": 44291,
+   "s": 44293,
    "f": 6706,
    "l": "Rust",
    "u": "2026-12-24",
@@ -68121,8 +69093,8 @@
    "at": "2026-12-25"
   },
   "storytold/craft-anything": {
-   "s": 55848,
-   "f": 10918,
+   "s": 55854,
+   "f": 10921,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2026-10-31",
@@ -68212,7 +69184,7 @@
    "at": "2026-12-25"
   },
   "storytold/photocraft": {
-   "s": 85945,
+   "s": 85947,
    "f": 14864,
    "l": "Rust",
    "u": "2026-12-25",
@@ -68656,7 +69628,7 @@
    "at": "2026-12-25"
   },
   "super-productivity/super-productivity": {
-   "s": 24931,
+   "s": 24932,
    "f": 2512,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -68973,8 +69945,8 @@
    "at": "2026-12-25"
   },
   "t8y2/dbx": {
-   "s": 34601,
-   "f": 3096,
+   "s": 34602,
+   "f": 3097,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2026-04-29",
@@ -69220,8 +70192,8 @@
    "at": "2026-12-25"
   },
   "tashfeenahmed/freellmapi": {
-   "s": 68911,
-   "f": 10579,
+   "s": 68920,
+   "f": 10584,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2026-04-21",
@@ -69395,7 +70367,7 @@
    "at": "2026-12-25"
   },
   "team-spotube/spotube": {
-   "s": 51543,
+   "s": 51544,
    "f": 2486,
    "l": "Kotlin",
    "u": "2026-12-25",
@@ -69628,8 +70600,8 @@
    "at": "2026-12-25"
   },
   "termux/termux-app": {
-   "s": 67857,
-   "f": 8855,
+   "s": 67860,
+   "f": 8856,
    "l": "Java",
    "u": "2026-12-19",
    "c": "2015-10-23",
@@ -69812,7 +70784,7 @@
    "at": "2026-12-25"
   },
   "thaw-app/Thaw": {
-   "s": 13407,
+   "s": 13408,
    "f": 412,
    "l": "Swift",
    "u": "2026-12-25",
@@ -70663,7 +71635,7 @@
    "at": "2026-12-25"
   },
   "toeverything/AFFiNE": {
-   "s": 83305,
+   "s": 83306,
    "f": 6029,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -70861,7 +71833,7 @@
   },
   "topjohnwu/Magisk": {
    "s": 65084,
-   "f": 19959,
+   "f": 19960,
    "l": "Kotlin",
    "u": "2026-12-17",
    "c": "2016-09-08",
@@ -71196,8 +72168,8 @@
    "at": "2026-12-25"
   },
   "trycua/cua": {
-   "s": 37079,
-   "f": 2822,
+   "s": 37081,
+   "f": 2823,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2025-01-31",
@@ -71915,7 +72887,7 @@
    "at": "2026-12-25"
   },
   "unslothai/unsloth": {
-   "s": 85180,
+   "s": 85183,
    "f": 7996,
    "l": "Python",
    "u": "2026-12-25",
@@ -71952,7 +72924,7 @@
    "at": "2026-12-25"
   },
   "upscayl/upscayl": {
-   "s": 54892,
+   "s": 54893,
    "f": 2935,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -73024,7 +73996,7 @@
    "at": "2026-12-25"
   },
   "vorssaint/vorssaint-utils": {
-   "s": 39985,
+   "s": 39987,
    "f": 2262,
    "l": "Swift",
    "u": "2026-12-21",
@@ -73385,7 +74357,7 @@
    "at": "2026-12-25"
   },
   "webadderallorg/Recordly": {
-   "s": 38886,
+   "s": 38888,
    "f": 3246,
    "l": "TypeScript",
    "u": "2026-12-24",
@@ -74282,7 +75254,7 @@
    "at": "2026-12-25"
   },
   "xbmc/xbmc": {
-   "s": 21668,
+   "s": 21669,
    "f": 6762,
    "l": "C++",
    "u": "2026-12-25",
@@ -75072,7 +76044,7 @@
    "at": "2026-12-25"
   },
   "yuliskov/SmartTube": {
-   "s": 37553,
+   "s": 37554,
    "f": 2453,
    "l": "Java",
    "u": "2026-12-25",
@@ -75474,7 +76446,7 @@
   },
   "zen-browser/desktop": {
    "s": 46597,
-   "f": 2149,
+   "f": 2151,
    "l": "C++",
    "u": "2026-12-25",
    "c": "2024-03-28",
@@ -75969,7 +76941,7 @@
   }
  },
  "n": 9639,
- "verified": 243,
- "excluded": 114,
+ "verified": 729,
+ "excluded": 600,
  "tv_verified": 22
 }
