@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:34:28Z",
+ "generated_at": "2026-12-25T15:02:59Z",
  "items": {
   "PurpleDoubleD/locally-uncensored": {
    "pkg": "com.purpledoubled.locallyuncensored",
@@ -1742,8 +1742,250 @@
    },
    "tag_published": "2026-12-09",
    "checked_at": "2026-12-25T14:34:27Z"
+  },
+  "2dust/v2rayNG": {
+   "pkg": "com.v2ray.ang.fdroid",
+   "code": "5075500",
+   "ver": "2.3.15",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "v2rayNG (F-Droid)",
+   "size": 71869421,
+   "sha256": "db42c51aa83f2bb31011adc6118fe9826ab3f395e502c928f00f553a993bbd80",
+   "sha256_changed": false,
+   "tag": "2.3.15",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-01",
+   "checked_at": "2026-12-25T15:01:54Z"
+  },
+  "topjohnwu/Magisk": {
+   "pkg": "com.topjohnwu.magisk",
+   "code": "31100",
+   "ver": "31.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Magisk",
+   "size": 10679283,
+   "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
+   "sha256_changed": false,
+   "tag": "v31.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-25",
+   "checked_at": "2026-12-25T15:01:55Z"
+  },
+  "bannedbook/fanqiang": {
+   "pkg": "jww.feed.fqnews",
+   "code": "292",
+   "ver": "1.3.8",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "FQNews",
+   "size": 46311688,
+   "sha256": "04dedb646c4fb38cc59af9f2f2483381a0999e523a66b0a1e4c3f7e1c628bd7a",
+   "sha256_changed": false,
+   "tag": "FQNews-v1.3.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-08-18",
+   "checked_at": "2026-12-25T15:01:57Z"
+  },
+  "Predidit/Kazumi": {
+   "pkg": "com.predidit.kazumi",
+   "code": "215012",
+   "ver": "2.5.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Kazumi",
+   "size": 32858348,
+   "sha256": "45571c536883fb65bb9a95446b0cfc03ed481679c4231a5ae24bd2f301c28a1e",
+   "sha256_changed": false,
+   "tag": "2.5.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-21",
+   "checked_at": "2026-12-25T15:01:58Z"
+  },
+  "logseq/logseq": {
+   "pkg": "com.logseq.app",
+   "code": "89",
+   "ver": "2.0.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Logseq",
+   "size": 44604059,
+   "sha256": "804d8e9cd8df8b0f08fbf6f2838c8ae0b9ba37849e51276191fa313b43c25094",
+   "sha256_changed": false,
+   "tag": "2.0.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-04",
+   "checked_at": "2026-12-25T15:02:00Z"
+  },
+  "TeamNewPipe/NewPipe": {
+   "pkg": "org.schabi.newpipe",
+   "code": "1017",
+   "ver": "0.29.3",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "NewPipe",
+   "size": 16980865,
+   "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
+   "sha256_changed": false,
+   "tag": "v0.29.3",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-10",
+   "checked_at": "2026-12-25T15:02:02Z"
+  },
+  "SagerNet/sing-box": {
+   "pkg": "io.nekohasekai.sfa",
+   "code": "763",
+   "ver": "1.14.11",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "sing-box",
+   "size": 37727920,
+   "sha256": "9248136b684d3093a7dc7fa0791ac596382f09751a8c8216a5696e9ae07cb8ca",
+   "sha256_changed": false,
+   "tag": "v1.14.11",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-25T15:02:03Z"
+  },
+  "RikkaApps/Shizuku": {
+   "pkg": "moe.shizuku.privileged.api",
+   "code": "1086",
+   "ver": "13.6.0.r1086.2650830c",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Shizuku",
+   "size": 2571773,
+   "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f",
+   "sha256_changed": false,
+   "tag": "v13.6.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2025-05-25",
+   "checked_at": "2026-12-25T15:02:04Z"
+  },
+  "yuliskov/SmartTube": {
+   "pkg": "org.smarttube.stable",
+   "code": "2489",
+   "ver": "32.99",
+   "minSdk": 17,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SmartTube",
+   "size": 35557414,
+   "sha256": "d488c752e1b44b04dcc0e557603ffbd45515840709aff853786da20e3b0342ff",
+   "sha256_changed": false,
+   "tag": "32.99s",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-18",
+   "checked_at": "2026-12-25T15:02:05Z"
+  },
+  "shadowsocks/shadowsocks-android": {
+   "pkg": "com.github.shadowsocks",
+   "code": "5030550",
+   "ver": "5.3.5-nightly",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Shadowsocks",
+   "size": 26207176,
+   "sha256": "ac50e1eff125a853e298ed70434a9ba23e99d676d629e1065bb2e9c2eb294656",
+   "sha256_changed": false,
+   "tag": "v5.3.5-nightly",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-02-10",
+   "checked_at": "2026-12-25T15:02:06Z"
+  },
+  "Arctosoft/Valv-Android": {
+   "pkg": "se.arctosoft.vault",
+   "code": "41",
+   "ver": "2.4.1",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Valv",
+   "size": 6261142,
+   "sha256": "62530637f576b2b9c49077d3e8e7cbaee882b6bdd048b1e5d4a909248c52c133",
+   "sha256_changed": false,
+   "tag": "v2.4.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-04-13",
+   "checked_at": "2026-12-25T15:02:58Z"
   }
  },
- "verified_total": 82,
+ "verified_total": 93,
  "schema": "pkg/code/ver/minSdk/abis/label/size/sha256/tag/tv/tv_proof/checked_at"
 }

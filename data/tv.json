@@ -1,8 +1,123 @@
 {
- "generated_at": "2026-12-25T14:34:28Z",
- "verified_tv": 10,
+ "generated_at": "2026-12-25T15:02:59Z",
+ "verified_tv": 15,
  "rule": "release 里的 APK 用 aapt 读 manifest，必须有 LEANBACK_LAUNCHER / leanback feature / live_tv 之一",
  "items": [
+  {
+   "full": "2dust/v2rayNG",
+   "pkg": "com.v2ray.ang.fdroid",
+   "code": "5075500",
+   "ver": "2.3.15",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "v2rayNG (F-Droid)",
+   "size": 71869421,
+   "sha256": "db42c51aa83f2bb31011adc6118fe9826ab3f395e502c928f00f553a993bbd80",
+   "sha256_changed": false,
+   "tag": "2.3.15",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-01",
+   "checked_at": "2026-12-25T15:01:54Z"
+  },
+  {
+   "full": "TeamNewPipe/NewPipe",
+   "pkg": "org.schabi.newpipe",
+   "code": "1017",
+   "ver": "0.29.3",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "NewPipe",
+   "size": 16980865,
+   "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
+   "sha256_changed": false,
+   "tag": "v0.29.3",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-10",
+   "checked_at": "2026-12-25T15:02:02Z"
+  },
+  {
+   "full": "RikkaApps/Shizuku",
+   "pkg": "moe.shizuku.privileged.api",
+   "code": "1086",
+   "ver": "13.6.0.r1086.2650830c",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Shizuku",
+   "size": 2571773,
+   "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f",
+   "sha256_changed": false,
+   "tag": "v13.6.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2025-05-25",
+   "checked_at": "2026-12-25T15:02:04Z"
+  },
+  {
+   "full": "yuliskov/SmartTube",
+   "pkg": "org.smarttube.stable",
+   "code": "2489",
+   "ver": "32.99",
+   "minSdk": 17,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SmartTube",
+   "size": 35557414,
+   "sha256": "d488c752e1b44b04dcc0e557603ffbd45515840709aff853786da20e3b0342ff",
+   "sha256_changed": false,
+   "tag": "32.99s",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-18",
+   "checked_at": "2026-12-25T15:02:05Z"
+  },
+  {
+   "full": "shadowsocks/shadowsocks-android",
+   "pkg": "com.github.shadowsocks",
+   "code": "5030550",
+   "ver": "5.3.5-nightly",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Shadowsocks",
+   "size": 26207176,
+   "sha256": "ac50e1eff125a853e298ed70434a9ba23e99d676d629e1065bb2e9c2eb294656",
+   "sha256_changed": false,
+   "tag": "v5.3.5-nightly",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-02-10",
+   "checked_at": "2026-12-25T15:02:06Z"
+  },
   {
    "full": "MuntashirAkon/AppManager",
    "pkg": "io.github.muntashirakon.AppManager",
