@@ -9,8 +9,8 @@ on:
       limit:
         description: "How many candidates to read this run"
         default: "2500"
-      tvlimit:
-        description: "How many APKs to verify for TV this run"
+      apkbudget:
+        description: "How many APKs to parse this run"
         default: "150"
   push:
     branches: [main]
@@ -26,17 +26,19 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TV_SCRIPT_URL: https://aka.doubaocdn.com/s/ybcxU2iCr3
+  APK_SCRIPT_URL: https://aka.doubaocdn.com/s/yqPX2okOW6
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install aapt
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq aapt
       - name: Collect catalog candidates
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -44,19 +46,14 @@ jobs:
       - name: Confirm installers from releases
         env:
           LIMIT: ${{ github.event.inputs.limit || '2500' }}
-        run: python tools/enrich_releases.py --limit "$LIMIT" --max-seconds 900
-      - name: Install aapt
-        if: github.event_name != 'schedule' || github.event.schedule == '17 3 * * *'
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq aapt
-      - name: Fetch TV verifier
-        if: github.event_name != 'schedule' || github.event.schedule == '17 3 * * *'
-        run: curl -fsSL --http1.1 --retry 5 --retry-all-errors "$TV_SCRIPT_URL" -o tools/verify_tv.py
-      - name: Verify Android TV apps
-        if: github.event_name != 'schedule' || github.event.schedule == '17 3 * * *'
+        run: python tools/enrich_releases.py --limit "$LIMIT" --max-seconds 700
+      - name: Fetch APK verifier
+        run: curl -fsSL --http1.1 --retry 5 --retry-all-errors "$APK_SCRIPT_URL" -o tools/verify_apks.py
+      - name: Verify APKs (rolling, all platforms)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TVLIMIT: ${{ github.event.inputs.tvlimit || '150' }}
-        run: python tools/verify_tv.py --token "$GITHUB_TOKEN" --max-download "$TVLIMIT" --max-seconds 1500 || echo "tv verify failed, keep previous data/tv.json"
+          BUDGET: ${{ github.event.inputs.apkbudget || (github.event.schedule == '17 3 * * *' && '700' || '150') }}
+        run: python tools/verify_apks.py --token "$GITHUB_TOKEN" --budget "$BUDGET" --max-seconds 2000 || echo "apk verify step failed, keep previous data"
       - name: Commit index
         run: |
           git config user.name "starscout-index"
@@ -66,5 +63,8 @@ jobs:
             echo "no change"
           else
             git commit -m "index: $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase --autostash -q origin main && git push && break
+              echo "push retry $i"; sleep 5
+            done
           fi
