@@ -13,7 +13,7 @@
    "at": "2026-12-25"
   },
   "SunshineStream/Sunshine": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:29:34.113  2491  2491 W zipro   : Error opening archive /tmp/apkv-u7zl_6e9.",
    "at": "2026-12-25"
   },
   "Anuken/Mindustry": {
@@ -30,26 +30,6 @@
   },
   "FreeRDP/FreeRDP": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Team-xManager/xManager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "MorpheApp/morphe-manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "deniscerri/ytdlnis": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "yairm210/Unciv": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "iSoron/uhabits": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "AAswordman/Operit": {
@@ -153,11 +133,11 @@
    "at": "2026-12-25"
   },
   "derailed/k9s": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:29:34.649  2492  2492 W zipro   : Error opening archive /tmp/apkv-9ohdikfy.",
    "at": "2026-12-25"
   },
   "pranshuparmar/witr": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:29:34.662  2493  2493 W zipro   : Error opening archive /tmp/apkv-9hslprug.",
    "at": "2026-12-25"
   },
   "material-components/material-components-android": {
@@ -165,19 +145,11 @@
    "at": "2026-12-25"
   },
   "quickemu-project/quickemu": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:29:35.332  2494  2494 W zipro   : Error opening archive /tmp/apkv-69qp7yir.",
    "at": "2026-12-25"
   },
   "muesli/duf": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "recloudstream/cloudstream": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "mikepenz/MaterialDrawer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: aapt: 12-25 16:29:35.905  2495  2495 W zipro   : Error opening archive /tmp/apkv-27xa1zmq.",
    "at": "2026-12-25"
   },
   "pwndbg/pwndbg": {
@@ -186,62 +158,6 @@
   },
   "niedev/RTranslator": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "devhubapp/devhub": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "rddmwmddr/android-ad-cleaner": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "rikkahub/rikkahub": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "lollipopkit/ServerBox": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "mornyeapp/Mornye": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "qingjian-team/qingjian": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "romanvht/ByeByeDPI": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "namidaco/namida": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "onehumanbeing/esp32-iphone-agent": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AlainKnaff/share-to-folder": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AlanHuang99/Folio": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AlanHuang99/Voyager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AlanHuang99/resonance": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Albert221/FastShopping": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Alberto97/AlwaysOnDisplayToggle": {
@@ -256,24 +172,8 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Aleksandr-ru/dccppthrottle": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "AlexKang/loopboard": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "AlexMollard/Ironvellum": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AlexandreCampo/OpenChordBook": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AliAkrem/oopquiz": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "AliceCA/Overchan-Android": {
@@ -288,156 +188,24 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Alyx-Labs/papercraft": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AmanoTeam/Goregram": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AmanoTeam/JustDeleteMe": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AmanoTeam/Kahon": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AmanoTeam/Telegram-X-FOSS": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Amirhossein77-98/taskmate": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Ammar64/Sharing": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AmrDeveloper/LinkHub": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AnARCHIS12/homelab": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AnaelMobilia/NextINpact-Unofficial": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AnalogGhost/c2k": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AnalogGhost/jargon": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AndBible/and-bible": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "AndInTheClouds/chordreader2": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "AndSni/SysReadout-Launcher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AndSni/SysReadout-Monitor": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AndSni/vanillify": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Andebugulin/nfcGuard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AndorsTrailRelease/andors-trail": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AndreAle94/moneywallet": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "AndreMiras/QrScan": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Andrewerr/Mirror": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Andrewerr/NextcloudServices": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "AndroidLabs-org/AppListBackup": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AndroidLabs-org/Filewall": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AndroidLabs-org/TermuxVault": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AnicetusCer/roto": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Anthonyy232/Paperize": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Antoine-lab-pixel/BoxingClock": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AntonioAlbt/kepler_app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "AntonioRedondo/AnotherMonitor": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "Anxcye/anx-reader": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AnySoftKeyboard/AnySoftKeyboard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AnySoftKeyboard/janus": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Anypodetos/qonvert": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "huanghaibin-dev/CalendarView": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "jev-chat/jev-chat-jarvis": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "karlstav/cava": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Arjun-sna/android-permission-checker-app": {
@@ -456,100 +224,24 @@
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "AsfhtgkDavid/davy": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "AsteroidOS/AsteroidOSSync": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "AshkanRafiee/Libre-Contacts-Backup": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AshkanRafiee/balance": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AshkanRafiee/Libre-SMS-Backup": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Aster-Privacy/Aster-Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AucT/twitter2nitter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Ashinch/ReadYou": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "AurielSolaris/NekoChat": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "AudileTeam/Audile": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "AustrianCanvasSociety/firehose-remote": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "Azare77/sound_center": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "AurielSolaris/Nocean": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "BLumia/pineapple-lock-screen": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "BLE-Research-Group/MetaRadar": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "BOINC/boinc": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "BURG3R5/Alarmetrics": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BURG3R5/FileFlow": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BURG3R5/NotiFilter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BackSlasher/dnd-toggle": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BARGHEST-ngo/MESH": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Bartixxx32/OpLaserTool": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Bartixxx32/Opflashcontrol-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Bartixxx32/Parked": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Battor/freshmate": {
@@ -560,22 +252,6 @@
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "Bartixxx32/oparbcheckapp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Bartuzen/qBitController": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BenediktBurger/cycle-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BenderBlog/traintime_pda": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "BennyKok/PxerStudio": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
@@ -584,20 +260,8 @@
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "Benji377/Timety": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "BigDadEnergy39/do-the-thing": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "BibleNotify/BibleNotify": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BhasherBEL/MobileInpact": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "BillDietrich/fake_contacts": {
@@ -608,46 +272,6 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "BigWebstas/PebbleRecorder": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BiglySoftware/BiglyBT-Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BitMavrick/Lumolight": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Bjorn99/lotus": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Bithack/principia": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BlackyHawky/Clock": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BlazeCodeDev/TSViewer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BloodBlinker/martial-body": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BoldBitcoinWallet/BoldWallet": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Blorp-Labs/blorp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Brailliac/BrailleKeyboard": {
    "why": "no-release",
    "at": "2026-12-25"
@@ -656,68 +280,8 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "BugeStudioTeam/Buge-App-Manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BrightDV/BoxBox": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BugeStudioTeam/Buge-Files": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CDrummond/lms-material-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "BombusMod/BombusMod": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CDrummond/squeezelite": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CGH0S7/remail": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "C-P-S-P/SnapFade": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CNugteren/NLWeer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CachoCh/iperf3AndroidClient": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Cancelllls/Aya": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CVasilakis/luncher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Calyptra-Software/PappusTravelPlanner": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "CarnetApp/CarnetFdroid": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "CappielloAntonio/tempo": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CardiJey/schulrechner": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Chesire/Nekome": {
@@ -728,18 +292,6 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "CatimaLoyalty/Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CasperVerswijvelt/Better-Internet-Tiles": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Catrobat/Paintroid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "ChessCom/android-chessclock": {
    "why": "no-release",
    "at": "2026-12-25"
@@ -748,100 +300,12 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "ChihuahuaChain/huallet": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chiranth-Janardhan-moger/vaultx-offline-password-manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chiptrip19845/Bitcoin-price-widget": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ChickenHook/StartFlagExploit": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chiranth-Janardhan-moger/webstack": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chiu-xaH/HFUT-Schedule": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chethan616/ClearPDF": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chooloo/koler": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chronosauros/contour": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Chrisimx/ScanBridge": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Cir0cuit/devtoys-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CipherApps/cipher-notes": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "CityZenApp/AndroidApp": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "ChristopherRogers1991/ExerciseReminders": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ClassicDIY/ClassicMonitor": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ClemPera/Nooto": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CliffracerMerchant/SoundAura": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ClemPera/TTime": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "CodeMarbles/SoundTree": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "CodeDead/DeadHash-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CodeDead/Advanced-PortChecker-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CloudbasePredictor/CloudbasePredictor": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CodeDead/advanced-passgen-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CodeSpire-Solutions/Password-Manager-Materiel-3-Expressive": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "ComputerScienceHouse/devin": {
@@ -856,96 +320,24 @@
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "CollotsSpot/Ensemble": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CodeWorksCreativeHub/mLauncher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ConcealNetwork/conceal-wallet-cordova": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CookieJarApps/SmartCookieWeb": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "CoolMicApp/CoolMicApp-Android": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "Corewala/Buran": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CorruptedArk/did-i-take-my-meds": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Cosmic-Ide/Cosmic-IDE": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CorruptedArk/open-chaos-chess": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CraftWorksMC/Chora": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Correct-Syntax/bible_side": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "Crazy-Marvin/Flashy": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "CrashBandit82/macrobandit": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Crazy-Marvin/Halma": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Crazy-Marvin/FucksGiven": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Crazy-Marvin/MetadataRemover": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Crazy-Marvin/Morse": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Crazy-Marvin/ToDont": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Crissium/SilverDict-mobile": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "CriticalMaps/criticalmaps-android": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Crazy-Marvin/VacationDays": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Crequency/KitX-Mobile": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Crustack/NotallyX": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "Cunibon/recipath": {
@@ -953,11 +345,11 @@
    "at": "2026-12-25"
   },
   "CuSO4Deposit/regex-crossword": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "Cuchulain/spayd-decoder-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "CypherpunkArmory/UserLAnd": {
@@ -965,123 +357,39 @@
    "at": "2026-12-25"
   },
   "CurryPlayer/quick-settings-sound-profile": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "CryZo/PaintballNotificator": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "Cynosure-North/Debate_Timer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "D3SOX/pdf-docket": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "D4vRAM369/PillMate": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DHIRAJ-J-S/MinimalSF_Launcher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DBase-In-Rs/Downloader": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
+   "why": "apk-error: <urlopen error timed out>",
    "at": "2026-12-25"
   },
   "Dacid99/LinkDroid-for-Linkwarden": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "DDoSolitary/OkcAgent": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DP-Hridayan/aShellYou": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DaKlok/BibleLockScreen": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DUpdateSystem/UpgradeAll": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DanXi-Dev/DanXi": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Dash1971/maia-chess-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Dariasteam/Cows-Revenge": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Darkrock-Studios/FastTrack": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dariasteam/TowerJumper": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Darshpreet2000/BookListingApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Darkrock-Studios/hammer-editor": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Danesprite/tts-util-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dave-1/MyFinanceMate": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DavidBerdik/Let-Me-Downgrade": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DavidNeurieder/LibreCrate": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DavidNeurieder/offline-currency-converter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DavidNeurieder/ActivityTrace": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "DaxiaK/VirtualSoftKeys": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "DavidVentura/london-transport-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DavidVentura/motion-sickness-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "De7vID/klingon-assistant-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "DavidVentura/offline-translator": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Decentricity/hitomi-android": {
@@ -1092,124 +400,20 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Dee-Hem/GPA-Whiz": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dehalion/stopptanz": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Denis201-Git/TGSpyglass": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Delta-Icons/android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Demizo/Daily_You": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dee-Hem/Split-Screen": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "DenyTheFlowerpot/Scrunch": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "DennisBauer/RecurringExpenseTracker": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DenserMeerkat/June": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "DerGenaue/BrownianParticles": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "DerDieDasLian/sinceus": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "DesktopMascot/DesktopMascot_android": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Depau/POuLBITS-Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DesarrolloAntonio/Shiori-Android-Client": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DerWeh/BayesianBahn": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dev-Aditya-More/PokeVerse": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dev-Aditya-More/Stashly": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DevGitPit/supertonic-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DevLuuk/SleepyWifi": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "DigitaleGesellschaft/EventFahrplan": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "Devasy/RepForge": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dhangofa/NetToggle": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Diffechento/MetroMusic": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DeweyReed/ClipboardCleaner": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DigitallyRefined/android-ip-camera": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dimowner/AudioRecorder": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Djef0o/IBD_Journal": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DistintiveLab/wlvapp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DistriNet/lanshield": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dking08/croc-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "DoliCloud/dolidroid": {
@@ -1218,10 +422,6 @@
   },
   "DimensionDev/Flare": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Dlex925/Bucharest-Transit": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Domi04151309/AlwaysOn": {
@@ -1236,108 +436,12 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Doubi88/SlideshowWallpaper": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Double77x/radioscout": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Domi04151309/PowerApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Dozzeyy/FinTrack": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DottoXD/NetManager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Drumber/Kitsune": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Drexel2k/OpenEatsJournal": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Drumm3r/office-break": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DubsterDev/Nightblast": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ELowry/DNSToggle": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "DubsterDev/HamTestAndroid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Duecki1/CalibRaw": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "EA2OY/MeshNavarra-Utility": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Earendel-lab/Tapbar": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "EXALAB/AnLinux-Adfree": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "EZ-eta/kinetica": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eastcoast-Laboratories/Lalumo": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "EasyRPG/Player": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Eb43/batterytemperature": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eastcoast-Laboratories/Roboyard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eb43/bateryvoltagedisplay": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "EiSiMo/howmany": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Eb43/txtnotes": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eb43/phonesignalstrength": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ElCruncharino/mage": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ElDavoo/ylih": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "ElijaxApps-org/android-xmrig-miner": {
@@ -1348,20 +452,8 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "ElishaAz/Sayboard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Elnix90/Dragon-Launcher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "EmmanuelMess/ItsDicey": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "EmmaTellblom/Mensinator": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "EmmanuelMess/Simple-Accounting": {
@@ -1372,112 +464,20 @@
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "EmmanuelMess/DeadlinesApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "EmmanuelMess/TicTacToeGame": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "EmreO33/unmark": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Etar-Group/Etar-Calendar": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "ErinyLTD/SmartFindApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "EvanRespaut/Equate": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "EsupPortail/esup-nfc-tag-droid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Esdex/Arcanum": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "EtchDroid/EtchDroid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Etregin/OPNsense_Manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/3DStackTower": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/EVILSPIN": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/STRAWBERRY": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/edge-roll": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/WORM": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/cube-run": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/paper-loop": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/eve-game-tracker": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "EventInfra/wifisetup": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "Eve-146T/paper-loop2": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "EventFahrplan/EventFahrplan": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "EvilPlagueDoctor/Weave": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Ewoc2026/ewoc": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ExclaveNetwork/Exclave": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Exclude0122/xivpn": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Exodus-Privacy/exodus-android-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "F0x1d/LogFox": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "FaFre/WebLibre": {
@@ -1488,24 +488,8 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "FSeixasPT/PsyJournal": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FairyTrick/FairyMahjong": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Fabi019/hid-barcode-scanner": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "FaradayApp/Faraday-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Fandroid745/Open-notes": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Faultless/textlog_flutter": {
@@ -1524,204 +508,16 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "FellipitoPV/NekoVideo": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FoedusProgramme/Gramophone": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Forceu/barcodebuddy-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Forkgram/TelegramAndroid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Calculator": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Calendar": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Camera": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Contacts": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Clock": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Documents": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/File-Manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Gallery": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Keyboard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Launcher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Messages": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Music-Player": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Notes": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Fr4gorSoftware/SecScanQR": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Paint": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Phone": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FossifyOrg/Voice-Recorder": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FreetimeMaker/SuperSMP-Companion-App": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FreetimeMaker/GeoWeather": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FrequeNCy144/Frequent-Habits": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FreezeYou/FreezeYou": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FunMax-Edward/study-tracker": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FriesI23/mhabit": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FurtherSecrets24680/chemsearch-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Futsch1/medTimer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FuturisticGoo/emotic": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FuturisticGoo/squealer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "FuzionCD/dream-game-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GEANT/CAT-Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GPLaider/KeliBoard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GPLaider/Ventoid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GIRATOR/Rebooter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GPLaider/rufid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GT-610/lunadial": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GabryDX/MetaJammer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Galaxy-rio/GraceLauncher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Galaxy-rio/SudokuYou": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Garemat/lunachron": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Gamer1120/OpenBanners-overlay": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "GaryOderNichts/SimpleAppDowngrader": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "GarrettBeatty/arXiv-eXplorer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Gedsh/InviZible": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Gent8/Taison": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GeorgeClensy/Escape-Launcher": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "GermainZ/Identiconizer": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "GeorgeYT9769/cardabase-app": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Gh05t-1337/Fall": {
@@ -1732,168 +528,32 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Gh05t-1337/AnimationMaker": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Gitsaibot/AF-Weather-Widget": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Ghost-Applications/gizz-tapes": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GiovanniDrago/motivationalApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Gishi1/kokoro-android-tts": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GlasiDe/zahlenschatzjagd": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GlassOnTin/fieldsmith": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GlassOnTin/iSpindlePlotter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GlassOnTin/megalith-lidar": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GlassOnTin/opendsp-4x4": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Glenn-Dandy/fullscreendy": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Glenn-Dandy/BoatSpeedy": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GlassOnTin/Haven": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "GlitterWare/Passy": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Glitchy-Tozier/githo": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "GnosiWorks/Kryfo": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "GlucoseDAO/glucowatch": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GorArania/AstroClockApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GraceThings/bubble-notice-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GrakovNe/lissen-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Grigoriym/HateItOrRateIt": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Grigoriym/TaigaMobileNova": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Guiforge/bati": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Groestlcoin/groestlcoin-wallet": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Governikus/AusweisApp2": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Grigoriym/Wallosmobile": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Groomiac/voicemailplayer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "GymLoga/GymLoga-Android": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "Guy-Steiff/SponsorCut": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "GuyOnWifi/heartwood": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "HackMyChurch/aelf-dailyreadings": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "H3yK0/cryo": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "HQAnime/AnimeOne": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Hale-MTU/OpenWatch": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Hale-MTU/OpenVitals": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Halftab/BreakThrough": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Hamza417/Felicity": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Hamza417/Inure": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "HardcodeCoder/PulseMusic": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "Hamza417/Peristyle": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "HappyPeng2x/SumatoraDictionary": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "HassanHeydariNasab/atop-react-native": {
@@ -1908,16 +568,8 @@
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "HarlonWang/TrendingAI": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "HenriDellal/emerald-dialer": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "HatsyRei/maid-native": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "HenriDellal/patolli": {
@@ -1928,20 +580,8 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "HeliBorg/HeliBoard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "He11PC/android-mirror": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "HenriDellal/weather-overview": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "HerkDev/KFZ-A": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "HobbyOneDroid/HashDroid": {
@@ -1952,108 +592,32 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "HerkDev/KFZ-D": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "HugoGresse/Anecdote": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "HunterColes/PokerPayout": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "HotshotJacko1/Open-Keep": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Hypfer/valetudo-companion": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "HuzaifaKhalid1311/DropSauce": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Hy4ri/hermes-mobile": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "HydeYYHH/litube": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IDEH-Labs/ethic-compass": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IDEH-Labs/ethic-keyboard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IDEH-Labs/ethic-one-call": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IDEH-Labs/ethic-notes": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "IGNF/cartes-ign-app": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "IDEH-Labs/ethic-qr-scanner": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "ITVlab/Launch-On-Boot": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "IITC-CE/ingress-intel-total-conversion": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IamAndelib/Tally-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "IgnacioLD/glosso": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "IamRezaMousavi/Mafia": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Ignema/youtube-music-remover": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IbrahimYousre/Resume-Builder": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IgorKruchinin/AchieApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "IacobIonut01/Gallery": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "IlyaPomaskin/h3lwp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Infomaniak/android-euria": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Imtiaz-Official/Smart-Edge": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Infomaniak/android-kDrive": {
@@ -2064,10 +628,6 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "InfinityLoop1308/PipePipe": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Infomaniak/android-kMail": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
@@ -2076,212 +636,48 @@
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "IngoZenz/personaldnsfilter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "InlitX/GymMane": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Inky-developer/FitnessCalendar": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "InlitX/streak": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "IntelogNatanael/Qetara": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Ironship/WordHunter": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Ismantic/SimeApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Its-Just-Nans/sms2call": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "ItsAhadun/maCat": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "IvanVolosyuk/diskusage": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "ItzSkyeYT/InterTune": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Iverlein/Zanshin_Calendar": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "Itsfrz/TicTacToe": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JS-HobbySoft/CameraAlign": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "JSandomierz/pcis": {
    "why": "no-release",
-   "at": "2026-12-25"
-  },
-  "J0s3f/Fechtkarte": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JICA98/DailyAL": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "JSearra/ScrambledNet-Webapp": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "JackRushante/SOSRing": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JackRushante/argus": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Jaimies/SkillApp": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "JStone2934/LiveGalGame": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "JaiminPatel345/AuraOrbit": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JackEblan/Geto": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JamesOsborn-SE/eat-poop-you-cat-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JairajJangle/motioneye-android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "JanSvoboda/aeonsend-randomizer": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "JamesSmartCell/android-1oom": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "JanmanX/EncryptTextApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "JaredTweed/aradia": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JayXT/ResticDroid": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Jayachandran-jayy/TU-Expense-Manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Jens-3/SocialDeductionGame": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Jigsaw-Code/Intra": {
    "why": "no-release",
    "at": "2026-12-25"
   },
-  "JeziL/carvita": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JelloDog-Applications/JelloChat-electron": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JoelDankert/Minesweeper-for-Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JohanPy/DriveSoberly": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "JonasBernard/TU-Darmstadt-Moodle-Wrapper": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "JoestarLabs/nightjar": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JoeriKaiser/luteal": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "JohnLines/mediclog": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "JonasBernard/FakeStandby": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JoshShearer/Read-Me": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Juju-archy/Nas-Manager-App": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Julow/Unexpected-Keyboard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JulioFerrero/pocket-foundry": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Jurgler95/daylight": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Jumas-Cola/FilmFlip": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "JustDeax/ComposeStopwatch": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Justwen/NGA-CLIENT-VER-OPEN-SOURCE": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KNKPA/KNKPAnime": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "Kadabash/SyncOnWifi": {
@@ -2300,107 +696,15 @@
    "why": "no-apk-asset",
    "at": "2026-12-25"
   },
-  "KaeruCT/GLXY": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KafuuNeko/RPClient": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KafuuNeko/BiliDownload": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kaljurand/K6nele": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kamui2040/Esca-Agnellis-Android": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kamui2040/K2040-GeoJoystick": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
   "Kaned1as/Man-Man": {
    "why": "no-apk-asset",
-   "at": "2026-12-25"
-  },
-  "Kamui2040/Vectorint": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KashCal/KashCal": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Karna14314/Pdf_Tools": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Katsuyamaki/DroidOS": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KazumaProject/JapaneseKeyboard": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Keidan/HexViewer": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
    "at": "2026-12-25"
   },
   "KevinCFechtel/FluxNews": {
    "why": "no-apk-asset",
    "at": "2026-12-25"
-  },
-  "KerballOne/SpamBlocker-Extended": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KerlosGirgis/Todo": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kenneth-Cho-InfoSec/Open100x": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kenneth-Cho-InfoSec/Solipsism": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Khh-vu/wifi-password-manager": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KillerInk/FreeDcam": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kestutis-Z/World-Weather": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kin69/Athena": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "Kin69/EasyNotes": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KingAlexGilbert/king-pong": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
-  },
-  "KingAlexGilbert/king-post": {
-   "why": "apk-error: HTTP Error 429: Too Many Requests",
-   "at": "2026-12-25"
   }
  },
- "generated_at": "2026-12-25T16:23:40Z",
- "total": 600
+ "generated_at": "2026-12-25T16:35:21Z",
+ "total": 176
 }

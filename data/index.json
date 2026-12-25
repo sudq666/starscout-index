@@ -1,5 +1,5 @@
 {
- "v": "2026-12-25T16:23:40Z",
+ "v": "2026-12-25T16:35:21Z",
  "r": {
   "0-AI-UG/cate": {
    "p": [
@@ -1485,8 +1485,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.12",
+   "v": "2026-12-25",
+   "pk": "lu.knaff.alain.share_to_folder",
+   "sz": 5.7
   },
   "AlanHuang99/Folio": {
    "p": [
@@ -1494,8 +1496,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.10.0",
+   "v": "2026-12-25",
+   "pk": "com.folio.reader",
+   "sz": 2.3
   },
   "AlanHuang99/Voyager": {
    "p": [
@@ -1503,8 +1507,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.17.0",
+   "v": "2026-12-25",
+   "pk": "com.voyagerfiles",
+   "tv": true,
+   "sz": 15.4
   },
   "AlanHuang99/resonance": {
    "p": [
@@ -1512,8 +1519,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.8.5",
+   "v": "2026-12-25",
+   "pk": "com.resonance.music",
+   "sz": 7.2
   },
   "Albert221/FastShopping": {
    "p": [
@@ -1521,8 +1530,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.0.4",
+   "v": "2026-12-25",
+   "pk": "me.wolszon.fastshopping",
+   "sz": 20.0
   },
   "Alberto97/AlwaysOnDisplayToggle": {
    "p": [
@@ -1564,8 +1575,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5",
+   "v": "2026-12-25",
+   "pk": "ru.aleksandr.dccppthrottle",
+   "sz": 5.0
   },
   "Aleph-One-Marathon/alephone": {
    "p": [
@@ -1596,8 +1609,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.15",
+   "v": "2026-12-25",
+   "pk": "com.ironvellum.app",
+   "sz": 20.0
   },
   "AlexPerathoner/SlimHUD": {
    "p": [
@@ -1619,8 +1634,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.18",
+   "v": "2026-12-25",
+   "pk": "io.github.openchordbook",
+   "sz": 2.0
   },
   "AliAkrem/oopquiz": {
    "p": [
@@ -1628,8 +1645,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "io.oopquizz.oopquiz",
+   "sz": 26.9
   },
   "AliceCA/Overchan-Android": {
    "p": [
@@ -1699,8 +1718,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.15.0",
+   "v": "2026-12-25",
+   "pk": "ink.papercraft.app",
+   "sz": 46.7
   },
   "AmanoTeam/Goregram": {
    "p": [
@@ -1708,8 +1729,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "12.10.2",
+   "v": "2026-12-25",
+   "pk": "com.amanoteam.flonne",
+   "sz": 52.6
   },
   "AmanoTeam/JustDeleteMe": {
    "p": [
@@ -1717,8 +1740,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.6",
+   "v": "2026-12-25",
+   "pk": "com.amanoteam.kurt",
+   "sz": 4.3
   },
   "AmanoTeam/Kahon": {
    "p": [
@@ -1726,8 +1751,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.21.1",
+   "v": "2026-12-25",
+   "pk": "com.amanoteam.kahon",
+   "sz": 63.1
   },
   "AmanoTeam/Telegram-X-FOSS": {
    "p": [
@@ -1735,8 +1762,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.29.3.1840-legacy",
+   "v": "2026-12-25",
+   "pk": "org.thunderdog.challegram",
+   "sz": 34.4
   },
   "AmatCoder/mednaffe": {
    "p": [
@@ -1751,8 +1780,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.11.0",
+   "v": "2026-12-25",
+   "pk": "com.amirsteinbeck.taskmate",
+   "sz": 26.0
   },
   "Ammar64/Sharing": {
    "p": [
@@ -1760,8 +1791,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "v1.5.4-alpha2",
+   "v": "2026-12-25",
+   "pk": "com.ammar.sharing",
+   "sz": 2.4
   },
   "AmrDeveloper/LinkHub": {
    "p": [
@@ -1769,8 +1802,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.2.2",
+   "v": "2026-12-25",
+   "pk": "com.amrdeveloper.linkhub",
+   "sz": 3.6
   },
   "AnARCHIS12/homelab": {
    "p": [
@@ -1778,8 +1813,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.9",
+   "v": "2026-12-25",
+   "pk": "com.homelab.app",
+   "sz": 11.7
   },
   "AnaelMobilia/NextINpact-Unofficial": {
    "p": [
@@ -1787,8 +1824,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.9.7",
+   "v": "2026-12-25",
+   "pk": "com.pcinpact",
+   "sz": 6.8
   },
   "AnalogGhost/c2k": {
    "p": [
@@ -1796,8 +1835,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.0",
+   "v": "2026-12-25",
+   "pk": "com.hackerapps.c2k",
+   "sz": 5.1
   },
   "AnalogGhost/jargon": {
    "p": [
@@ -1805,8 +1846,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.0",
+   "v": "2026-12-25",
+   "pk": "com.hackerapps.jargon",
+   "sz": 1.9
   },
   "AnalyseDeCircuit/oxideterm": {
    "p": [
@@ -1821,8 +1864,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.0.1297",
+   "v": "2026-12-25",
+   "pk": "net.bible.android.activity",
+   "sz": 26.7
   },
   "AndInTheClouds/chordreader2": {
    "p": [
@@ -1839,8 +1884,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.3.3",
+   "v": "2026-12-25",
+   "pk": "com.sysreadout.app",
+   "sz": 2.2
   },
   "AndSni/SysReadout-Monitor": {
    "p": [
@@ -1848,8 +1895,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.2.0",
+   "v": "2026-12-25",
+   "pk": "com.sysreadoutmonitor.app",
+   "sz": 2.0
   },
   "AndSni/vanillify": {
    "p": [
@@ -1857,8 +1906,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.1",
+   "v": "2026-12-25",
+   "pk": "com.vanillify.app",
+   "sz": 1.6
   },
   "Andebugulin/nfcGuard": {
    "p": [
@@ -1866,8 +1917,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.4",
+   "v": "2026-12-25",
+   "pk": "com.andebugulin.nfcguard",
+   "sz": 2.5
   },
   "AndorsTrailRelease/andors-trail": {
    "p": [
@@ -1875,8 +1928,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.8.19",
+   "v": "2026-12-25",
+   "pk": "com.gpl.rpg.AndorsTrail",
+   "tv": true,
+   "sz": 41.8
   },
   "AndreAle94/moneywallet": {
    "p": [
@@ -1884,8 +1940,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.5.10",
+   "v": "2026-12-25",
+   "pk": "com.oriondev.moneywallet",
+   "sz": 16.0
   },
   "AndreMiras/QrScan": {
    "p": [
@@ -1902,8 +1960,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.0",
+   "v": "2026-12-25",
+   "pk": "com.polar.mirror",
+   "sz": 8.4
   },
   "Andrewerr/NextcloudServices": {
    "p": [
@@ -1927,8 +1987,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.3",
+   "v": "2026-12-25",
+   "pk": "org.androidlabs.applistbackup",
+   "tv": true,
+   "sz": 3.2
   },
   "AndroidLabs-org/Filewall": {
    "p": [
@@ -1936,8 +1999,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "org.androidlabs.filewall",
+   "sz": 3.7
   },
   "AndroidLabs-org/TermuxVault": {
    "p": [
@@ -1945,8 +2010,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "org.androidlabs.termuxvault",
+   "sz": 1.4
   },
   "AndyMik90/Aperant": {
    "p": [
@@ -1961,8 +2028,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.10",
+   "v": "2026-12-25",
+   "pk": "org.roto",
+   "sz": 5.3
   },
   "Anil-matcha/Open-Generative-AI": {
    "s": 39894,
@@ -2032,8 +2101,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.3.1",
+   "v": "2026-12-25",
+   "pk": "com.anthonyla.paperize",
+   "sz": 5.1
   },
   "AntiMicroX/antimicrox": {
    "p": [
@@ -2048,8 +2119,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.0",
+   "v": "2026-12-25",
+   "pk": "com.antoinelabpixel.boxingclock",
+   "sz": 1.6
   },
   "AntonioAlbt/kepler_app": {
    "p": [
@@ -2057,8 +2130,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.19.1",
+   "v": "2026-12-25",
+   "pk": "de.keplerchemnitz.kepler_app",
+   "sz": 68.6
   },
   "AntonioRedondo/AnotherMonitor": {
    "p": [
@@ -2101,8 +2176,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.14.0",
+   "v": "2026-12-25",
+   "pk": "com.anxcye.anx_reader",
+   "sz": 51.8
   },
   "AnySoftKeyboard/AnySoftKeyboard": {
    "p": [
@@ -2110,8 +2187,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.14.355",
+   "v": "2026-12-25",
+   "pk": "com.menny.android.anysoftkeyboard",
+   "sz": 18.8
   },
   "AnySoftKeyboard/janus": {
    "p": [
@@ -2119,8 +2198,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.8",
+   "v": "2026-12-25",
+   "pk": "com.anysoftkeyboard.janus",
+   "sz": 20.8
   },
   "Anypodetos/qonvert": {
    "p": [
@@ -2367,8 +2448,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.8.0",
+   "v": "2026-12-25",
+   "pk": "dev.daika.davy",
+   "tv": true,
+   "sz": 7.0
   },
   "AshBuk/FingerGo": {
    "p": [
@@ -2390,8 +2474,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.16.2",
+   "v": "2026-12-25",
+   "pk": "me.ash.reader",
+   "sz": 10.7
   },
   "AshkanRafiee/Libre-Contacts-Backup": {
    "p": [
@@ -2399,8 +2485,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.10.0",
+   "v": "2026-12-25",
+   "pk": "com.ashkanrafiee.librecontactsbackup",
+   "sz": 0.2
   },
   "AshkanRafiee/Libre-SMS-Backup": {
    "p": [
@@ -2408,8 +2496,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.0",
+   "v": "2026-12-25",
+   "pk": "com.ashkanrafiee.libresmsbackup",
+   "sz": 0.3
   },
   "AshkanRafiee/balance": {
    "p": [
@@ -2417,8 +2507,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.26.4",
+   "v": "2026-12-25",
+   "pk": "com.ashkanrafiee.balance",
+   "sz": 0.8
   },
   "Aster-Privacy/Aster-Android": {
    "p": [
@@ -2426,8 +2518,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.54",
+   "v": "2026-12-25",
+   "pk": "org.astermail.android",
+   "sz": 29.4
   },
   "Aster-Privacy/Aster-Mail": {
    "p": [
@@ -2497,8 +2591,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9",
+   "v": "2026-12-25",
+   "pk": "eu.auct.twitter2nitter",
+   "sz": 1.6
   },
   "AudileTeam/Audile": {
    "p": [
@@ -2506,8 +2602,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.22.1",
+   "v": "2026-12-25",
+   "pk": "com.mrsep.musicrecognizer",
+   "sz": 8.5
   },
   "Audio4Linux/JDSP4Linux": {
    "p": [
@@ -2545,8 +2643,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.2.2",
+   "v": "2026-12-25",
+   "pk": "app.auriel.nocean",
+   "sz": 3.8
   },
   "AuroraWright/owocr": {
    "p": [
@@ -2669,8 +2769,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.0",
+   "v": "2026-12-25",
+   "pk": "app.soundcenter.player",
+   "sz": 13.5
   },
   "Azure/aks-desktop": {
    "p": [
@@ -2692,8 +2794,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.1-beta",
+   "v": "2026-12-25",
+   "pk": "com.barghest.mesh",
+   "tv": true,
+   "sz": 81.8
   },
   "BCUninstaller/Bulk-Crap-Uninstaller": {
    "s": 23566,
@@ -2726,8 +2831,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.32.1-beta",
+   "v": "2026-12-25",
+   "pk": "f.cking.software",
+   "sz": 6.1
   },
   "BLumia/pineapple-lock-screen": {
    "p": [
@@ -2775,8 +2882,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.7.0",
+   "v": "2026-12-25",
+   "pk": "co.adityarajput.alarmetrics",
+   "sz": 2.7
   },
   "BURG3R5/FileFlow": {
    "p": [
@@ -2784,8 +2893,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.10.0",
+   "v": "2026-12-25",
+   "pk": "co.adityarajput.fileflow",
+   "sz": 6.1
   },
   "BURG3R5/NotiFilter": {
    "p": [
@@ -2793,8 +2904,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.17.1",
+   "v": "2026-12-25",
+   "pk": "co.adityarajput.notifilter",
+   "sz": 5.9
   },
   "BZFlag-Dev/bzflag": {
    "p": [
@@ -2809,8 +2922,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9",
+   "v": "2026-12-25",
+   "pk": "net.backslasher.dndtoggle",
+   "sz": 4.3
   },
   "BaguetteEngineering/download.cashnotify.com": {
    "p": [
@@ -2833,8 +2948,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.4",
+   "v": "2026-12-25",
+   "pk": "com.bartixxx.distancemeter",
+   "sz": 1.8
   },
   "Bartixxx32/Opflashcontrol-app": {
    "p": [
@@ -2842,8 +2959,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.5",
+   "v": "2026-12-25",
+   "pk": "com.bartixxx.opflashcontrol",
+   "sz": 5.2
   },
   "Bartixxx32/Parked": {
    "p": [
@@ -2851,8 +2970,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.2",
+   "v": "2026-12-25",
+   "pk": "com.bartixxx.parked",
+   "sz": 4.0
   },
   "Bartixxx32/oparbcheckapp": {
    "p": [
@@ -2860,8 +2981,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7.6",
+   "v": "2026-12-25",
+   "pk": "com.bartixxx.oneplusarbchecker",
+   "sz": 2.2
   },
   "Bartuzen/qBitController": {
    "p": [
@@ -2869,8 +2992,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.3.1",
+   "v": "2026-12-25",
+   "pk": "dev.bartuzen.qbitcontroller",
+   "sz": 6.0
   },
   "BastianSetter/realmscore": {
    "p": [
@@ -2929,8 +3054,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.10",
+   "v": "2026-12-25",
+   "pk": "io.github.benderblog.traintime_pda",
+   "sz": 36.7
   },
   "BenediktBurger/cycle-app": {
    "p": [
@@ -2938,8 +3065,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.5.0",
+   "v": "2026-12-25",
+   "pk": "io.github.benediktburger.cycleapp",
+   "sz": 24.1
   },
   "Benji377/Timety": {
    "p": [
@@ -2947,8 +3076,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.3.0",
+   "v": "2026-12-25",
+   "pk": "io.github.benji377.timety",
+   "sz": 3.8
   },
   "BennyKok/PxerStudio": {
    "p": [
@@ -3024,8 +3155,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.2",
+   "v": "2026-12-25",
+   "pk": "be.bhasher.mobileinpact",
+   "sz": 23.5
   },
   "BibleNotify/BibleNotify": {
    "p": [
@@ -3033,8 +3166,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.4.0",
+   "v": "2026-12-25",
+   "pk": "com.biblenotify.biblenotify",
+   "sz": 56.2
   },
   "BigDadEnergy39/do-the-thing": {
    "p": [
@@ -3069,8 +3204,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.0",
+   "v": "2026-12-25",
+   "pk": "com.pebblerecorder.app",
+   "sz": 10.7
   },
   "BiglySoftware/BiglyBT": {
    "p": [
@@ -3086,8 +3223,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.3",
+   "v": "2026-12-25",
+   "pk": "com.biglybt.android.client",
+   "tv": true,
+   "sz": 13.2
   },
   "BillDietrich/fake_contacts": {
    "p": [
@@ -3134,8 +3274,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.1.0.35",
+   "v": "2026-12-25",
+   "pk": "com.bitmavrick.lumolight",
+   "sz": 5.7
   },
   "Bithack/principia": {
    "p": [
@@ -3143,8 +3285,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2026.12.18",
+   "v": "2026-12-25",
+   "pk": "com.bithack.principia",
+   "sz": 27.6
   },
   "Bitmessage/PyBitmessage": {
    "p": [
@@ -3166,8 +3310,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.5-community",
+   "v": "2026-12-25",
+   "pk": "com.dn0ne.lotus.community",
+   "sz": 4.3
   },
   "BlackFoundry/InriaFonts": {
    "p": [
@@ -3182,8 +3328,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.41",
+   "v": "2026-12-25",
+   "pk": "com.best.deskclock",
+   "sz": 7.0
   },
   "Blave-TW/blave-agent": {
    "p": [
@@ -3198,8 +3346,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.0-core",
+   "v": "2026-12-25",
+   "pk": "com.blazecode.tsviewer",
+   "sz": 14.7
   },
   "BlazingHotCode/CircuitSim": {
    "p": [
@@ -3244,8 +3394,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.0",
+   "v": "2026-12-25",
+   "pk": "com.robinroy.martial_body",
+   "sz": 27.6
   },
   "BloodHoundAD/BloodHound": {
    "p": [
@@ -3267,8 +3419,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.14.0",
+   "v": "2026-12-25",
+   "pk": "xyz.blorpblorp.app",
+   "sz": 15.8
   },
   "BlueBubblesApp/bluebubbles-app": {
    "p": [
@@ -3297,8 +3451,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.1.5",
+   "v": "2026-12-25",
+   "pk": "com.boldwallet",
+   "sz": 52.9
   },
   "Bollos00/LibreMines": {
    "p": [
@@ -3320,8 +3476,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.9.1428",
+   "v": "2026-12-25",
+   "pk": "org.bombusmod",
+   "sz": 3.8
   },
   "BoostIO/BoostNote-App": {
    "p": [
@@ -3382,8 +3540,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.10.3",
+   "v": "2026-12-25",
+   "pk": "org.brightdv.boxbox",
+   "sz": 82.8
   },
   "BrisklyDev/brisk": {
    "p": [
@@ -3433,8 +3593,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "14.106.173",
+   "v": "2026-12-25",
+   "pk": "com.buge.appmanager",
+   "sz": 8.0
   },
   "BugeStudioTeam/Buge-Files": {
    "p": [
@@ -3442,8 +3604,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.72.92",
+   "v": "2026-12-25",
+   "pk": "com.buge.files",
+   "sz": 28.4
   },
   "BujjuIsABee/shimelinux": {
    "p": [
@@ -3546,8 +3710,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4",
+   "v": "2026-12-25",
+   "pk": "app.snapfade",
+   "sz": 0.5
   },
   "C-Yassin/Amethyst-Miner": {
    "p": [
@@ -3569,8 +3735,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.10.1",
+   "v": "2026-12-25",
+   "pk": "com.craigd.lmsmaterial.app",
+   "sz": 2.4
   },
   "CDrummond/melodeon": {
    "p": [
@@ -3585,8 +3753,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.10.1",
+   "v": "2026-12-25",
+   "pk": "org.lyrion.squeezelite",
+   "sz": 4.2
   },
   "CE-Programming/CEmu": {
    "p": [
@@ -3601,8 +3771,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.3",
+   "v": "2026-12-25",
+   "pk": "ink.hifuu.rusend_next",
+   "sz": 21.4
   },
   "CNugteren/NLWeer": {
    "p": [
@@ -3610,8 +3782,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.12.1",
+   "v": "2026-12-25",
+   "pk": "foss.cnugteren.nlweer",
+   "sz": 5.7
   },
   "COVESA/dlt-viewer": {
    "p": [
@@ -3626,8 +3800,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "com.luncher.launcher",
+   "tv": true,
+   "sz": 0.3
   },
   "CachoCh/iperf3AndroidClient": {
    "p": [
@@ -3635,8 +3812,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3",
+   "v": "2026-12-25",
+   "pk": "com.example.iperf3client",
+   "sz": 18.8
   },
   "Caldis/Mos": {
    "s": 22225,
@@ -3667,8 +3846,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.20.0",
+   "v": "2026-12-25",
+   "pk": "dev.calyptra.pappus",
+   "sz": 30.2
   },
   "Cancelllls/Aya": {
    "p": [
@@ -3676,8 +3857,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.0",
+   "v": "2026-12-25",
+   "pk": "com.quran.aya",
+   "sz": 70.9
   },
   "CappielloAntonio/tempo": {
    "p": [
@@ -3685,8 +3868,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.9.0",
+   "v": "2026-12-25",
+   "pk": "com.cappielloantonio.tempo",
+   "sz": 7.2
   },
   "CarGuo/GSYVideoPlayer": {
    "s": 21523,
@@ -3757,8 +3942,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.15.3",
+   "v": "2026-12-25",
+   "pk": "io.cardijey.schulrechner",
+   "sz": 3.3
   },
   "CarnetApp/CarnetFdroid": {
    "p": [
@@ -3775,8 +3962,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.1.2-github",
+   "v": "2026-12-25",
+   "pk": "be.casperverswijvelt.unifiedinternetqs",
+   "sz": 5.3
   },
   "Castro-Fidel/PortWINE": {
    "p": [
@@ -3826,8 +4015,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.46.1",
+   "v": "2026-12-25",
+   "pk": "me.hackerchick.catima",
+   "sz": 5.1
   },
   "Catrobat/Paintroid": {
    "p": [
@@ -3835,8 +4026,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.14.1",
+   "v": "2026-12-25",
+   "pk": "org.catrobat.paintroid",
+   "sz": 3.4
   },
   "CelestiaProject/Celestia": {
    "p": [
@@ -3937,8 +4130,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.0.0-beta.13",
+   "v": "2026-12-25",
+   "pk": "com.chethan616.clearpdf",
+   "sz": 79.8
   },
   "Chia-Network/chia-blockchain": {
    "p": [
@@ -3962,8 +4157,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0",
+   "v": "2026-12-25",
+   "pk": "org.chickenhook.startflagexploit",
+   "sz": 2.9
   },
   "ChihuahuaChain/huallet": {
    "p": [
@@ -3971,8 +4168,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.1",
+   "v": "2026-12-25",
+   "pk": "wtf.chihuahua.huallet",
+   "sz": 2.5
   },
   "ChildishGiant/mixer": {
    "p": [
@@ -3994,8 +4193,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.7.1",
+   "v": "2026-12-25",
+   "pk": "dev.steamy.bitcointicker",
+   "sz": 0.4
   },
   "Chiranth-Janardhan-moger/vaultx-offline-password-manager": {
    "p": [
@@ -4003,8 +4204,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.0",
+   "v": "2026-12-25",
+   "pk": "com.chiranth7.vaultx",
+   "sz": 3.1
   },
   "Chiranth-Janardhan-moger/webstack": {
    "p": [
@@ -4012,8 +4215,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.0",
+   "v": "2026-12-25",
+   "pk": "com.chiranth7.webstack",
+   "sz": 2.4
   },
   "Chiu-xaH/HFUT-Schedule": {
    "p": [
@@ -4021,8 +4226,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.22.1.3",
+   "v": "2026-12-25",
+   "pk": "com.hfut.schedule",
+   "sz": 48.3
   },
   "Chnapy/PKVault": {
    "p": [
@@ -4037,8 +4244,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "v1.7.0",
+   "v": "2026-12-25",
+   "pk": "com.chooloo.www.koler",
+   "sz": 3.5
   },
   "Chowdhury-DSP/BYOD": {
    "p": [
@@ -4060,8 +4269,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.4",
+   "v": "2026-12-25",
+   "pk": "io.github.chrisimx.scanbridge",
+   "sz": 48.0
   },
   "ChristopherRogers1991/ExerciseReminders": {
    "p": [
@@ -4069,8 +4280,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7.4",
+   "v": "2026-12-25",
+   "pk": "nodo.crogers.exercisereminders",
+   "sz": 4.7
   },
   "Chronosauros/contour": {
    "p": [
@@ -4078,8 +4291,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.1",
+   "v": "2026-12-25",
+   "pk": "io.github.chronosauros.contour",
+   "sz": 4.5
   },
   "ChurchApps/FreeShow": {
    "p": [
@@ -4094,8 +4309,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.3.0",
+   "v": "2026-12-25",
+   "pk": "dev.cipher.notes",
+   "sz": 16.4
   },
   "Cir0cuit/devtoys-android": {
    "p": [
@@ -4103,8 +4320,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.5",
+   "v": "2026-12-25",
+   "pk": "com.cir0cuit.devtoys",
+   "sz": 3.0
   },
   "CityOfZion/neon-wallet": {
    "p": [
@@ -4128,8 +4347,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.7.5",
+   "v": "2026-12-25",
+   "pk": "ca.farrelltonsolar.classic",
+   "sz": 1.9
   },
   "ClemPera/Nooto": {
    "p": [
@@ -4137,8 +4358,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.0",
+   "v": "2026-12-25",
+   "pk": "com.nooto.app",
+   "tv": true,
+   "sz": 17.4
   },
   "ClemPera/TTime": {
    "p": [
@@ -4146,8 +4370,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2",
+   "v": "2026-12-25",
+   "pk": "com.example.TTime",
+   "sz": 2.8
   },
   "CleoMenezesJr/Aurea": {
    "p": [
@@ -4199,8 +4425,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.4",
+   "v": "2026-12-25",
+   "pk": "com.cliffracertech.soundaura",
+   "sz": 3.1
   },
   "Clipy/Clipy": {
    "s": 9043,
@@ -4243,8 +4471,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.10.3",
+   "v": "2026-12-25",
+   "pk": "com.cloudbasepredictor",
+   "sz": 53.0
   },
   "Cockatrice/Cockatrice": {
    "p": [
@@ -4267,8 +4497,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.7",
+   "v": "2026-12-25",
+   "pk": "com.codedead.advancedportchecker",
+   "sz": 3.1
   },
   "CodeDead/DeadHash-android": {
    "p": [
@@ -4276,8 +4508,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.2",
+   "v": "2026-12-25",
+   "pk": "com.codedead.deadhash",
+   "sz": 2.5
   },
   "CodeDead/DeadHash-js": {
    "p": [
@@ -4292,8 +4526,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.0",
+   "v": "2026-12-25",
+   "pk": "com.codedead.advancedpassgen",
+   "sz": 2.7
   },
   "CodeEditApp/CodeEdit": {
    "s": 23162,
@@ -4333,8 +4569,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.0",
+   "v": "2026-12-25",
+   "pk": "org.css_apps_m3.password_manager",
+   "sz": 16.6
   },
   "CodeWorksCreativeHub/mLauncher": {
    "p": [
@@ -4342,8 +4580,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.12.3 Build 0",
+   "v": "2026-12-25",
+   "pk": "app.mlauncher",
+   "sz": 6.9
   },
   "CodebuffAI/codebuff-community": {
    "p": [
@@ -4405,8 +4645,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.0.3",
+   "v": "2026-12-25",
+   "pk": "com.collotsspot.ensemble",
+   "sz": 71.3
   },
   "ComicSparks/pikapika": {
    "s": 8557,
@@ -4475,8 +4717,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.2.0",
+   "v": "2026-12-25",
+   "pk": "com.concealnetwork.concealmobile",
+   "sz": 7.1
   },
   "CoocooFroggy/FutureRestore-GUI": {
    "p": [
@@ -4491,8 +4735,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "16.3",
+   "v": "2026-12-25",
+   "pk": "com.cookiegames.smartcookie",
+   "sz": 5.6
   },
   "Cookiiieee/WSelector": {
    "p": [
@@ -4523,8 +4769,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "v1.12",
+   "v": "2026-12-25",
+   "pk": "corewala.gemini.buran",
+   "sz": 2.0
   },
   "Corkscrews/fruit": {
    "p": [
@@ -4548,8 +4796,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.6",
+   "v": "2026-12-25",
+   "pk": "dev.corruptedark.diditakemymeds",
+   "sz": 5.7
   },
   "CorruptedArk/open-chaos-chess": {
    "p": [
@@ -4557,8 +4807,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.9",
+   "v": "2026-12-25",
+   "pk": "dev.corruptedark.openchaoschess",
+   "sz": 1.1
   },
   "CorsixTH/CorsixTH": {
    "p": [
@@ -4573,8 +4825,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.3",
+   "v": "2026-12-25",
+   "pk": "org.cosmicide",
+   "sz": 82.6
   },
   "CraftWorksMC/Chora": {
    "p": [
@@ -4582,8 +4836,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.32",
+   "v": "2026-12-25",
+   "pk": "com.craftworks.music",
+   "tv": true,
+   "sz": 4.6
   },
   "CrankBoyHQ/crankboy-manager": {
    "p": [
@@ -4598,8 +4855,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.1.1",
+   "v": "2026-12-25",
+   "pk": "at.macrobandit.app",
+   "sz": 23.7
   },
   "Crazy-Marvin/Flashy": {
    "p": [
@@ -4607,8 +4866,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.7",
+   "v": "2026-12-25",
+   "pk": "rocks.poopjournal.flashy",
+   "sz": 2.3
   },
   "Crazy-Marvin/FucksGiven": {
    "p": [
@@ -4616,8 +4877,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.0",
+   "v": "2026-12-25",
+   "pk": "rocks.poopjournal.fucksgiven",
+   "sz": 13.4
   },
   "Crazy-Marvin/Halma": {
    "p": [
@@ -4641,8 +4904,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.0.0",
+   "v": "2026-12-25",
+   "pk": "rocks.poopjournal.metadataremover",
+   "sz": 27.7
   },
   "Crazy-Marvin/Morse": {
    "p": [
@@ -4650,8 +4915,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.2",
+   "v": "2026-12-25",
+   "pk": "rocks.poopjournal.morse",
+   "sz": 6.7
   },
   "Crazy-Marvin/ToDont": {
    "p": [
@@ -4659,8 +4926,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.2.0",
+   "v": "2026-12-25",
+   "pk": "rocks.poopjournal.todont",
+   "sz": 10.5
   },
   "Crazy-Marvin/VacationDays": {
    "p": [
@@ -4668,8 +4937,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "17.2",
+   "v": "2026-12-25",
+   "pk": "rocks.poopjournal.vacationdays",
+   "sz": 33.2
   },
   "CrealityOfficial/CrealityPrint": {
    "p": [
@@ -4684,8 +4955,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "v3.23.04.6525",
+   "v": "2026-12-25",
+   "pk": "com.crequency.kitx.mobile",
+   "sz": 9.2
   },
   "Crissium/SilverDict-mobile": {
    "p": [
@@ -4693,8 +4966,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.0",
+   "v": "2026-12-25",
+   "pk": "com.gmail.blandilyte.silverdict",
+   "sz": 8.8
   },
   "CriticalMaps/criticalmaps-android": {
    "p": [
@@ -4843,8 +5118,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.16",
+   "v": "2026-12-25",
+   "pk": "rs.in.dbase.downloader",
+   "sz": 67.2
   },
   "DCCXXV/dolm": {
    "p": [
@@ -4859,8 +5136,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.2.3",
+   "v": "2026-12-25",
+   "pk": "org.ddosolitary.okcagent",
+   "sz": 4.5
   },
   "DEEIX-AI/Winc": {
    "p": [
@@ -4875,8 +5154,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.5",
+   "v": "2026-12-25",
+   "pk": "io.github.dhiraj_j_s.minimalsf",
+   "sz": 0.9
   },
   "DISTRHO/Cardinal": {
    "p": [
@@ -4906,8 +5187,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "v8.1.1",
+   "v": "2026-12-25",
+   "pk": "in.hridayan.ashell",
+   "sz": 23.1
   },
   "DRSchlaubi/Tonbrett": {
    "p": [
@@ -4936,8 +5219,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.20.1",
+   "v": "2026-12-25",
+   "pk": "net.xzos.upgradeall",
+   "sz": 59.1
   },
   "DaKlok/BibleLockScreen": {
    "p": [
@@ -4945,8 +5230,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.5",
+   "v": "2026-12-25",
+   "pk": "com.daklok.biblelockscreen",
+   "sz": 13.7
   },
   "Dacid99/LinkDroid-for-Linkwarden": {
    "p": [
@@ -4984,8 +5271,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.3",
+   "v": "2026-12-25",
+   "pk": "io.github.danxi_dev.dan_xi",
+   "sz": 40.0
   },
   "Danesprite/tts-util-app": {
    "p": [
@@ -4993,8 +5282,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.1.1",
+   "v": "2026-12-25",
+   "pk": "com.danefinlay.ttsutil",
+   "sz": 2.3
   },
   "Daniel15/WebCamControl": {
    "p": [
@@ -5030,8 +5321,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.5",
+   "v": "2026-12-25",
+   "pk": "org.pipoypipagames.cowsrevenge",
+   "sz": 16.4
   },
   "Dariasteam/TowerJumper": {
    "p": [
@@ -5039,8 +5332,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.7",
+   "v": "2026-12-25",
+   "pk": "org.pipoypipagames.towerjumper",
+   "sz": 9.3
   },
   "Darkatse/TauriTavern": {
    "p": [
@@ -5055,8 +5350,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.1.2",
+   "v": "2026-12-25",
+   "pk": "com.darkrockstudios.apps.fasttrack",
+   "sz": 4.5
   },
   "Darkrock-Studios/hammer-editor": {
    "p": [
@@ -5064,8 +5361,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.3",
+   "v": "2026-12-25",
+   "pk": "com.darkrockstudios.apps.hammer.android",
+   "sz": 18.8
   },
   "Darshpreet2000/BookListingApp": {
    "p": [
@@ -5073,8 +5372,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1",
+   "v": "2026-12-25",
+   "pk": "com.example.booklistingapk",
+   "sz": 2.5
   },
   "Dash1971/maia-chess-android": {
    "p": [
@@ -5098,8 +5399,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.0",
+   "v": "2026-12-25",
+   "pk": "com.myfinancemate",
+   "sz": 19.2
   },
   "DaveDavenport/gpx-viewer": {
    "p": [
@@ -5114,8 +5417,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.2",
+   "v": "2026-12-25",
+   "pk": "com.berdik.letmedowngrade",
+   "sz": 1.9
   },
   "DavidNeurieder/ActivityTrace": {
    "p": [
@@ -5123,8 +5428,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.12.0",
+   "v": "2026-12-25",
+   "pk": "com.activitytrace",
+   "sz": 10.4
   },
   "DavidNeurieder/LibreCrate": {
    "p": [
@@ -5132,8 +5439,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.7.0",
+   "v": "2026-12-25",
+   "pk": "com.librecrate.app",
+   "sz": 20.6
   },
   "DavidNeurieder/offline-currency-converter": {
    "p": [
@@ -5141,8 +5450,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.8.4",
+   "v": "2026-12-25",
+   "pk": "com.offlinecurrencyconverter.app",
+   "sz": 2.5
   },
   "DavidPhillipOster/ThumbHost3mf": {
    "p": [
@@ -5157,8 +5468,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.3.0",
+   "v": "2026-12-25",
+   "pk": "dev.davidv.londontransport",
+   "sz": 9.2
   },
   "DavidVentura/motion-sickness-app": {
    "p": [
@@ -5166,8 +5479,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.0.4",
+   "v": "2026-12-25",
+   "pk": "dev.davidv.motionsickness",
+   "sz": 1.8
   },
   "DavidVentura/offline-translator": {
    "p": [
@@ -5175,8 +5490,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.9.0",
+   "v": "2026-12-25",
+   "pk": "dev.davidv.translator",
+   "sz": 44.0
   },
   "DavidoTek/ProtonUp-Qt": {
    "p": [
@@ -5268,8 +5585,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.2",
+   "v": "2026-12-25",
+   "pk": "com.deehem.gpawhiz",
+   "sz": 2.2
   },
   "Dee-Hem/Split-Screen": {
    "p": [
@@ -5277,8 +5596,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.2",
+   "v": "2026-12-25",
+   "pk": "com.deehem.splitz",
+   "sz": 1.8
   },
   "DeedleFake/trayscale": {
    "p": [
@@ -5307,8 +5628,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.3",
+   "v": "2026-12-25",
+   "pk": "com.stopptanz.app",
+   "sz": 12.9
   },
   "DeimosHall/Metamorphosis": {
    "p": [
@@ -5330,8 +5653,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.22.0",
+   "v": "2026-12-25",
+   "pk": "website.leifs.delta.foss",
+   "sz": 59.2
   },
   "Demizo/Daily_You": {
    "p": [
@@ -5339,8 +5664,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.13.0",
+   "v": "2026-12-25",
+   "pk": "com.demizo.daily_you",
+   "sz": 15.8
   },
   "DenBeke/YouTube-Downloader-for-macOS": {
    "p": [
@@ -5355,8 +5682,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.0",
+   "v": "2026-12-25",
+   "pk": "io.github.denis201git.tgspyglass",
+   "sz": 8.5
   },
   "DennisBauer/RecurringExpenseTracker": {
    "p": [
@@ -5364,8 +5693,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.21.5",
+   "v": "2026-12-25",
+   "pk": "de.dbauer.expensetracker",
+   "sz": 4.0
   },
   "DenserMeerkat/June": {
    "p": [
@@ -5373,8 +5704,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.4.0",
+   "v": "2026-12-25",
+   "pk": "com.denser.june",
+   "sz": 34.8
   },
   "DenyTheFlowerpot/Scrunch": {
    "p": [
@@ -5405,8 +5738,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3",
+   "v": "2026-12-25",
+   "pk": "org.poul.bits.android",
+   "sz": 5.0
   },
   "DerDieDasLian/sinceus": {
    "p": [
@@ -5414,8 +5749,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.0",
+   "v": "2026-12-25",
+   "pk": "app.sinceus",
+   "sz": 5.6
   },
   "DerGenaue/BrownianParticles": {
    "p": [
@@ -5432,8 +5769,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.0",
+   "v": "2026-12-25",
+   "pk": "io.github.derweh.bayesianbahn",
+   "sz": 5.0
   },
   "DesarrolloAntonio/Shiori-Android-Client": {
    "p": [
@@ -5441,8 +5780,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.54.00",
+   "v": "2026-12-25",
+   "pk": "com.desarrollodroide.pagekeeper",
+   "sz": 3.9
   },
   "DesktopMascot/DesktopMascot_android": {
    "p": [
@@ -5466,8 +5807,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.1",
+   "v": "2026-12-25",
+   "pk": "com.aditya1875.pokeverse",
+   "sz": 9.7
   },
   "Dev-Aditya-More/Stashly": {
    "p": [
@@ -5475,8 +5818,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.0",
+   "v": "2026-12-25",
+   "pk": "nodomain.aditya1875more.stashly",
+   "sz": 4.6
   },
   "DevGitPit/supertonic-android": {
    "p": [
@@ -5484,8 +5829,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.3.8",
+   "v": "2026-12-25",
+   "pk": "com.brahmadeo.supertonic.tts",
+   "sz": 27.4
   },
   "DevLuuk/SleepyWifi": {
    "p": [
@@ -5493,8 +5840,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9",
+   "v": "2026-12-25",
+   "pk": "nl.devluuk.sleepywifi",
+   "sz": 1.5
   },
   "DevToys-app/DevToys": {
    "s": 32433,
@@ -5525,8 +5874,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.2.9",
+   "v": "2026-12-25",
+   "pk": "com.devasy.repforge",
+   "sz": 30.7
   },
   "DeveloperMaris/ToolReleases": {
    "p": [
@@ -5568,8 +5919,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.8.1",
+   "v": "2026-12-25",
+   "pk": "io.github.deweyreed.clipboardcleaner",
+   "sz": 1.1
   },
   "Dhangofa/NetToggle": {
    "p": [
@@ -5577,8 +5930,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.0",
+   "v": "2026-12-25",
+   "pk": "com.dhangofa.networktoggle",
+   "sz": 0.3
   },
   "Diego-Ivan/Flowtime": {
    "p": [
@@ -5614,8 +5969,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6",
+   "v": "2026-12-25",
+   "pk": "com.metromusic",
+   "sz": 2.7
   },
   "DigiDNA/Silicon": {
    "p": [
@@ -5639,8 +5996,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.25.0",
+   "v": "2026-12-25",
+   "pk": "com.github.digitallyrefined.androidipcamera",
+   "sz": 10.6
   },
   "DimensionDev/Flare": {
    "p": [
@@ -5671,8 +6030,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.6.0",
+   "v": "2026-12-25",
+   "pk": "com.dimowner.audiorecorder",
+   "sz": 4.4
   },
   "DistintiveLab/wlvapp": {
    "p": [
@@ -5680,8 +6041,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.4",
+   "v": "2026-12-25",
+   "pk": "org.worldlabourvalues.wlv_panel",
+   "sz": 16.7
   },
   "DistriNet/lanshield": {
    "p": [
@@ -5689,8 +6052,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.99",
+   "v": "2026-12-25",
+   "pk": "org.distrinet.lanshield",
+   "sz": 10.6
   },
   "DistroAV/DistroAV": {
    "p": [
@@ -5706,8 +6071,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.22",
+   "v": "2026-12-25",
+   "pk": "fr.ibdjournal.app",
+   "sz": 17.8
   },
   "Dking08/croc-app": {
    "p": [
@@ -5715,8 +6082,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.7.0",
+   "v": "2026-12-25",
+   "pk": "com.dking.crocapp",
+   "tv": true,
+   "sz": 20.4
   },
   "Dlex925/Bucharest-Transit": {
    "p": [
@@ -5724,8 +6094,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.7",
+   "v": "2026-12-25",
+   "pk": "ro.bucharest.transit",
+   "sz": 0.9
   },
   "Dman95/SASM": {
    "p": [
@@ -5797,8 +6169,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.0",
+   "v": "2026-12-25",
+   "pk": "io.github.domi04151309.powerapp",
+   "sz": 1.1
   },
   "DominikPeters/tikz-editor": {
    "p": [
@@ -5820,8 +6194,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.2.5-foss",
+   "v": "2026-12-25",
+   "pk": "pw.dotto.netmanager.foss",
+   "sz": 23.4
   },
   "Doubi88/SlideshowWallpaper": {
    "p": [
@@ -5829,8 +6205,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.5",
+   "v": "2026-12-25",
+   "pk": "io.github.doubi88.slideshowwallpaper",
+   "sz": 4.9
   },
   "Double77x/radioscout": {
    "p": [
@@ -5838,8 +6216,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.8",
+   "v": "2026-12-25",
+   "pk": "io.github.double77x.radioscout",
+   "sz": 3.9
   },
   "Dozzeyy/FinTrack": {
    "p": [
@@ -5847,8 +6227,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.24",
+   "v": "2026-12-25",
+   "pk": "com.openapps.fintrack",
+   "sz": 30.6
   },
   "Dr-Incognito/V2Ray-Desktop": {
    "p": [
@@ -5877,8 +6259,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.22.0",
+   "v": "2026-12-25",
+   "pk": "com.drexeldevelopment.openeatsjournal",
+   "sz": 23.1
   },
   "Droid-ify/client": {
    "s": 7962,
@@ -5912,8 +6296,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.3",
+   "v": "2026-12-25",
+   "pk": "io.github.drumber.kitsune",
+   "sz": 10.1
   },
   "Drumm3r/office-break": {
    "p": [
@@ -5921,8 +6307,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.10.0",
+   "v": "2026-12-25",
+   "pk": "de.mysportsmate.officebreak",
+   "sz": 4.5
   },
   "DuarteSantos8/openGym": {
    "s": 27473,
@@ -5958,8 +6346,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.2",
+   "v": "2026-12-25",
+   "pk": "com.hazelhope.dubster.hamtest",
+   "sz": 9.5
   },
   "DubsterDev/Nightblast": {
    "p": [
@@ -5967,8 +6357,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.8",
+   "v": "2026-12-25",
+   "pk": "com.hazelhope.dubster.nightblast",
+   "sz": 13.5
   },
   "Duecki1/CalibRaw": {
    "p": [
@@ -5977,8 +6369,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.1",
+   "v": "2026-12-25",
+   "pk": "de.duecki.calibraw",
+   "sz": 82.0
   },
   "Dvlv/BoxBuddyRS": {
    "p": [
@@ -6015,8 +6409,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.5",
+   "v": "2026-12-25",
+   "pk": "com.meshkachoutility",
+   "sz": 6.5
   },
   "EDCD/EDMarketConnector": {
    "p": [
@@ -6038,8 +6434,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.2.3",
+   "v": "2026-12-25",
+   "pk": "com.ericlowry.dnstoggle",
+   "tv": true,
+   "sz": 2.2
   },
   "EUA/wxHexEditor": {
    "p": [
@@ -6054,8 +6453,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.78 Stable",
+   "v": "2026-12-25",
+   "pk": "exa.lnx.a",
+   "sz": 2.3
   },
   "EZ-eta/kinetica": {
    "p": [
@@ -6063,8 +6464,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.0",
+   "v": "2026-12-25",
+   "pk": "com.kinetica.keyboard",
+   "sz": 18.0
   },
   "Earendel-lab/Tapbar": {
    "p": [
@@ -6072,8 +6475,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.8",
+   "v": "2026-12-25",
+   "pk": "com.earendel.tapbar",
+   "sz": 5.9
   },
   "Eastcoast-Laboratories/Lalumo": {
    "p": [
@@ -6081,8 +6486,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "7.3",
+   "v": "2026-12-25",
+   "pk": "com.lalumo.app",
+   "sz": 27.3
   },
   "Eastcoast-Laboratories/Roboyard": {
    "p": [
@@ -6090,8 +6497,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "52",
+   "v": "2026-12-25",
+   "pk": "de.z11.roboyard",
+   "sz": 11.6
   },
   "EasyKiconverter/EasyKiConverter": {
    "p": [
@@ -6116,8 +6525,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4",
+   "v": "2026-12-25",
+   "pk": "com.example.timenotification",
+   "sz": 5.5
   },
   "Eb43/batterytemperature": {
    "p": [
@@ -6125,8 +6536,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4",
+   "v": "2026-12-25",
+   "pk": "barilyuk.batterytemperature",
+   "sz": 5.3
   },
   "Eb43/phonesignalstrength": {
    "p": [
@@ -6134,8 +6547,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1",
+   "v": "2026-12-25",
+   "pk": "barilyuk.mobilosignal",
+   "sz": 6.1
   },
   "Eb43/txtnotes": {
    "p": [
@@ -6143,8 +6558,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6",
+   "v": "2026-12-25",
+   "pk": "barilyuk.texetescribe",
+   "sz": 5.5
   },
   "EbonJaeger/bluejay": {
    "p": [
@@ -6215,8 +6632,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.13",
+   "v": "2026-12-25",
+   "pk": "dev.mage.age",
+   "sz": 3.0
   },
   "ElDavoo/ylih": {
    "p": [
@@ -6224,8 +6643,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.3",
+   "v": "2026-12-25",
+   "pk": "it.eldavo.ylih",
+   "sz": 5.2
   },
   "Electron-Cash/Electron-Cash": {
    "p": [
@@ -6258,8 +6679,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "v4.2.1",
+   "v": "2026-12-25",
+   "pk": "com.elishaazaria.sayboard",
+   "sz": 38.7
   },
   "Elnix90/Dragon-Launcher": {
    "p": [
@@ -6267,8 +6690,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.7.5 (Têtard)",
+   "v": "2026-12-25",
+   "pk": "org.elnix.dragonlauncher",
+   "sz": 9.8
   },
   "EmmaTellblom/Mensinator": {
    "p": [
@@ -6276,8 +6701,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1",
+   "v": "2026-12-25",
+   "pk": "com.mensinator.app",
+   "sz": 12.3
   },
   "EmmanuelMess/DeadlinesApp": {
    "p": [
@@ -6285,8 +6712,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.2",
+   "v": "2026-12-25",
+   "pk": "com.emmanuelmess.deadlinesapp",
+   "sz": 21.0
   },
   "EmmanuelMess/ItsDicey": {
    "p": [
@@ -6330,8 +6759,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.0",
+   "v": "2026-12-25",
+   "pk": "com.unmark.app",
+   "sz": 2.0
   },
   "Enigma-Game/Enigma": {
    "p": [
@@ -6368,8 +6799,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.4",
+   "v": "2026-12-25",
+   "pk": "com.smartfind.app",
+   "sz": 2.8
   },
   "ErrorAtLine0/infinipaint": {
    "p": [
@@ -6384,8 +6817,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7.1",
+   "v": "2026-12-25",
+   "pk": "zip.arcanum",
+   "sz": 36.0
   },
   "EsupPortail/esup-nfc-tag-droid": {
    "p": [
@@ -6393,8 +6828,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.7",
+   "v": "2026-12-25",
+   "pk": "org.esupportail.esupnfctagdroid",
+   "sz": 5.9
   },
   "Etar-Group/Etar-Calendar": {
    "p": [
@@ -6411,8 +6848,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.2",
+   "v": "2026-12-25",
+   "pk": "eu.depau.etchdroid",
+   "sz": 8.0
   },
   "Etregin/OPNsense_Manager": {
    "p": [
@@ -6420,8 +6859,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.1",
+   "v": "2026-12-25",
+   "pk": "com.dt.opnsense_manager",
+   "sz": 72.1
   },
   "Eugeny/tabby": {
    "s": 75973,
@@ -6472,8 +6913,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "stack.tower3d",
+   "sz": 4.3
   },
   "Eve-146T/EVILSPIN": {
    "p": [
@@ -6481,8 +6924,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.3",
+   "v": "2026-12-25",
+   "pk": "evil.spin",
+   "sz": 4.7
   },
   "Eve-146T/STRAWBERRY": {
    "p": [
@@ -6490,8 +6935,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "81.42",
+   "v": "2026-12-25",
+   "pk": "straw.berry",
+   "sz": 8.6
   },
   "Eve-146T/WORM": {
    "p": [
@@ -6499,8 +6946,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1000001.0-OPTIMIZED",
+   "v": "2026-12-25",
+   "pk": "S.N.A.K.E",
+   "sz": 0.1
   },
   "Eve-146T/cube-run": {
    "p": [
@@ -6508,8 +6957,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.8",
+   "v": "2026-12-25",
+   "pk": "cube.run",
+   "sz": 9.8
   },
   "Eve-146T/edge-roll": {
    "p": [
@@ -6517,8 +6968,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.2",
+   "v": "2026-12-25",
+   "pk": "edge.roll",
+   "tv": true,
+   "sz": 6.8
   },
   "Eve-146T/eve-game-tracker": {
    "p": [
@@ -6526,8 +6980,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.1",
+   "v": "2026-12-25",
+   "pk": "eve.game.tracker",
+   "sz": 2.3
   },
   "Eve-146T/paper-loop": {
    "p": [
@@ -6535,8 +6991,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "paper.loop",
+   "sz": 29.1
   },
   "Eve-146T/paper-loop2": {
    "p": [
@@ -6544,8 +7002,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.2",
+   "v": "2026-12-25",
+   "pk": "paper.loop2",
+   "sz": 29.1
   },
   "EventFahrplan/EventFahrplan": {
    "p": [
@@ -6553,8 +7013,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.48.2-rC3-Edition",
+   "v": "2026-12-25",
+   "pk": "info.metadude.android.rc3.schedule",
+   "sz": 3.3
   },
   "EventInfra/wifisetup": {
    "p": [
@@ -6585,8 +7047,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.12.0",
+   "v": "2026-12-25",
+   "pk": "app.weave",
+   "sz": 74.0
   },
   "Ewoc2026/ewoc": {
    "p": [
@@ -6594,8 +7058,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.6",
+   "v": "2026-12-25",
+   "pk": "io.github.ewoc2026.ewoc",
+   "sz": 3.9
   },
   "ExOK/Celeste64": {
    "p": [
@@ -6610,8 +7076,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.17.86",
+   "v": "2026-12-25",
+   "pk": "com.github.dyhkwong.sagernet",
+   "tv": true,
+   "sz": 24.5
   },
   "Exclude0122/xivpn": {
    "p": [
@@ -6619,8 +7088,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.11.1",
+   "v": "2026-12-25",
+   "pk": "io.github.exclude0122.xivpn",
+   "sz": 30.2
   },
   "Exodus-Privacy/exodus-android-app": {
    "p": [
@@ -6628,8 +7099,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.4.1",
+   "v": "2026-12-25",
+   "pk": "org.eu.exodus_privacy.exodusprivacy",
+   "sz": 6.2
   },
   "ExpidusOS/calculator": {
    "p": [
@@ -6665,8 +7138,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.10",
+   "v": "2026-12-25",
+   "pk": "com.f0x1d.logfox",
+   "sz": 3.8
   },
   "FFMS/ffms2": {
    "p": [
@@ -6695,8 +7170,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "12.1.1",
+   "v": "2026-12-25",
+   "pk": "io.github.fseixaspt.psyjournal",
+   "sz": 3.0
   },
   "FTBTeam/FTB-App": {
    "p": [
@@ -6720,8 +7197,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.3.3",
+   "v": "2026-12-25",
+   "pk": "dev.fabik.bluetoothhid",
+   "sz": 8.3
   },
   "FailurePoint/RandomNumberFive": {
    "p": [
@@ -6736,8 +7215,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.4",
+   "v": "2026-12-25",
+   "pk": "com.fairytrick.fairymahjong",
+   "sz": 69.6
   },
   "Falldaemon/EngPlayer": {
    "p": [
@@ -6761,8 +7242,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.4",
+   "v": "2026-12-25",
+   "pk": "com.opennotes",
+   "sz": 5.5
   },
   "FaradayApp/Faraday-android": {
    "p": [
@@ -6846,8 +7329,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.14.1",
+   "v": "2026-12-25",
+   "pk": "com.nkls.nekovideo",
+   "sz": 30.8
   },
   "FezLight/mine4ease": {
    "p": [
@@ -7030,8 +7515,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.2",
+   "v": "2026-12-25",
+   "pk": "org.akanework.gramophone",
+   "sz": 12.0
   },
   "Foldex/AdwSteamGtk": {
    "p": [
@@ -7067,8 +7554,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.1",
+   "v": "2026-12-25",
+   "pk": "de.bulling.barcodebuddyscanner",
+   "sz": 5.5
   },
   "Forkgram/TelegramAndroid": {
    "p": [
@@ -7076,8 +7565,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "13.4.7.0",
+   "v": "2026-12-25",
+   "pk": "org.forkclient.messenger.beta",
+   "sz": 57.3
   },
   "Forkgram/tdesktop": {
    "p": [
@@ -7141,8 +7632,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.math",
+   "sz": 6.7
   },
   "FossifyOrg/Calendar": {
    "p": [
@@ -7150,8 +7643,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.12.2",
+   "v": "2026-12-25",
+   "pk": "org.fossify.calendar",
+   "sz": 7.8
   },
   "FossifyOrg/Camera": {
    "p": [
@@ -7159,8 +7654,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.camera",
+   "sz": 9.8
   },
   "FossifyOrg/Clock": {
    "p": [
@@ -7168,8 +7665,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.clock",
+   "sz": 8.7
   },
   "FossifyOrg/Contacts": {
    "p": [
@@ -7177,8 +7676,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.contacts",
+   "sz": 8.2
   },
   "FossifyOrg/Documents": {
    "p": [
@@ -7186,8 +7687,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.documents",
+   "sz": 12.2
   },
   "FossifyOrg/File-Manager": {
    "p": [
@@ -7195,8 +7698,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.5",
+   "v": "2026-12-25",
+   "pk": "org.fossify.filemanager",
+   "sz": 9.6
   },
   "FossifyOrg/Gallery": {
    "p": [
@@ -7204,8 +7709,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.14.3",
+   "v": "2026-12-25",
+   "pk": "org.fossify.gallery",
+   "sz": 16.7
   },
   "FossifyOrg/Keyboard": {
    "p": [
@@ -7213,8 +7720,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.1",
+   "v": "2026-12-25",
+   "pk": "org.fossify.keyboard",
+   "sz": 16.3
   },
   "FossifyOrg/Launcher": {
    "p": [
@@ -7222,8 +7731,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.10.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.home",
+   "sz": 5.0
   },
   "FossifyOrg/Messages": {
    "p": [
@@ -7231,8 +7742,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.10.3",
+   "v": "2026-12-25",
+   "pk": "org.fossify.messages",
+   "sz": 6.5
   },
   "FossifyOrg/Music-Player": {
    "p": [
@@ -7240,8 +7753,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.8.6",
+   "v": "2026-12-25",
+   "pk": "org.fossify.musicplayer",
+   "sz": 10.6
   },
   "FossifyOrg/Notes": {
    "p": [
@@ -7249,8 +7764,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.notes",
+   "sz": 9.1
   },
   "FossifyOrg/Paint": {
    "p": [
@@ -7258,8 +7775,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.0",
+   "v": "2026-12-25",
+   "pk": "org.fossify.paint",
+   "sz": 7.3
   },
   "FossifyOrg/Phone": {
    "p": [
@@ -7267,8 +7786,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.11.1",
+   "v": "2026-12-25",
+   "pk": "org.fossify.phone",
+   "sz": 8.7
   },
   "FossifyOrg/Voice-Recorder": {
    "p": [
@@ -7276,8 +7797,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7.5",
+   "v": "2026-12-25",
+   "pk": "org.fossify.voicerecorder",
+   "sz": 7.0
   },
   "Foundry376/Mailspring": {
    "s": 18145,
@@ -7334,7 +7857,7 @@
    "at": "2026-12-25"
   },
   "FreeCAD/FreeCAD": {
-   "s": 36935,
+   "s": 36936,
    "f": 6669,
    "l": "C++",
    "u": "2026-12-25",
@@ -7411,8 +7934,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.7.8",
+   "v": "2026-12-25",
+   "pk": "com.freetime.geoweather",
+   "sz": 24.5
   },
   "FreetimeMaker/SuperSMP-Companion-App": {
    "p": [
@@ -7420,8 +7945,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.2",
+   "v": "2026-12-25",
+   "pk": "com.freetime.ssmpc",
+   "sz": 2.7
   },
   "FreezeYou/FreezeYou": {
    "p": [
@@ -7429,8 +7956,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "11.5.151.20220530",
+   "v": "2026-12-25",
+   "pk": "cf.playhi.freezeyou",
+   "sz": 3.6
   },
   "FrequeNCy144/Frequent-Habits": {
    "p": [
@@ -7438,8 +7967,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.4.1",
+   "v": "2026-12-25",
+   "pk": "com.frequent.habits",
+   "sz": 16.0
   },
   "Friends-of-Apache-NetBeans/netbeans-installers": {
    "p": [
@@ -7455,8 +7986,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.27.30",
+   "v": "2026-12-25",
+   "pk": "io.github.friesi23.mhabit",
+   "sz": 37.4
   },
   "FrigadeHQ/yap": {
    "p": [
@@ -7493,8 +8026,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.7",
+   "v": "2026-12-25",
+   "pk": "com.edward.studytracker",
+   "sz": 16.7
   },
   "FurtherSecrets24680/chemsearch-android": {
    "p": [
@@ -7502,8 +8037,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.16.5",
+   "v": "2026-12-25",
+   "pk": "com.furthersecrets.chemsearch",
+   "sz": 6.0
   },
   "Futsch1/medTimer": {
    "p": [
@@ -7511,8 +8048,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.26.11",
+   "v": "2026-12-25",
+   "pk": "com.futsch1.medtimer",
+   "sz": 13.3
   },
   "FuturisticGoo/emotic": {
    "p": [
@@ -7520,8 +8059,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.11",
+   "v": "2026-12-25",
+   "pk": "futuristicgoo.emotic",
+   "sz": 9.9
   },
   "FuturisticGoo/squealer": {
    "p": [
@@ -7529,8 +8070,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.4",
+   "v": "2026-12-25",
+   "pk": "futuristicgoo.squealer",
+   "sz": 11.7
   },
   "FuzionCD/dream-game-android": {
    "p": [
@@ -7538,8 +8081,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "com.fireflame.dream",
+   "sz": 67.0
   },
   "FuzzyIdeas/MusicDecoy": {
    "p": [
@@ -7568,8 +8113,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.14",
+   "v": "2026-12-25",
+   "pk": "uk.ac.swansea.eduroamcat",
+   "sz": 0.7
   },
   "GGalya1/RiscvAdventure": {
    "p": [
@@ -7591,8 +8138,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.1",
+   "v": "2026-12-25",
+   "pk": "com.github.girator.rebooter",
+   "sz": 5.4
   },
   "GMOD/jbrowse-components": {
    "p": [
@@ -7614,8 +8163,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.0.0",
+   "v": "2026-12-25",
+   "pk": "io.github.gplaider.keliboard",
+   "sz": 25.6
   },
   "GPLaider/Ventoid": {
    "p": [
@@ -7623,8 +8174,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "com.ventoid.app",
+   "sz": 19.0
   },
   "GPLaider/rufid": {
    "p": [
@@ -7632,8 +8185,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.0",
+   "v": "2026-12-25",
+   "pk": "io.github.rufid",
+   "sz": 7.1
   },
   "GPUOpen-LibrariesAndSDKs/AMF": {
    "p": [
@@ -7662,8 +8217,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.7.0",
+   "v": "2026-12-25",
+   "pk": "com.gt610.lunadial",
+   "sz": 1.9
   },
   "GabryDX/MetaJammer": {
    "p": [
@@ -7671,8 +8228,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.6.2",
+   "v": "2026-12-25",
+   "pk": "com.heronikostudios.metajammer",
+   "sz": 5.0
   },
   "Gahshomar/gahshomar": {
    "p": [
@@ -7687,8 +8246,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.2",
+   "v": "2026-12-25",
+   "pk": "com.galaxyrio.gracelauncher",
+   "sz": 11.7
   },
   "Galaxy-rio/SudokuYou": {
    "p": [
@@ -7696,8 +8257,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.1.0",
+   "v": "2026-12-25",
+   "pk": "com.galaxyrio.sudokusolver",
+   "sz": 4.5
   },
   "GameTec-live/ChameleonUltraGUI": {
    "p": [
@@ -7712,8 +8275,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "70",
+   "v": "2026-12-25",
+   "pk": "org.openbanners.overlay",
+   "sz": 2.2
   },
   "Garemat/lunachron": {
    "p": [
@@ -7721,8 +8286,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.37.1",
+   "v": "2026-12-25",
+   "pk": "io.github.garemat.lunachron",
+   "sz": 18.7
   },
   "Garrett-Webb/terminalpolyominos": {
    "p": [
@@ -7737,8 +8304,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1",
+   "v": "2026-12-25",
+   "pk": "com.gbeatty.arxiv",
+   "sz": 1.3
   },
   "GaryOderNichts/SimpleAppDowngrader": {
    "p": [
@@ -7762,8 +8331,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.8.0",
+   "v": "2026-12-25",
+   "pk": "pan.alexander.tordnscrypt",
+   "tv": true,
+   "sz": 45.7
   },
   "Gent8/Taison": {
    "p": [
@@ -7771,8 +8343,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.0",
+   "v": "2026-12-25",
+   "pk": "com.gent8.taison",
+   "sz": 29.8
   },
   "GeoDaCenter/geoda": {
    "p": [
@@ -7808,8 +8382,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.3.1-foss",
+   "v": "2026-12-25",
+   "pk": "com.geecee.escapelauncher",
+   "sz": 6.2
   },
   "GeorgeYT9769/cardabase-app": {
    "p": [
@@ -7817,8 +8393,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.10.6",
+   "v": "2026-12-25",
+   "pk": "com.georgeyt9769.cardabase",
+   "sz": 65.7
   },
   "GermainZ/Identiconizer": {
    "p": [
@@ -7879,8 +8457,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.1",
+   "v": "2026-12-25",
+   "pk": "com.autismprime.animationmaker",
+   "sz": 0.8
   },
   "Gh05t-1337/Fall": {
    "p": [
@@ -7906,8 +8486,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "Nein",
+   "v": "2026-12-25",
+   "pk": "gizz.tapes.foss",
+   "sz": 11.4
   },
   "GiovanH/unofficial-homestuck-collection": {
    "p": [
@@ -7922,8 +8504,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.11",
+   "v": "2026-12-25",
+   "pk": "com.takasu.motivational_app.direct",
+   "sz": 17.0
   },
   "Gishi1/kokoro-android-tts": {
    "p": [
@@ -7931,8 +8515,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0",
+   "v": "2026-12-25",
+   "pk": "dev.kokoro.tts",
+   "sz": 0.1
   },
   "Gisto/Gisto": {
    "p": [
@@ -7963,8 +8549,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.0",
+   "v": "2026-12-25",
+   "pk": "io.github.glaside.zahlenschatzjagd",
+   "sz": 23.8
   },
   "GlassOnTin/Haven": {
    "p": [
@@ -7972,8 +8560,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.0.45",
+   "v": "2026-12-25",
+   "pk": "sh.haven.app",
+   "sz": 86.0
   },
   "GlassOnTin/fieldsmith": {
    "p": [
@@ -7981,8 +8571,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.19.0",
+   "v": "2026-12-25",
+   "pk": "sh.fieldsmith.app",
+   "sz": 6.3
   },
   "GlassOnTin/iSpindlePlotter": {
    "p": [
@@ -7990,8 +8582,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.5.24",
+   "v": "2026-12-25",
+   "pk": "com.ispindle.plotter",
+   "sz": 16.2
   },
   "GlassOnTin/megalith-lidar": {
    "p": [
@@ -7999,8 +8593,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.2.0",
+   "v": "2026-12-25",
+   "pk": "uk.megalith.lidar",
+   "sz": 13.3
   },
   "GlassOnTin/opendsp-4x4": {
    "p": [
@@ -8008,8 +8604,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.0",
+   "v": "2026-12-25",
+   "pk": "net.opendsp.x4x4",
+   "sz": 1.6
   },
   "Glenn-Dandy/BoatSpeedy": {
    "p": [
@@ -8017,8 +8615,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6.0",
+   "v": "2026-12-25",
+   "pk": "de.kewl.boatspeedy",
+   "sz": 4.1
   },
   "Glenn-Dandy/fullscreendy": {
    "p": [
@@ -8026,8 +8626,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.12",
+   "v": "2026-12-25",
+   "pk": "de.kewl.fullscreendy",
+   "sz": 3.8
   },
   "Glitchy-Tozier/githo": {
    "p": [
@@ -8035,8 +8637,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.4",
+   "v": "2026-12-25",
+   "pk": "com.florianthaler.githo",
+   "sz": 22.6
   },
   "GlitterWare/Passy": {
    "p": [
@@ -8060,8 +8664,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.45",
+   "v": "2026-12-25",
+   "pk": "io.github.antonkulaga.glucowatch",
+   "sz": 2.5
   },
   "GnosiWorks/Kryfo": {
    "p": [
@@ -8123,8 +8729,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0",
+   "v": "2026-12-25",
+   "pk": "de.goraran.astroclock",
+   "sz": 5.2
   },
   "Governikus/AusweisApp": {
    "p": [
@@ -8140,8 +8748,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.6.3",
+   "v": "2026-12-25",
+   "pk": "com.governikus.ausweisapp2",
+   "sz": 52.0
   },
   "GraceThings/bubble-notice-android": {
    "p": [
@@ -8149,8 +8759,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.9",
+   "v": "2026-12-25",
+   "pk": "io.github.gracethings.bubblenotice",
+   "sz": 2.8
   },
   "GrakovNe/lissen-android": {
    "p": [
@@ -8158,8 +8770,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.14.1-release",
+   "v": "2026-12-25",
+   "pk": "org.grakovne.lissen",
+   "sz": 14.8
   },
   "GrandOrgue/grandorgue": {
    "p": [
@@ -8196,8 +8810,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.3",
+   "v": "2026-12-25",
+   "pk": "com.grappim.hateitorrateit.fdroid",
+   "sz": 3.6
   },
   "Grigoriym/TaigaMobileNova": {
    "p": [
@@ -8205,8 +8821,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.4.1",
+   "v": "2026-12-25",
+   "pk": "com.grappim.taigamobile.fdroid",
+   "sz": 9.6
   },
   "Grigoriym/Wallosmobile": {
    "p": [
@@ -8214,8 +8832,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.1",
+   "v": "2026-12-25",
+   "pk": "com.grappim.wallosmobile.fdroid",
+   "sz": 8.1
   },
   "Groestlcoin/BlueWallet": {
    "p": [
@@ -8237,8 +8857,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "10.20",
+   "v": "2026-12-25",
+   "pk": "hashengineering.groestlcoin.wallet_test",
+   "sz": 7.3
   },
   "Groomiac/voicemailplayer": {
    "p": [
@@ -8246,8 +8868,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3",
+   "v": "2026-12-25",
+   "pk": "groomiac.voicemailplayer",
+   "sz": 0.3
   },
   "Guiforge/bati": {
    "p": [
@@ -8278,8 +8902,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.0",
+   "v": "2026-12-25",
+   "pk": "com.sponsorcut",
+   "sz": 33.2
   },
   "GuyOnWifi/heartwood": {
    "p": [
@@ -8287,8 +8913,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.0",
+   "v": "2026-12-25",
+   "pk": "dev.easonhuang.heartwood",
+   "sz": 4.3
   },
   "GymLoga/GymLoga-Android": {
    "p": [
@@ -8357,8 +8985,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9",
+   "v": "2026-12-25",
+   "pk": "io.github.h3yk0.cryo",
+   "sz": 9.4
   },
   "HDFGroup/hdf-compass": {
    "p": [
@@ -8408,8 +9038,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.8",
+   "v": "2026-12-25",
+   "pk": "org.github.henryquan.animeone",
+   "sz": 23.2
   },
   "HackMyChurch/aelf-dailyreadings": {
    "p": [
@@ -8426,8 +9058,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.23.0",
+   "v": "2026-12-25",
+   "pk": "tech.mmarca.openvitals",
+   "sz": 24.6
   },
   "Hale-MTU/OpenWatch": {
    "p": [
@@ -8435,8 +9069,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.11.2",
+   "v": "2026-12-25",
+   "pk": "tech.mmarca.openwatch",
+   "sz": 4.6
   },
   "Halftab/BreakThrough": {
    "p": [
@@ -8444,8 +9080,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1",
+   "v": "2026-12-25",
+   "pk": "com.halftab.breakthrough",
+   "sz": 0.7
   },
   "Hammerspoon/hammerspoon": {
    "s": 16615,
@@ -8476,8 +9114,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.0.38_alpha",
+   "v": "2026-12-25",
+   "pk": "app.simple.felicity",
+   "sz": 38.0
   },
   "Hamza417/Inure": {
    "p": [
@@ -8485,8 +9125,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "build107.3.4",
+   "v": "2026-12-25",
+   "pk": "app.simple.inure",
+   "sz": 26.8
   },
   "Hamza417/Peristyle": {
    "p": [
@@ -8494,8 +9136,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "v9.8.8",
+   "v": "2026-12-25",
+   "pk": "app.simple.peri",
+   "sz": 4.2
   },
   "HandBrake/HandBrake": {
    "p": [
@@ -8517,8 +9161,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.7.6",
+   "v": "2026-12-25",
+   "pk": "org.happypeng.sumatora.android.sumatoradictionary",
+   "sz": 70.9
   },
   "HardcodeCoder/PulseMusic": {
    "p": [
@@ -8558,8 +9204,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.13.0",
+   "v": "2026-12-25",
+   "pk": "whl.trending.ai",
+   "sz": 6.6
   },
   "HarmonyHoney/CandyWrapper": {
    "p": [
@@ -8615,8 +9263,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.18.0",
+   "v": "2026-12-25",
+   "pk": "com.hatsyrei.maidnative",
+   "sz": 2.1
   },
   "HaveAGitGat/Tdarr": {
    "p": [
@@ -8638,8 +9288,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "26.12.07",
+   "v": "2026-12-25",
+   "pk": "fr.hellpc.mirror",
+   "tv": true,
+   "sz": 4.4
   },
   "HearthSim/HSTracker-Releases": {
    "p": [
@@ -8654,8 +9307,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.2",
+   "v": "2026-12-25",
+   "pk": "helium314.keyboard",
+   "sz": 21.4
   },
   "Helium314/SCEE": {
    "p": [
@@ -8721,8 +9376,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.5",
+   "v": "2026-12-25",
+   "pk": "de.herk.kfza",
+   "sz": 9.4
   },
   "HerkDev/KFZ-D": {
    "p": [
@@ -8730,8 +9387,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.6",
+   "v": "2026-12-25",
+   "pk": "de.herk.kfzd",
+   "sz": 9.2
   },
   "Heroic-Games-Launcher/HeroicGamesLauncher": {
    "s": 13001,
@@ -8838,8 +9497,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.7.0",
+   "v": "2026-12-25",
+   "pk": "com.jackbarkerapps.openkeep",
+   "sz": 16.8
   },
   "HuLaSpark/HuLa": {
    "s": 7911,
@@ -8904,8 +9565,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.28",
+   "v": "2026-12-25",
+   "pk": "com.huntercoles.pokerpayout",
+   "sz": 2.4
   },
   "HurricanGame/Hurrican": {
    "p": [
@@ -8920,8 +9583,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.3",
+   "v": "2026-12-25",
+   "pk": "org.haziffe.dropsauce",
+   "tv": true,
+   "sz": 18.1
   },
   "Hy4ri/hermes-mobile": {
    "p": [
@@ -8929,8 +9595,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.5.0",
+   "v": "2026-12-25",
+   "pk": "com.m57.hermescontrol",
+   "sz": 59.4
   },
   "HydeYYHH/litube": {
    "p": [
@@ -8938,8 +9606,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.0",
+   "v": "2026-12-25",
+   "pk": "com.hhst.litube",
+   "sz": 8.3
   },
   "Hypfer/valetudo-companion": {
    "p": [
@@ -8977,8 +9647,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.4",
+   "v": "2026-12-25",
+   "pk": "org.jpi59.ethiccompass",
+   "sz": 0.1
   },
   "IDEH-Labs/ethic-keyboard": {
    "p": [
@@ -8986,8 +9658,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.6.7",
+   "v": "2026-12-25",
+   "pk": "org.jpi59.teclado",
+   "sz": 0.6
   },
   "IDEH-Labs/ethic-notes": {
    "p": [
@@ -8995,8 +9669,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.3",
+   "v": "2026-12-25",
+   "pk": "org.jpi59.ethicnotes",
+   "sz": 0.1
   },
   "IDEH-Labs/ethic-one-call": {
    "p": [
@@ -9004,8 +9680,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.1",
+   "v": "2026-12-25",
+   "pk": "org.jpi59.ethichandoff",
+   "sz": 0.0
   },
   "IDEH-Labs/ethic-qr-scanner": {
    "p": [
@@ -9013,8 +9691,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.4",
+   "v": "2026-12-25",
+   "pk": "org.jpi59.ethicqrscanner",
+   "sz": 1.1
   },
   "IENT/YUView": {
    "p": [
@@ -9038,8 +9718,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.43.3",
+   "v": "2026-12-25",
+   "pk": "org.exarhteam.iitc_mobile",
+   "sz": 3.2
   },
   "IJHack/qtpass": {
    "p": [
@@ -9079,8 +9761,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.9",
+   "v": "2026-12-25",
+   "pk": "app.tally.expenses",
+   "sz": 0.9
   },
   "IamRezaMousavi/Mafia": {
    "p": [
@@ -9088,8 +9772,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.3.0",
+   "v": "2026-12-25",
+   "pk": "com.github.iamrezamousavi.mafia",
+   "sz": 2.3
   },
   "IbrahimYousre/Resume-Builder": {
    "p": [
@@ -9097,8 +9783,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.4",
+   "v": "2026-12-25",
+   "pk": "com.ibrahimyousre.resumebuilder",
+   "sz": 2.0
   },
   "Icalingua-plus-plus/Icalingua-plus-plus": {
    "p": [
@@ -9171,8 +9859,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.3.1",
+   "v": "2026-12-25",
+   "pk": "com.musicremover.app",
+   "sz": 68.0
   },
   "IgorKruchinin/AchieApp": {
    "p": [
@@ -9180,8 +9870,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4",
+   "v": "2026-12-25",
+   "pk": "ru.ikkui.achie",
+   "sz": 9.4
   },
   "IlyaPomaskin/h3lwp": {
    "p": [
@@ -9189,8 +9881,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.13",
+   "v": "2026-12-25",
+   "pk": "com.homm3.livewallpaper",
+   "sz": 6.5
   },
   "Ilyomix/Cadran-releases": {
    "p": [
@@ -9207,7 +9901,7 @@
    "at": "2026-12-25"
   },
   "ImranR98/Obtainium": {
-   "s": 23061,
+   "s": 23062,
    "f": 788,
    "l": "Dart",
    "u": "2026-12-23",
@@ -9240,8 +9934,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.0",
+   "v": "2026-12-25",
+   "pk": "com.imi.smartedge.sidebar.panel",
+   "sz": 2.7
   },
   "Indev450/SRB2Kart-Saturn": {
    "p": [
@@ -9256,8 +9952,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.7.1",
+   "v": "2026-12-25",
+   "pk": "InfinityLoop1309.NewPipeEnhanced",
+   "tv": true,
+   "sz": 32.3
   },
   "Infomaniak/android-euria": {
    "p": [
@@ -9317,8 +10016,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.50.61.5",
+   "v": "2026-12-25",
+   "pk": "dnsfilter.android",
+   "sz": 0.6
   },
   "Inky-developer/FitnessCalendar": {
    "p": [
@@ -9326,8 +10027,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2026.10.2",
+   "v": "2026-12-25",
+   "pk": "com.inky.fitnesscalendar",
+   "sz": 18.8
   },
   "InlitX/GymMane": {
    "p": [
@@ -9335,8 +10038,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.9.0",
+   "v": "2026-12-25",
+   "pk": "com.gymmane.app",
+   "sz": 65.4
   },
   "InlitX/streak": {
    "p": [
@@ -9344,8 +10049,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.13.0",
+   "v": "2026-12-25",
+   "pk": "com.streak.app",
+   "sz": 38.6
   },
   "Inochi2D/inochi-creator": {
    "p": [
@@ -9381,8 +10088,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.5.0",
+   "v": "2026-12-25",
+   "pk": "io.github.intelognatanael.qetara",
+   "sz": 3.7
   },
   "InterceptSuite/ProxyBridge": {
    "s": 7970,
@@ -9477,8 +10186,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.9",
+   "v": "2026-12-25",
+   "pk": "com.wordhunter.native",
+   "sz": 12.3
   },
   "IsaacMarovitz/Whisky": {
    "p": [
@@ -9514,8 +10225,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.17.2",
+   "v": "2026-12-25",
+   "pk": "com.shiyu.sime",
+   "sz": 49.5
   },
   "Itaybre/CameraController": {
    "p": [
@@ -9530,8 +10243,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.11",
+   "v": "2026-12-25",
+   "pk": "dev.n4n5.sms2call",
+   "sz": 4.7
   },
   "ItsAhadun/maCat": {
    "p": [
@@ -9539,8 +10254,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.6",
+   "v": "2026-12-25",
+   "pk": "com.ahad.macat",
+   "sz": 12.3
   },
   "ItsJamie9494/window-painter": {
    "p": [
@@ -9555,8 +10272,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.5",
+   "v": "2026-12-25",
+   "pk": "com.itsfrz.tictactoe",
+   "sz": 16.9
   },
   "ItzSkyeYT/InterTune": {
    "p": [
@@ -9564,8 +10283,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.13.7",
+   "v": "2026-12-25",
+   "pk": "dev.skye.intertune",
+   "sz": 17.4
   },
   "IvanMathy/Boop": {
    "p": [
@@ -9598,8 +10319,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.20",
+   "v": "2026-12-25",
+   "pk": "at.j0s.meyercard.app",
+   "sz": 2.5
   },
   "JChemPaint/jchempaint": {
    "p": [
@@ -9635,8 +10358,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2026.2.5",
+   "v": "2026-12-25",
+   "pk": "io.github.jica98",
+   "sz": 81.2
   },
   "JMBeresford/retrom": {
    "p": [
@@ -9673,8 +10398,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.4",
+   "v": "2026-12-25",
+   "pk": "org.jshobbysoft.cameraalign",
+   "sz": 2.0
   },
   "JSandomierz/pcis": {
    "p": [
@@ -9730,8 +10457,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.17.3",
+   "v": "2026-12-25",
+   "pk": "com.android.geto",
+   "sz": 2.2
   },
   "JackRushante/SOSRing": {
    "p": [
@@ -9739,8 +10468,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.28.0",
+   "v": "2026-12-25",
+   "pk": "com.lorenzomarci.sosring",
+   "sz": 30.6
   },
   "JackRushante/argus": {
    "p": [
@@ -9748,8 +10479,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.8.3",
+   "v": "2026-12-25",
+   "pk": "dev.argus",
+   "sz": 56.2
   },
   "JacobDev1/xl-converter": {
    "p": [
@@ -9771,8 +10504,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.2.0",
+   "v": "2026-12-25",
+   "pk": "com.theskillapp.skillapp",
+   "sz": 3.5
   },
   "JaiminPatel345/AuraOrbit": {
    "p": [
@@ -9780,8 +10515,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.1.0",
+   "v": "2026-12-25",
+   "pk": "dev.jaimin.auraorbit",
+   "sz": 15.1
   },
   "JairajJangle/motioneye-android": {
    "p": [
@@ -9789,8 +10526,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.6",
+   "v": "2026-12-25",
+   "pk": "com.jairaj.janglegmail.motioneye",
+   "tv": true,
+   "sz": 1.9
   },
   "JakubMelka/PDF4QT": {
    "p": [
@@ -9805,8 +10545,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.6",
+   "v": "2026-12-25",
+   "pk": "dev.develsinthedetails.eatpoopyoucat",
+   "sz": 4.1
   },
   "JamesSmartCell/android-1oom": {
    "p": [
@@ -9814,8 +10556,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.4",
+   "v": "2026-12-25",
+   "pk": "com.tallydigital.oomdroid",
+   "sz": 8.1
   },
   "JanSvoboda/aeonsend-randomizer": {
    "p": [
@@ -9856,8 +10600,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.0.0",
+   "v": "2026-12-25",
+   "pk": "com.aradia.audiobook",
+   "sz": 18.7
   },
   "Javis603/token-monitor": {
    "p": [
@@ -9872,8 +10618,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.4.0",
+   "v": "2026-12-25",
+   "pk": "io.github.jayxt.resticdroid",
+   "sz": 14.7
   },
   "Jayachandran-jayy/TU-Expense-Manager": {
    "p": [
@@ -9881,8 +10629,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.9.1",
+   "v": "2026-12-25",
+   "pk": "com.tu.expense.manager",
+   "sz": 31.5
   },
   "Jaysce/Jukebox": {
    "p": [
@@ -9939,8 +10689,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.5",
+   "v": "2026-12-25",
+   "pk": "com.jellodog.chat",
+   "sz": 3.5
   },
   "Jelmerro/Vieb": {
    "p": [
@@ -9956,8 +10708,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.0",
+   "v": "2026-12-25",
+   "pk": "io.github.jens_3.socialdeductiongame",
+   "sz": 11.6
   },
   "Jermolene/TiddlyDesktop": {
    "p": [
@@ -10061,8 +10815,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.3",
+   "v": "2026-12-25",
+   "pk": "com.wangjinli.carvita",
+   "sz": 58.9
   },
   "Ji4n1ng/OpenInTerminal": {
    "p": [
@@ -10135,8 +10891,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7",
+   "v": "2026-12-25",
+   "pk": "com.joeld.minesweeper",
+   "sz": 5.3
   },
   "JoeriKaiser/luteal": {
    "p": [
@@ -10144,8 +10902,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.0",
+   "v": "2026-12-25",
+   "pk": "fr.luteal.app",
+   "sz": 3.6
   },
   "JoestarLabs/nightjar": {
    "p": [
@@ -10153,8 +10913,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.0.9",
+   "v": "2026-12-25",
+   "pk": "com.bl4ckswordsman.nightjar",
+   "sz": 6.5
   },
   "JohanPy/DriveSoberly": {
    "p": [
@@ -10162,8 +10924,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.5",
+   "v": "2026-12-25",
+   "pk": "com.johanpy.drivesoberly",
+   "sz": 2.3
   },
   "JohnLines/mediclog": {
    "p": [
@@ -10187,8 +10951,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.4.0",
+   "v": "2026-12-25",
+   "pk": "android.jonas.fakestandby",
+   "sz": 1.7
   },
   "JonasBernard/TU-Darmstadt-Moodle-Wrapper": {
    "p": [
@@ -10219,8 +10985,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.1",
+   "v": "2026-12-25",
+   "pk": "io.loopstring.readme",
+   "sz": 15.6
   },
   "Juju-archy/Nas-Manager-App": {
    "p": [
@@ -10244,8 +11012,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.9.8",
+   "v": "2026-12-25",
+   "pk": "dev.pocketfoundry",
+   "sz": 16.9
   },
   "Julow/Unexpected-Keyboard": {
    "p": [
@@ -10253,8 +11023,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.2.1",
+   "v": "2026-12-25",
+   "pk": "juloo.keyboard2",
+   "sz": 0.8
   },
   "Jumas-Cola/FilmFlip": {
    "p": [
@@ -10262,8 +11034,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.05",
+   "v": "2026-12-25",
+   "pk": "org.jumascola.filmflip",
+   "sz": 2.5
   },
   "JumpLink/Learn6502": {
    "p": [
@@ -10305,8 +11079,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.0",
+   "v": "2026-12-25",
+   "pk": "de.behla.daylight",
+   "sz": 44.5
   },
   "JustDeax/ComposeStopwatch": {
    "p": [
@@ -10314,8 +11090,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.1",
+   "v": "2026-12-25",
+   "pk": "com.justdeax.composeStopwatch",
+   "sz": 1.4
   },
   "Justwen/NGA-CLIENT-VER-OPEN-SOURCE": {
    "p": [
@@ -10323,8 +11101,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.0.2",
+   "v": "2026-12-25",
+   "pk": "gov.anzong.androidnga",
+   "sz": 20.5
   },
   "K9i-0/sozoro": {
    "p": [
@@ -10346,8 +11126,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.1.7",
+   "v": "2026-12-25",
+   "pk": "com.example.knkpanime",
+   "sz": 64.1
   },
   "KRTirtho/spotube": {
    "p": [
@@ -10380,8 +11162,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.3",
+   "v": "2026-12-25",
+   "pk": "com.kaeruct.glxy",
+   "sz": 1.2
   },
   "KaeruCT/Go-To-Sleep-Android": {
    "p": [
@@ -10407,8 +11191,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.3.9.foss",
+   "v": "2026-12-25",
+   "pk": "cc.kafuu.bilidownload",
+   "sz": 44.9
   },
   "KafuuNeko/RPClient": {
    "p": [
@@ -10416,8 +11202,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2026.4.8",
+   "v": "2026-12-25",
+   "pk": "me.kafuuneko.rpclient",
+   "sz": 8.7
   },
   "Kaljurand/K6nele": {
    "p": [
@@ -10425,8 +11213,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.14",
+   "v": "2026-12-25",
+   "pk": "ee.ioc.phon.android.speak",
+   "sz": 1.7
   },
   "Kamui2040/Esca-Agnellis-Android": {
    "p": [
@@ -10434,8 +11224,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.17.0",
+   "v": "2026-12-25",
+   "pk": "com.k2040.escaagnellis",
+   "sz": 13.4
   },
   "Kamui2040/K2040-GeoJoystick": {
    "p": [
@@ -10443,8 +11235,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.1.5",
+   "v": "2026-12-25",
+   "pk": "com.k2040.geojoystick",
+   "sz": 1.6
   },
   "Kamui2040/Vectorint": {
    "p": [
@@ -10452,8 +11246,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "0.0.8",
+   "v": "2026-12-25",
+   "pk": "io.github.kamui2040.vectorint",
+   "sz": 15.7
   },
   "Kaned1as/Man-Man": {
    "p": [
@@ -10505,8 +11301,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.3.229",
+   "v": "2026-12-25",
+   "pk": "com.yourname.pdftoolkit",
+   "sz": 54.4
   },
   "KartikLabhshetwar/better-shot": {
    "p": [
@@ -10521,8 +11319,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2026.12.25",
+   "v": "2026-12-25",
+   "pk": "org.onekash.kashcal",
+   "sz": 14.8
   },
   "Katsuyamaki/DroidOS": {
    "p": [
@@ -10530,8 +11330,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "3.1",
+   "v": "2026-12-25",
+   "pk": "com.katsuyamaki.DroidOSProKeyboardTrackpad",
+   "sz": 13.8
   },
   "KazumaProject/JapaneseKeyboard": {
    "p": [
@@ -10539,8 +11341,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7.199-lite",
+   "v": "2026-12-25",
+   "pk": "com.kazumaproject.markdownhelperkeyboard.lite",
+   "sz": 53.2
   },
   "Keidan/HexViewer": {
    "p": [
@@ -10548,8 +11352,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.60.01",
+   "v": "2026-12-25",
+   "pk": "fr.ralala.hexviewer",
+   "sz": 11.5
   },
   "KelvinNovais/Kasasa": {
    "p": [
@@ -10564,8 +11370,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.0",
+   "v": "2026-12-25",
+   "pk": "com.arctutus.optics",
+   "sz": 34.0
   },
   "Kenneth-Cho-InfoSec/Solipsism": {
    "p": [
@@ -10573,8 +11381,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "9.4.3",
+   "v": "2026-12-25",
+   "pk": "com.krystelligence.solipsism",
+   "sz": 44.0
   },
   "KerballOne/SpamBlocker-Extended": {
    "p": [
@@ -10582,8 +11392,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "6.2.4",
+   "v": "2026-12-25",
+   "pk": "dev.kerballone.spamblocker",
+   "sz": 8.3
   },
   "KerlosGirgis/Todo": {
    "p": [
@@ -10591,8 +11403,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.1.0",
+   "v": "2026-12-25",
+   "pk": "com.k.todo",
+   "sz": 31.9
   },
   "Kestutis-Z/World-Weather": {
    "p": [
@@ -10600,8 +11414,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.2.7",
+   "v": "2026-12-25",
+   "pk": "com.haringeymobile.ukweather",
+   "sz": 1.7
   },
   "Ketok4321/speedtest": {
    "p": [
@@ -10639,8 +11455,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.23",
+   "v": "2026-12-25",
+   "pk": "io.github.wifi_password_manager",
+   "sz": 5.7
   },
   "KiCad/kicad-source-mirror": {
    "p": [
@@ -10655,8 +11473,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "4.3.82",
+   "v": "2026-12-25",
+   "pk": "troop.com.freedcam",
+   "sz": 10.3
   },
   "Kin69/Athena": {
    "p": [
@@ -10664,8 +11484,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.80",
+   "v": "2026-12-25",
+   "pk": "com.kin.athena",
+   "sz": 6.0
   },
   "Kin69/EasyNotes": {
    "p": [
@@ -10673,8 +11495,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.7-fdroid",
+   "v": "2026-12-25",
+   "pk": "com.kin.easynotes",
+   "sz": 3.7
   },
   "KingAlexGilbert/king-pong": {
    "p": [
@@ -10682,8 +11506,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.0.0",
+   "v": "2026-12-25",
+   "pk": "com.kingalex.kingpong",
+   "sz": 0.6
   },
   "KingAlexGilbert/king-post": {
    "p": [
@@ -10691,8 +11517,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.0.2",
+   "v": "2026-12-25",
+   "pk": "com.kingalexgilbert.kingpost",
+   "sz": 0.4
   },
   "KirillOsenkov/MSBuildStructuredLog": {
    "p": [
@@ -12808,10 +13636,12 @@
    ],
    "src": "releases+github",
    "at": "2026-12-23",
-   "t": "v2.12.0",
+   "t": "2.12.0",
    "a": "2026-12-20",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "app.morphe.manager",
+   "tv": true,
+   "sz": 46.0
   },
   "Mortennn/Dozer": {
    "s": 8714,
@@ -14292,7 +15122,7 @@
    "at": "2026-12-25"
   },
   "OpenWhispr/openwhispr": {
-   "s": 14148,
+   "s": 14149,
    "f": 1880,
    "l": "JavaScript",
    "u": "2026-12-25",
@@ -18360,8 +19190,9 @@
    "at": "2026-12-25",
    "t": "5.9",
    "a": "2025-08-15",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.xc3fff0e.xmanager",
+   "sz": 9.6
   },
   "TeamAmaze/AmazeFileManager": {
    "p": [
@@ -21764,7 +22595,7 @@
   },
   "agalwood/Motrix": {
    "s": 60113,
-   "f": 5259,
+   "f": 5258,
    "l": "TypeScript",
    "u": "2026-12-24",
    "c": "2018-12-18",
@@ -23290,7 +24121,7 @@
    "at": "2026-12-25"
   },
   "anomalyco/opencode": {
-   "s": 236240,
+   "s": 236243,
    "f": 32664,
    "l": "Rust",
    "u": "2026-12-25",
@@ -29552,8 +30383,8 @@
    "a": "2025-12-21"
   },
   "deepseek-ai/deepseek-harness": {
-   "s": 300237,
-   "f": 37847,
+   "s": 300241,
+   "f": 37848,
    "l": "TypeScript",
    "u": "2026-12-23",
    "c": "2026-08-13",
@@ -29725,8 +30556,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "1.9.2",
+   "v": "2026-12-25",
+   "pk": "com.deniscerri.ytdl",
+   "sz": 68.0
   },
   "denislupookov/altersend": {
    "p": [
@@ -29943,10 +30776,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v0.102.0",
+   "t": "0.102.0",
    "a": "2020-12-08",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.devhubapp",
+   "sz": 30.4
   },
   "devhyper/open-video-editor": {
    "p": [
@@ -31616,7 +32450,7 @@
   },
   "electron/electron": {
    "s": 124636,
-   "f": 18015,
+   "f": 18014,
    "l": "C++",
    "u": "2026-12-25",
    "c": "2013-04-12",
@@ -43350,7 +44184,7 @@
   },
   "getgridea/gridea": {
    "s": 10200,
-   "f": 823,
+   "f": 822,
    "l": "TypeScript",
    "u": "2023-07-26",
    "c": "2018-03-23",
@@ -45016,7 +45850,7 @@
    "at": "2026-12-25"
   },
   "harry0703/MangoDisk": {
-   "s": 7633,
+   "s": 7634,
    "f": 529,
    "l": "Rust",
    "u": "2026-12-19",
@@ -45965,10 +46799,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "latest",
+   "t": "1.0",
    "a": "2025-02-07",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.haibin.calendarviewproject",
+   "sz": 6.4
   },
   "huanguan1978/ft": {
    "p": [
@@ -46290,8 +47125,10 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "2.3.2",
+   "v": "2026-12-25",
+   "pk": "org.isoron.uhabits",
+   "sz": 10.2
   },
   "iTXTech/Daedalus": {
    "p": [
@@ -46735,7 +47572,7 @@
    "at": "2026-12-25"
   },
   "immich-app/immich": {
-   "s": 124015,
+   "s": 124017,
    "f": 8087,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -47760,7 +48597,7 @@
    "at": "2026-12-25"
   },
   "janhq/jan": {
-   "s": 46877,
+   "s": 46878,
    "f": 3376,
    "l": "Rust",
    "u": "2026-11-23",
@@ -48346,10 +49183,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v1.7",
+   "t": "1.7",
    "a": "2026-10-05",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.jev.probe",
+   "sz": 24.6
   },
   "jevonlongdell/nztides": {
    "p": [
@@ -49918,8 +50756,9 @@
    "at": "2026-12-25",
    "t": "1.0.0",
    "a": "2026-06-13",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.karlstav.cava",
+   "sz": 18.1
   },
   "karmugilen/torrent-player": {
    "p": [
@@ -50659,7 +51498,7 @@
    "at": "2026-12-25"
   },
   "komi-store/komi-store": {
-   "s": 26836,
+   "s": 26837,
    "f": 983,
    "l": "Kotlin",
    "u": "2026-12-19",
@@ -51892,7 +52731,7 @@
    "at": "2026-12-25"
   },
   "libracoder/kiri": {
-   "s": 19004,
+   "s": 19005,
    "f": 951,
    "l": "Rust",
    "u": "2026-12-25",
@@ -52490,7 +53329,7 @@
    "a": "2026-12-20"
   },
   "localsend/localsend": {
-   "s": 106241,
+   "s": 106242,
    "f": 6258,
    "l": "Dart",
    "u": "2026-12-14",
@@ -52627,10 +53466,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v1.0.2209",
+   "t": "1.0.2209",
    "a": "2026-12-24",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "tech.lolli.toolbox",
+   "sz": 67.0
   },
   "lollipopkit/flutter_server_box": {
    "p": [
@@ -53172,7 +54012,7 @@
    "at": "2026-12-25"
   },
   "lyswhut/lx-music-desktop": {
-   "s": 56766,
+   "s": 56768,
    "f": 7233,
    "l": "TypeScript",
    "u": "2026-12-12",
@@ -55527,10 +56367,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v9.0.2",
+   "t": "9.0.2",
    "a": "2023-08-15",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.mikepenz.materialdrawer.app",
+   "sz": 6.5
   },
   "mikesart/gpuvis": {
    "p": [
@@ -56530,10 +57371,12 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v5.6.0",
+   "t": "5.6.0",
    "a": "2026-12-24",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.zarz.mornye",
+   "tv": true,
+   "sz": 87.3
   },
   "mortenfyhn/feltbok": {
    "p": [
@@ -57672,10 +58515,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v8.6.7",
+   "t": "8.6.7",
    "a": "2026-11-20",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.msob7y.namida",
+   "sz": 56.5
   },
   "namlit/siteswap_generator": {
    "p": [
@@ -57924,7 +58768,7 @@
    "at": "2026-12-25"
   },
   "neovim/neovim": {
-   "s": 104517,
+   "s": 104516,
    "f": 7409,
    "l": "Vim Script",
    "u": "2026-12-25",
@@ -59560,7 +60404,7 @@
    "at": "2026-12-25"
   },
   "obsproject/obs-studio": {
-   "s": 81677,
+   "s": 81676,
    "f": 11723,
    "l": "C",
    "u": "2026-12-24",
@@ -59838,7 +60682,7 @@
    "at": "2026-12-25"
   },
   "ollama/ollama": {
-   "s": 191370,
+   "s": 191371,
    "f": 19884,
    "l": "Go",
    "u": "2026-12-25",
@@ -59911,7 +60755,7 @@
    "at": "2026-12-25"
   },
   "omlahore/RemoveMacAI": {
-   "s": 6962,
+   "s": 6963,
    "f": 200,
    "l": "Swift",
    "u": "2026-12-25",
@@ -59976,10 +60820,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "android-app-0.2.38",
+   "t": "0.2.38",
    "a": "2026-12-24",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "ai.manina.agent",
+   "sz": 23.0
   },
   "onekiloparsec/QLFits": {
    "p": [
@@ -60175,7 +61020,7 @@
   },
   "openai/codex": {
    "s": 140033,
-   "f": 22180,
+   "f": 22181,
    "l": "Rust",
    "u": "2026-12-25",
    "c": "2025-04-13",
@@ -60263,7 +61108,7 @@
   },
   "openclaw/openclaw": {
    "s": 396790,
-   "f": 83292,
+   "f": 83291,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2025-11-24",
@@ -61990,7 +62835,7 @@
    "at": "2026-12-25"
   },
   "pingdotgg/t3code": {
-   "s": 111847,
+   "s": 111855,
    "f": 18450,
    "l": "TypeScript",
    "u": "2026-12-25",
@@ -63285,7 +64130,7 @@
    "at": "2026-12-25"
   },
   "qier222/YesPlayMusic": {
-   "s": 34199,
+   "s": 34200,
    "f": 4691,
    "l": "Go",
    "u": "2026-12-21",
@@ -63333,10 +64178,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v0.4.2",
+   "t": "0.4.2",
    "a": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "app.qingjian.inputmethod",
+   "sz": 76.1
   },
   "qinyuhang/ShadowsocksX-NG-R": {
    "p": [
@@ -64216,10 +65062,11 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v0.4.5",
+   "t": "0.4.5",
    "a": "2026-11-18",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.ahuamiao.adcleaner",
+   "sz": 50.5
   },
   "rdevz-ph/FPS-Meter-Android": {
    "p": [
@@ -64333,10 +65180,12 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v4.9.1",
+   "t": "4.9.1",
    "a": "2026-11-09",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "com.lagradost.cloudstream3",
+   "tv": true,
+   "sz": 72.5
   },
   "red-coracle/episodes": {
    "p": [
@@ -64707,8 +65556,9 @@
    "at": "2026-12-25",
    "t": "3.4.1",
    "a": "2026-12-21",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "me.rerere.rikkahub",
+   "sz": 16.4
   },
   "riko2chen/WakeUpScreen": {
    "p": [
@@ -65143,10 +65993,12 @@
    ],
    "src": "releases+github",
    "at": "2026-12-25",
-   "t": "v.1.8.3",
+   "t": "1.8.3",
    "a": "2026-12-10",
-   "x": 1,
-   "v": "2026-12-25"
+   "v": "2026-12-25",
+   "pk": "io.github.romanvht.byedpi",
+   "tv": true,
+   "sz": 3.2
   },
   "romkatv/powerlevel10k-media": {
    "p": [
@@ -65671,7 +66523,7 @@
    "at": "2026-12-25"
   },
   "rustdesk/rustdesk": {
-   "s": 137549,
+   "s": 137550,
    "f": 22751,
    "l": "Rust",
    "u": "2026-12-25",
@@ -66106,7 +66958,7 @@
    "at": "2026-12-25"
   },
   "samolego/Canta": {
-   "s": 8800,
+   "s": 8801,
    "f": 218,
    "l": "Kotlin",
    "u": "2026-12-23",
@@ -69066,7 +69918,7 @@
    "at": "2026-12-25"
   },
   "storytold/artcraft": {
-   "s": 44293,
+   "s": 44294,
    "f": 6706,
    "l": "Rust",
    "u": "2026-12-24",
@@ -69093,7 +69945,7 @@
    "at": "2026-12-25"
   },
   "storytold/craft-anything": {
-   "s": 55854,
+   "s": 55855,
    "f": 10921,
    "l": "Rust",
    "u": "2026-12-25",
@@ -70192,8 +71044,8 @@
    "at": "2026-12-25"
   },
   "tashfeenahmed/freellmapi": {
-   "s": 68920,
-   "f": 10584,
+   "s": 68924,
+   "f": 10583,
    "l": "TypeScript",
    "u": "2026-12-25",
    "c": "2026-04-21",
@@ -72168,7 +73020,7 @@
    "at": "2026-12-25"
   },
   "trycua/cua": {
-   "s": 37081,
+   "s": 37082,
    "f": 2823,
    "l": "Rust",
    "u": "2026-12-25",
@@ -73056,7 +73908,7 @@
    "at": "2026-12-25"
   },
   "utmapp/UTM": {
-   "s": 37611,
+   "s": 37610,
    "f": 1960,
    "l": "Swift",
    "u": "2026-11-18",
@@ -73996,7 +74848,7 @@
    "at": "2026-12-25"
   },
   "vorssaint/vorssaint-utils": {
-   "s": 39987,
+   "s": 39990,
    "f": 2262,
    "l": "Swift",
    "u": "2026-12-21",
@@ -74250,7 +75102,7 @@
    "at": "2026-12-25"
   },
   "waydabber/BetterDisplay": {
-   "s": 35108,
+   "s": 35107,
    "f": 669,
    "l": "",
    "u": "2026-12-22",
@@ -75601,8 +76453,11 @@
    ],
    "src": "catalog",
    "at": "2026-12-25",
-   "x": 1,
-   "v": "2026-12-25"
+   "t": "5.0.9",
+   "v": "2026-12-25",
+   "pk": "com.unciv.app",
+   "tv": true,
+   "sz": 26.4
   },
   "yakari/grooveforge": {
    "p": [
@@ -76942,6 +77797,6 @@
  },
  "n": 9639,
  "verified": 729,
- "excluded": 600,
- "tv_verified": 22
+ "excluded": 176,
+ "tv_verified": 45
 }
