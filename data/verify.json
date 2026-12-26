@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:47:41Z",
+ "generated_at": "2026-12-26T01:32:31Z",
  "items": {
   "PurpleDoubleD/locally-uncensored": {
    "pkg": "com.purpledoubled.locallyuncensored",
@@ -21402,9 +21402,5680 @@
    "sha256_changed": false,
    "version_regressed": false,
    "first_checked_at": "2026-12-25T20:47:41Z"
+  },
+  "xtekky/gpt4free": {
+   "pkg": "dev.g4f.app",
+   "code": "1000",
+   "ver": "0.1.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "G4F",
+   "size": 20712161,
+   "sha256": "727b75d7d96d542ba7b7bfae04925f8f9dc4cb4608abbb44136acf02a3a1cbad",
+   "asset": "g4f-app-v9.3.0.apk",
+   "tag": "v9.3.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-26T01:30:03Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:30:03Z"
+  },
+  "xiaojieonly/Ehviewer_CN_SXJ": {
+   "pkg": "com.xjs.ehviewer",
+   "code": "111",
+   "ver": "2.0.2.11",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "EhViewer",
+   "size": 28230220,
+   "sha256": "71e1b633b732685344bd2414f7973a120f04695c6f835c6dadab40aaa72c060b",
+   "asset": "EhViewer-2.0.2.11.apk",
+   "tag": "2.0.2.11",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-09",
+   "checked_at": "2026-12-26T01:30:04Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:30:04Z"
+  },
+  "xiaye13579/BBLL": {
+   "pkg": "com.xx.blbl",
+   "code": "126",
+   "ver": "1.5.2",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "BBLL",
+   "size": 6957071,
+   "sha256": "07dc8e12a5234ae4cb4556ff928b84be73f5378488d9bd34317b2f8c8b62f694",
+   "asset": "BBLL1.5.2.apk",
+   "tag": "v1.5.2",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2025-02-28",
+   "checked_at": "2026-12-26T01:30:05Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:30:05Z"
+  },
+  "wxxsfxyzm/InstallerX-Revived": {
+   "pkg": "com.rosan.installer.x.revived",
+   "code": "1553",
+   "ver": "26.09",
+   "minSdk": 26,
+   "abis": [],
+   "label": "InstallerX Revived",
+   "size": 6058248,
+   "sha256": "fe7ac4737885a0426042222e27ed0a637e481e72c742ebe09142fd51448ae85b",
+   "asset": "InstallerX-Revived-online-26.09.apk",
+   "tag": "26.09",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-30",
+   "checked_at": "2026-12-26T01:30:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:30:08Z"
+  },
+  "StellarSand/IYPS": {
+   "pkg": "com.iyps",
+   "code": "161",
+   "ver": "1.6.1",
+   "minSdk": 26,
+   "abis": [],
+   "label": "IYPS",
+   "size": 4524156,
+   "sha256": "9ba3c7f398eb6186cd9e2963dcaf8433b2d335abff98fa527561bf0086b9b139",
+   "asset": "IYPS_v1.6.1.apk",
+   "tag": "v1.6.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-01",
+   "checked_at": "2026-12-26T01:31:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:08Z"
+  },
+  "StefanOltmann/Kaesekaestchen": {
+   "pkg": "de.stefan_oltmann.kaesekaestchen",
+   "code": "1000001",
+   "ver": "1.0.1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Käsekästchen",
+   "size": 8646139,
+   "sha256": "87dd4f336c6016ce106b9acf19c30dc2d0bf863482c0650ca2743178469b54f7",
+   "asset": "kaesekaestchen.apk",
+   "tag": "v1.0.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-12",
+   "checked_at": "2026-12-26T01:31:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:08Z"
+  },
+  "Stefan-Gernhardt/Haltestellenanzeige": {
+   "pkg": "org.sge.haltestellenanzeige",
+   "code": "2",
+   "ver": "1.1",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Haltestellenanzeige",
+   "size": 3647762,
+   "sha256": "a3a4a7ef9149fe7f55d5d91c431984e96c7617bdf82fb6d5c21f780ee41b29ee",
+   "asset": "app-release.apk",
+   "tag": "1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2020-01-11",
+   "checked_at": "2026-12-26T01:31:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:08Z"
+  },
+  "Stem0794/harbor": {
+   "pkg": "com.monstera.harbor",
+   "code": "8",
+   "ver": "0.2.0-alpha06",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Harbor",
+   "size": 2836215,
+   "sha256": "b5422958adf1f1639040722b90883495fdcce276e47f82d5fd8920e64c444448",
+   "asset": "app-release-signed.apk",
+   "tag": "v0.2.0-alpha06",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-20",
+   "checked_at": "2026-12-26T01:31:09Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:09Z"
+  },
+  "StrangeGirlMurph/Pinpoint": {
+   "pkg": "org.pinpoint",
+   "code": "2003",
+   "ver": "1.1.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Pinpoint",
+   "size": 23653202,
+   "sha256": "fa35e5ab6429ea0d8eeadf7d859241c2879fc20582cd01923776ef43cd926eec",
+   "asset": "Pinpoint-arm64-v8a-foss.apk",
+   "tag": "v1.1.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-27",
+   "checked_at": "2026-12-26T01:31:09Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:09Z"
+  },
+  "Stypox/mastercom-workbook": {
+   "pkg": "com.stypox.mastercom_workbook",
+   "code": "704",
+   "ver": "7.4",
+   "minSdk": 14,
+   "abis": [],
+   "label": "Quadermas",
+   "size": 2875107,
+   "sha256": "6819a048c839cb1d179d79f7b40d6f312efa6975d1a34a2375ec50362e804851",
+   "asset": "Quadermas_v7.4.apk",
+   "tag": "v7.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-07-04",
+   "checked_at": "2026-12-26T01:31:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:10Z"
+  },
+  "StellarSand/Password-Monitor": {
+   "pkg": "com.password.monitor",
+   "code": "107",
+   "ver": "1.0.7",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Password Monitor",
+   "size": 2779523,
+   "sha256": "1f34634ef95c87facf4d9a1dcde35791914a69ed4cf69be0a0f36bed5b119bde",
+   "asset": "PasswordMonitor_v1.0.7.apk",
+   "tag": "v1.0.7",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-12",
+   "checked_at": "2026-12-26T01:31:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:10Z"
+  },
+  "Stypox/dicio-android": {
+   "pkg": "org.stypox.dicio",
+   "code": "19",
+   "ver": "4.2",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Dicio",
+   "size": 38041647,
+   "sha256": "c2c04b0cc2f7b601f87266be03d3921c524bcffb5751a1364f79f0e372cff83d",
+   "asset": "Dicio_4.2.apk",
+   "tag": "v4.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-11",
+   "checked_at": "2026-12-26T01:31:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:10Z"
+  },
+  "Stypox/tridenta": {
+   "pkg": "org.stypox.tridenta",
+   "code": "60",
+   "ver": "1.5",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Tridenta",
+   "size": 4641354,
+   "sha256": "81338c99cbb2630071a076d9a5e1ee5dc8f6e532dfcfc21232e8271ab57555a2",
+   "asset": "Tridenta_v1.5.apk",
+   "tag": "v1.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-04-05",
+   "checked_at": "2026-12-26T01:31:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:10Z"
+  },
+  "SubhamTyagi/quick-calculation": {
+   "pkg": "io.github.subhamtyagi.quickcalculation",
+   "code": "3",
+   "ver": "1.2",
+   "minSdk": 16,
+   "abis": [],
+   "label": "Quick Calculation",
+   "size": 2162386,
+   "sha256": "ee976be9f533612d3ea1ff619707e0cd9e54466a743a1b1c0cc2023a815d375f",
+   "asset": "app-release.apk",
+   "tag": "v1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2022-08-13",
+   "checked_at": "2026-12-26T01:31:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:10Z"
+  },
+  "SufficientlySecure/birthday-calendar": {
+   "pkg": "org.birthdayadapter",
+   "code": "40000",
+   "ver": "4.0",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Birthday Adapter",
+   "size": 4796915,
+   "sha256": "5d6deba484c15ed36b8b6905c3bf31d060286492ada903d4e232b6b50f11a6b8",
+   "asset": "Birthday-Calendar-full-release_v4.0.apk",
+   "tag": "v4.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-09",
+   "checked_at": "2026-12-26T01:31:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:10Z"
+  },
+  "SubhamTyagi/android-ocr": {
+   "pkg": "io.github.subhamtyagi.ocr",
+   "code": "61",
+   "ver": "6.1",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "OCR",
+   "size": 34953844,
+   "sha256": "483a76ae8a94a8b2f9654710b8a9b8054f9c71bdba88224e8c72eddc218e1296",
+   "asset": "OCR-v6.1-universal.apk",
+   "tag": "v6.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-06",
+   "checked_at": "2026-12-26T01:31:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:10Z"
+  },
+  "Super12138/VerveDo": {
+   "pkg": "cn.super12138.todo",
+   "code": "1319",
+   "ver": "3.6.1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "VerveDo",
+   "size": 3368838,
+   "sha256": "d6ad6fb611aa354bfcad993180ee08bdda32347decf3a8c9a6649815c898d1cb",
+   "asset": "vervedo-3.6.1-release.apk",
+   "tag": "3.6.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-01",
+   "checked_at": "2026-12-26T01:31:11Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:11Z"
+  },
+  "SuperDaveOrg/Countersink": {
+   "pkg": "com.superdavelab.countersink",
+   "code": "3002",
+   "ver": "0.3.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Countersink",
+   "size": 25346929,
+   "sha256": "f7d56b3b6c06a648bfe2be0f9871dfed4f69d5a7ae5f12e4742947b9f1491bee",
+   "asset": "countersink-0.3.0-arm64-v8a.apk",
+   "tag": "v0.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-26",
+   "checked_at": "2026-12-26T01:31:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:12Z"
+  },
+  "SuperDaveOrg/Ebb": {
+   "pkg": "com.superdavelab.ebb",
+   "code": "8002",
+   "ver": "0.8.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Ebb",
+   "size": 24950176,
+   "sha256": "aa5aa4181c365cc6aac24f126b0aeee15fefb4805aa36fefd0ade2b3af93212f",
+   "asset": "ebb-0.8.0-arm64-v8a.apk",
+   "tag": "v0.8.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-22",
+   "checked_at": "2026-12-26T01:31:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:12Z"
+  },
+  "SuperDaveOrg/Nexpill": {
+   "pkg": "com.superdavelab.nexpill",
+   "code": "10002",
+   "ver": "0.10.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Nexpill",
+   "size": 20776043,
+   "sha256": "6dca89045cf17404e7c979e689e701cc82a038bfcdaf44505c3ce23eb1cfe81f",
+   "asset": "nexpill-0.10.0-arm64-v8a.apk",
+   "tag": "v0.10.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-23",
+   "checked_at": "2026-12-26T01:31:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:12Z"
+  },
+  "Supermagnum/Navi": {
+   "pkg": "no.navi.app",
+   "code": "48",
+   "ver": "0.5.13-beta",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Navi",
+   "size": 56094372,
+   "sha256": "ee2bcdb6a5ba8df0eb468c1a4bc96c163f2006672d9b88756f3d6e6b003e13d9",
+   "asset": "navi-0.5.13-beta.apk",
+   "tag": "v0.5.13-beta",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-17",
+   "checked_at": "2026-12-26T01:31:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:13Z"
+  },
+  "Suzora/Karasu": {
+   "pkg": "dev.kyu.karasu",
+   "code": "1001205",
+   "ver": "1.128.0.1205",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Karasu",
+   "size": 77282942,
+   "sha256": "7b371413727e8db75723e744ea60b83a22fee69790f6aa118340403b0cc2ba92",
+   "asset": "Karasu_1.128.0.1205_universal.apk",
+   "tag": "v1.128.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:13Z"
+  },
+  "Swing-team/pendulums-web-client": {
+   "pkg": "team.swing.pendulums",
+   "code": "4",
+   "ver": "1.1.0",
+   "minSdk": 20,
+   "abis": [],
+   "label": "Pendulums",
+   "size": 4899984,
+   "sha256": "ecf9b43a39bc9bdecb29c95a4884e0694e5c470b9000497752fa3dd1ef595ed9",
+   "asset": "Pendulums.apk",
+   "tag": "v1.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2019-09-30",
+   "checked_at": "2026-12-26T01:31:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:13Z"
+  },
+  "Swappppy/Openshelf": {
+   "pkg": "org.ftena.openshelf",
+   "code": "2012",
+   "ver": "1.7.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Openshelf",
+   "size": 42904716,
+   "sha256": "4d42aca2062297b130bc9dc00383d2016990093f6b93d6bac7c37eac306bc2f5",
+   "asset": "app-arm64-v8a-release.apk",
+   "tag": "v1.7.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-18",
+   "checked_at": "2026-12-26T01:31:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:13Z"
+  },
+  "Swordfish90/Lemuroid": {
+   "pkg": "com.swordfish.lemuroid",
+   "code": "252",
+   "ver": "1.17.0",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Lemuroid",
+   "size": 11985230,
+   "sha256": "d44cfa0cdc3e43fd91df97f625938366ccef9793b06a80b9e6fad97a6cd88e51",
+   "asset": "lemuroid-app-free-dynamic-release.apk",
+   "tag": "1.17.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-04-21",
+   "checked_at": "2026-12-26T01:31:14Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:14Z"
+  },
+  "SyscallBrain/SopaDeLetras": {
+   "pkg": "app.sopadeletras",
+   "code": "24",
+   "ver": "1.0.5",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Sopa de Letras",
+   "size": 2465049,
+   "sha256": "f6d08daf6d030372d10b2fa6d2ace4c1f9ede337edc2b395282d1cfd90c2e0e4",
+   "asset": "SopaDeLetras-v1.0.5.apk",
+   "tag": "v1.0.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-14",
+   "checked_at": "2026-12-26T01:31:14Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:14Z"
+  },
+  "SyscallBrain/block-night": {
+   "pkg": "pt.tiago.blocknight",
+   "code": "13",
+   "ver": "0.3.10",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Block Night",
+   "size": 2022376,
+   "sha256": "c8c5a3834a687c87ad3965921206e5e53b4c0b051cc9881a3c8f083843d38b3d",
+   "asset": "block-night-0.3.10.apk",
+   "tag": "v0.3.10",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-12",
+   "checked_at": "2026-12-26T01:31:14Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:14Z"
+  },
+  "SyscallBrain/bubble-night": {
+   "pkg": "pt.tiago.bubblenight",
+   "code": "27",
+   "ver": "0.14.3",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Bubble Night",
+   "size": 10869253,
+   "sha256": "19052a15accc50b4692cc689c6d784358a5a44178bda86fa3ed277f43f4ab9f8",
+   "asset": "bubble-night-0.14.3.apk",
+   "tag": "v0.14.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-12",
+   "checked_at": "2026-12-26T01:31:14Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:14Z"
+  },
+  "T31n/YagniLauncher": {
+   "pkg": "com.eblan.launcher",
+   "code": "122",
+   "ver": "1.2.2-alpha",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Yagni Launcher",
+   "size": 7263378,
+   "sha256": "106fc7a0d67eb5a4eb50d29fbc752829bc5209554e69f32a0bcd9875d66fe771",
+   "asset": "YagniLauncher-v1.2.2-alpha.apk",
+   "tag": "v1.2.2-alpha",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-17",
+   "checked_at": "2026-12-26T01:31:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:15Z"
+  },
+  "TBog/TBLauncher": {
+   "pkg": "rocks.tbog.tblauncher",
+   "code": "43",
+   "ver": "7.5",
+   "minSdk": 19,
+   "abis": [],
+   "label": "TinyBit launcher",
+   "size": 3793184,
+   "sha256": "c8908b795f32da20ff0b9f7bf170c774491f03330c108e90aab3c7fb54601778",
+   "asset": "app-release.apk",
+   "tag": "v7.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-05-08",
+   "checked_at": "2026-12-26T01:31:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:15Z"
+  },
+  "TBog/live-wallpaper-it": {
+   "pkg": "rocks.tbog.livewallpaperit",
+   "code": "3",
+   "ver": "2.0",
+   "minSdk": 21,
+   "abis": [],
+   "label": "LiveWallpaperIt",
+   "size": 6416497,
+   "sha256": "b5c07b333ca63ea9c19d9fb4f93cd539d52ca0c4572303a35f18bc336e9e7c19",
+   "asset": "app-fdroid-release.apk",
+   "tag": "v2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-12-09",
+   "checked_at": "2026-12-26T01:31:16Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:16Z"
+  },
+  "TUSHAR91316/Void-Player": {
+   "pkg": "com.tushar.voidplayer",
+   "code": "13",
+   "ver": "2.7.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Void Player",
+   "size": 7488903,
+   "sha256": "cce1f5c00c1a8c180c160ea3c57a3d556268211133faa72633bd304822412261",
+   "asset": "VoidPlayer-2.7.2-release.apk",
+   "tag": "V2.7.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:16Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:16Z"
+  },
+  "TachibanaGeneralLaboratories/download-navi": {
+   "pkg": "com.tachibana.downloader",
+   "code": "15",
+   "ver": "1.6.2",
+   "minSdk": 19,
+   "abis": [],
+   "label": "Download Navi",
+   "size": 7738229,
+   "sha256": "536169fed36c3718c469b2cf9246bae79339a510ac30288ae40af22069264bcd",
+   "asset": "Download_Navi-1.6.2.apk",
+   "tag": "1.6.2",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2022-03-15",
+   "checked_at": "2026-12-26T01:31:16Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:16Z"
+  },
+  "Taewan-P/gpt_mobile": {
+   "pkg": "dev.chungjungsoo.gptmobile",
+   "code": "26",
+   "ver": "0.10.0",
+   "minSdk": 31,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "GPTMobile",
+   "size": 29342215,
+   "sha256": "267095d3f00d2554e27124ed1027340cff83c732c5f0f642b7b5b02136b14ebf",
+   "asset": "GPTMobile-v0.10.0.apk",
+   "tag": "v0.10.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-15",
+   "checked_at": "2026-12-26T01:31:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:17Z"
+  },
+  "Taracair/BlowTorch2": {
+   "pkg": "com.resurrection.blowtorch2",
+   "code": "273",
+   "ver": "2.5.2",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "BlowTorch 2",
+   "size": 11932342,
+   "sha256": "d1a7e2b881828bb3462181500f60e62a5e8039869f409dd06888f13c56bdc24b",
+   "asset": "BlowTorch2-v2.5.2-production-release.apk",
+   "tag": "v2.5.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-29",
+   "checked_at": "2026-12-26T01:31:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:17Z"
+  },
+  "TalkingPanda0/osram-remote": {
+   "pkg": "org.talkingpanda.osram_remote",
+   "code": "11",
+   "ver": "1.2.8",
+   "minSdk": 19,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Osram remote",
+   "size": 23223063,
+   "sha256": "e130f707f3f310caebfa80b11a229f5f4026fc5e1ff809089b263408bb654296",
+   "asset": "app-release.apk",
+   "tag": "v1.2.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-02-19",
+   "checked_at": "2026-12-26T01:31:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:17Z"
+  },
+  "TeamAmaze/AmazeFileManager": {
+   "pkg": "com.amaze.filemanager",
+   "code": "127",
+   "ver": "3.11.5",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Amaze",
+   "size": 11996097,
+   "sha256": "5c533403116d46c413a591e7ebfdabab5f9c1f889f2b644c2c475b6f8c64ebc1",
+   "asset": "app-fdroid-release.apk",
+   "tag": "v3.11.5",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-29",
+   "checked_at": "2026-12-26T01:31:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:18Z"
+  },
+  "TeamAmaze/AmazeFileUtilities": {
+   "pkg": "com.amaze.fileutilities",
+   "code": "140",
+   "ver": "1.94",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Amaze Utilities",
+   "size": 38986898,
+   "sha256": "8421d8fe878e53ddfa8924b410559d4cc23e3ead4db776f625da65076932c025",
+   "asset": "app-fdroid-arm64-v8a-release.apk",
+   "tag": "v1.94",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2024-07-17",
+   "checked_at": "2026-12-26T01:31:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:18Z"
+  },
+  "TecCheck/FastLyrics": {
+   "pkg": "io.github.teccheck.fastlyrics",
+   "code": "11",
+   "ver": "0.6.2",
+   "minSdk": 22,
+   "abis": [],
+   "label": "FastLyrics",
+   "size": 6322847,
+   "sha256": "c1ea21ca153c664107d82abb4ccff07edf4ec6b62054a7ddaabcade348319047",
+   "asset": "FastLyrics_v0.6.2.apk",
+   "tag": "v0.6.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-01-24",
+   "checked_at": "2026-12-26T01:31:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:18Z"
+  },
+  "TechHQUSA/underfoot": {
+   "pkg": "org.underfoot",
+   "code": "10",
+   "ver": "0.1.9",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Underfoot",
+   "size": 3735162,
+   "sha256": "f3b21f37f599a8f508de980fbde6e8b27fec8bc8d5e87afb91889e7dabf3026f",
+   "asset": "app-release.apk",
+   "tag": "v0.1.9",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-01",
+   "checked_at": "2026-12-26T01:31:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:18Z"
+  },
+  "TarunB-Git/notes-that-learn": {
+   "pkg": "dev.notechat",
+   "code": "12",
+   "ver": "1.5.4",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Note Chat",
+   "size": 65655640,
+   "sha256": "f1609b9d5ee244ed5ff801276a55700d24447a12da15206a1cdac034362c92a0",
+   "asset": "note-chat-v1.5.4-arm64.apk",
+   "tag": "v1.5.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-30",
+   "checked_at": "2026-12-26T01:31:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:19Z"
+  },
+  "TechbeeAT/jtxBoard": {
+   "pkg": "at.techbee.jtx",
+   "code": "217040013",
+   "ver": "2.17.04.ose",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "jtx Board",
+   "size": 8654926,
+   "sha256": "778eff10b62a9161d0188df13c702c94e42ca11af9b00eb3371f82e1a4558b02",
+   "asset": "jtxBoard-v2.17.04.apk",
+   "tag": "v2.17.04",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-13",
+   "checked_at": "2026-12-26T01:31:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:19Z"
+  },
+  "TechnicJelle/SimpleAudioConverter": {
+   "pkg": "com.technicjelle.simple_audio_converter",
+   "code": "62",
+   "ver": "1.0.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Simple Audio Converter",
+   "size": 41753310,
+   "sha256": "f0ed61ee3b435f637ba53084f9f5197da1e29aa5ad498ec8bfd601a274bd8eba",
+   "asset": "SimpleAudioConverter_v1.0.5-arm64-v8a.apk",
+   "tag": "v1.0.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-05",
+   "checked_at": "2026-12-26T01:31:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:19Z"
+  },
+  "Techno-Disaster/tldr-flutter": {
+   "pkg": "wtf.technodisaster.tldr",
+   "code": "2010",
+   "ver": "2.4.0",
+   "minSdk": 19,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "tldr",
+   "size": 8580886,
+   "sha256": "182c2409afbf6f0571b7911f32ae12d61ecd900ecd5b9b1184211a9ea9aaf4f3",
+   "asset": "app-arm64-v8a-release.apk",
+   "tag": "v2.4.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-08-28",
+   "checked_at": "2026-12-26T01:31:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:19Z"
+  },
+  "The-First-King/Auto-Profiles": {
+   "pkg": "com.mine.autoprofiles",
+   "code": "1",
+   "ver": "1.0",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Auto Profiles",
+   "size": 4895253,
+   "sha256": "02cc60a0de524744be599b043a23361e231e242608176dd546b92862430802a4",
+   "asset": "auto-profiles-1.0.apk",
+   "tag": "1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-23",
+   "checked_at": "2026-12-26T01:31:21Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:21Z"
+  },
+  "TheLastProject/RaiseToAnswer": {
+   "pkg": "me.hackerchick.raisetoanswer",
+   "code": "33",
+   "ver": "3.6.6",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Raise To Answer",
+   "size": 3025819,
+   "sha256": "86783f35d33f4977d8fb0ebd56fbd5ed7ce55ad30d0be6100364bd531bde25ed",
+   "asset": "app-release.apk",
+   "tag": "v3.6.6",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-05-18",
+   "checked_at": "2026-12-26T01:31:21Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:21Z"
+  },
+  "The-Brotherhood-of-SCU/Bugaoshan": {
+   "pkg": "io.github.the_brotherhood_of_scu.bugaoshan",
+   "code": "20600",
+   "ver": "2.6.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Bugaoshan",
+   "size": 36987418,
+   "sha256": "9e68bea775010a2f5c1dbd4df9c1ac5f905b0803b8f0a72b29262729e02de6e8",
+   "asset": "bugaoshan_2.6.0_universal.apk",
+   "tag": "v2.6.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-16",
+   "checked_at": "2026-12-26T01:31:21Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:21Z"
+  },
+  "TheMetallists/LoudBang": {
+   "pkg": "aq.metallists.loudbang",
+   "code": "53",
+   "ver": "0.53",
+   "minSdk": 16,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Loud Bang",
+   "size": 9100026,
+   "sha256": "17b630d8b06d8a77ec5738bf9d51e206ae5457d64cca11c654e257e5b58482f6",
+   "asset": "LoudBang-v0.53-release.apk",
+   "tag": "v0.53",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-12-21",
+   "checked_at": "2026-12-26T01:31:21Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:21Z"
+  },
+  "ThePowerdinoDeluxe990/Octo8": {
+   "pkg": "com.powerdino.splatoon3_companion",
+   "code": "22",
+   "ver": "1.1.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Octo8",
+   "size": 5237058,
+   "sha256": "4ad71a1ed97b33ef31576c4680b3e4acc66e7ceb38f39cefcd6ec610d2f0f09c",
+   "asset": "app-release.apk",
+   "tag": "1.1.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:22Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:22Z"
+  },
+  "TheRob-N/hamstudy-android": {
+   "pkg": "com.neyhard.hamstudy",
+   "code": "2",
+   "ver": "1.0.1",
+   "minSdk": 24,
+   "abis": [],
+   "label": "KC3ICT Ham Study",
+   "size": 6679870,
+   "sha256": "e2cbcfca177c0a6da395df6e1ffedd1809f68163bf78f95a6f7b35531ca29612",
+   "asset": "kc3ict-hamstudy-1.0.1.apk",
+   "tag": "v1.0.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-17",
+   "checked_at": "2026-12-26T01:31:23Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:23Z"
+  },
+  "TheUberCatman/crates-io-android": {
+   "pkg": "com.bmco.cratesiounofficial",
+   "code": "12",
+   "ver": "1.5.3",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Crates.io unofficial",
+   "size": 1910534,
+   "sha256": "d381e3269bf829f0475a779d6bbf2e92798daa36b18036fea047e759318d5d91",
+   "asset": "app-release.apk",
+   "tag": "1.5.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2019-08-27",
+   "checked_at": "2026-12-26T01:31:23Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:23Z"
+  },
+  "ThibaudM/timelapse-sony": {
+   "pkg": "com.thibaudperso.sonycamera",
+   "code": "16",
+   "ver": "2.0.4",
+   "minSdk": 11,
+   "abis": [],
+   "label": "TimeLapse",
+   "size": 671213,
+   "sha256": "7105ac7acea4aec67fa1b9737679a36e86dc54b0a4c2da27a2316943def3afaf",
+   "asset": "timelapse-sony-16.apk",
+   "tag": "v2.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2017-07-13",
+   "checked_at": "2026-12-26T01:31:24Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:24Z"
+  },
+  "TheZupZup/Linthra": {
+   "pkg": "io.github.thezupzup.linthra",
+   "code": "2159992",
+   "ver": "0.2.15",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Linthra",
+   "size": 32643284,
+   "sha256": "6cf66e70b04f38775dfd0b33bbfe0ceabea1779978fb7ef83dc9e7198010bbd2",
+   "asset": "linthra-v0.2.15-arm64-v8a-release-signed.apk",
+   "tag": "v0.2.15",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:24Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:24Z"
+  },
+  "ThirtyDegreesRay/OpenHub": {
+   "pkg": "com.thirtydegreesray.openhub",
+   "code": "34",
+   "ver": "3.2.1",
+   "minSdk": 21,
+   "abis": [],
+   "label": "OpenHub",
+   "size": 3382715,
+   "sha256": "b862618f4cf6c6748bb827abf27c95a4882250fa10a6d7f1889caf2aa9420bac",
+   "asset": "openhub_v3.2.1.apk",
+   "tag": "v3.2.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-03-23",
+   "checked_at": "2026-12-26T01:31:24Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:24Z"
+  },
+  "Thiru-Malai/CallLimiter": {
+   "pkg": "com.thirumalai.calllimiter",
+   "code": "11",
+   "ver": "0.3.10",
+   "minSdk": 24,
+   "abis": [],
+   "label": "Call Limiter",
+   "size": 2885702,
+   "sha256": "09a146dcefb380026c1286acdc2b9753ecfd85b1d9834127293e8a1b28652fd2",
+   "asset": "call-limiter-0.3.10.apk",
+   "tag": "0.3.10",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-15",
+   "checked_at": "2026-12-26T01:31:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:25Z"
+  },
+  "ThexXTURBOXx/studipassau": {
+   "pkg": "studip_uni_passau.femtopedia.de.unipassaustudip",
+   "code": "222",
+   "ver": "2.2.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "StudiPassau",
+   "size": 67215393,
+   "sha256": "348edcd9159f95d7c5750a4bd689d5f45b3b3d3e4d8bda72851159301bee5822",
+   "asset": "app-release.apk",
+   "tag": "2.2.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-26T01:31:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:25Z"
+  },
+  "ThothDroid/Egyptian_Writer": {
+   "pkg": "com.blueapps.egyptianwriter",
+   "code": "13",
+   "ver": "22.12.2026@0.1.2",
+   "minSdk": 23,
+   "abis": [],
+   "label": "Egyptian Writer",
+   "size": 6279580,
+   "sha256": "576572dc8e10ac6c289047fb1f5567de85ae737a0ad9098b0fc32cc155cf4304",
+   "asset": "Egyptian_Writer.apk",
+   "tag": "22.12.2026@0.1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-26T01:31:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:25Z"
+  },
+  "Tiim/Android-Markdown-Widget": {
+   "pkg": "ch.tiim.markdown_widget",
+   "code": "7",
+   "ver": "0.1.5-pre.1",
+   "minSdk": 24,
+   "abis": [],
+   "label": "Markdown-Widget",
+   "size": 18431140,
+   "sha256": "0e9aa0f697e4b5cb732eb7b275f4aadf74613838ac415ef242ba93404c8bfb6b",
+   "asset": "markdown-widget-release-0.1.5-pre.1-aligned.apk",
+   "tag": "v0.1.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-12-28",
+   "checked_at": "2026-12-26T01:31:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:25Z"
+  },
+  "Tishka17/Point.im-Android": {
+   "pkg": "org.itishka.pointim",
+   "code": "32",
+   "ver": "2.18",
+   "minSdk": 15,
+   "abis": [],
+   "label": "Point.im",
+   "size": 2462206,
+   "sha256": "7c547c5e2543a0359fcaec94cbf354dc63c719302417a5366e164dbb755d0c6e",
+   "asset": "Point-2.18.apk",
+   "tag": "2.18",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2019-01-19",
+   "checked_at": "2026-12-26T01:31:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:25Z"
+  },
+  "Tobi823/ffupdater": {
+   "pkg": "de.marmaro.krt.ffupdater",
+   "code": "179",
+   "ver": "81.0.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "FFUpdater",
+   "size": 4957402,
+   "sha256": "b1a854c248ca3336afd112f8f620c5c8c44c02dd6aac5784199f9931c2377ce6",
+   "asset": "ffupdater-release.apk",
+   "tag": "81.0.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-06-15",
+   "checked_at": "2026-12-26T01:31:26Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:26Z"
+  },
+  "TomSmeets/TodoTree": {
+   "pkg": "nl.tsmeets.todotree",
+   "code": "6",
+   "ver": "1.5",
+   "minSdk": 26,
+   "abis": [],
+   "label": "TodoTree",
+   "size": 2326425,
+   "sha256": "da6b0b844b1a4738fe90b517f7a4a6a3cadf72c4589839a15e5a11c4d5c6d6be",
+   "asset": "TodoTree-v1.5.apk",
+   "tag": "v1.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-03-20",
+   "checked_at": "2026-12-26T01:31:27Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:27Z"
+  },
+  "Tortel/SysLog": {
+   "pkg": "com.tortel.syslog",
+   "code": "42",
+   "ver": "2.6.0",
+   "minSdk": 23,
+   "abis": [],
+   "label": "SysLog",
+   "size": 6267121,
+   "sha256": "9858cea57ea9e709fe67803d80e36ff06f54944e6b2b34b7236ccca8fbf66e60",
+   "asset": "app-release.apk",
+   "tag": "v2.6.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-05-30",
+   "checked_at": "2026-12-26T01:31:27Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:27Z"
+  },
+  "Toum404/Croustillapp": {
+   "pkg": "fr.croustillapp",
+   "code": "8",
+   "ver": "3.0.0",
+   "minSdk": 33,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Croustillapp",
+   "size": 7926162,
+   "sha256": "320616573fba9f2557bb0e8e6e6b1bbf71e1541fa57cc9da4165fbac121604b2",
+   "asset": "app-release.apk",
+   "tag": "v3.0.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-16",
+   "checked_at": "2026-12-26T01:31:27Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:27Z"
+  },
+  "TrackerControl/tracker-control-android": {
+   "pkg": "net.kollnig.missioncontrol",
+   "code": "2026110101",
+   "ver": "2026.11.01",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "TrackerControl",
+   "size": 15588465,
+   "sha256": "e12262fb1a60c5658ea8c39ca71fa8969a94768e44e981a76b65312fe636a239",
+   "asset": "TrackerControl-githubRelease-latest.apk",
+   "tag": "2026110101",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-01",
+   "checked_at": "2026-12-26T01:31:28Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:28Z"
+  },
+  "TranslucentFoxHuman/DroidStress": {
+   "pkg": "net.tlfoxhuman.droidstress",
+   "code": "10",
+   "ver": "1.6.3",
+   "minSdk": 14,
+   "abis": [],
+   "label": "DroidStress",
+   "size": 168881,
+   "sha256": "a82b2cbc683423b66359b6e3b02cdb3f725dc29c0fc79670099f41942714e121",
+   "asset": "net.tlfoxhuman.droidstress.apk",
+   "tag": "1.6.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-25",
+   "checked_at": "2026-12-26T01:31:28Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:28Z"
+  },
+  "TranslucentFoxHuman/FakeBlankScreen": {
+   "pkg": "net.tlfoxhuman.fakeblankscreen",
+   "code": "6",
+   "ver": "2.1.3",
+   "minSdk": 11,
+   "abis": [],
+   "label": "FakeBlankScreen",
+   "size": 68198,
+   "sha256": "242030fd43087f6bd2f16f5e23ffc45fe1448c56622f8f556e5534ec62868923",
+   "asset": "net.tlfoxhuman.fakeblankscreen.apk",
+   "tag": "2.1.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-24",
+   "checked_at": "2026-12-26T01:31:28Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:28Z"
+  },
+  "TrebuchetDynamics/flutter-fractal-forge": {
+   "pkg": "com.trebuchetdynamics.fractal.forge",
+   "code": "1412",
+   "ver": "1.2.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Fractal Forge",
+   "size": 23279816,
+   "sha256": "9ae5a9f6219321d5a4b11feb050731cb09d71ec39e7c2bd71c6120da6d7d2c1f",
+   "asset": "fractal-forge-android-arm64-v8a-v1.2.2.apk",
+   "tag": "v1.2.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-26T01:31:29Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:29Z"
+  },
+  "TrepnickKev/EmberSpark": {
+   "pkg": "com.emberspark.wallet",
+   "code": "15102",
+   "ver": "1.1.14",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "EmberSpark",
+   "size": 43203768,
+   "sha256": "755d32b170b5dac41abd9656c9199d21d15ace213a923e8193da3396b33adce4",
+   "asset": "EmberSpark-v1.1.14-arm64-v8a.apk",
+   "tag": "v1.1.14",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-13",
+   "checked_at": "2026-12-26T01:31:30Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:30Z"
+  },
+  "TrianguloY/UrlChecker": {
+   "pkg": "com.trianguloy.urlchecker",
+   "code": "47",
+   "ver": "3.5",
+   "minSdk": 19,
+   "abis": [],
+   "label": "URLCheck",
+   "size": 1185512,
+   "sha256": "2a37f06e78cb7046f578449fe0f725a06b94bc02327bba9a1a369497b23daf79",
+   "asset": "URLCheck-3.5.apk",
+   "tag": "v3.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-04-07",
+   "checked_at": "2026-12-26T01:31:30Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:30Z"
+  },
+  "TrueWatcher/tower": {
+   "pkg": "truewatcher.signaltrackwriter",
+   "code": "36",
+   "ver": "2.8.1",
+   "minSdk": 21,
+   "abis": [],
+   "label": "SignalTrackWriter",
+   "size": 1367508,
+   "sha256": "3af853edf47fc22ec17f7c219d84c9997bec2d3f44538968dbd33b969b53914a",
+   "asset": "truewatcher.signaltrackwriter_2_8_1.apk",
+   "tag": "v2.11.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-11-10",
+   "checked_at": "2026-12-26T01:31:31Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:31Z"
+  },
+  "Trion129/WhisperTypeKeyboard": {
+   "pkg": "me.trion.whispertype",
+   "code": "182",
+   "ver": "1.7.1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "WhisperType",
+   "size": 38804516,
+   "sha256": "9c342aeddb6905bcdef9d7254837e8c9f87bb3c54a8cec24b2818d8d0d299912",
+   "asset": "WhisperTypeKeyboard-1.7.1-arm64-v8a.apk",
+   "tag": "v1.7.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:31Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:31Z"
+  },
+  "Tritbool/euc_soh_kotlin": {
+   "pkg": "io.github.eucsoh.android",
+   "code": "20",
+   "ver": "1.53",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "EUC SoH Analyzer",
+   "size": 30598762,
+   "sha256": "9c5ed3f09fc5e23508efa4c899f57edfec0028ff9cc9e014242cedc0f8f835e7",
+   "asset": "euc-soh-analyzer-v1.53.apk",
+   "tag": "v1.53",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-05-28",
+   "checked_at": "2026-12-26T01:31:31Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:31Z"
+  },
+  "TylerWilliamson/BatteryNotification": {
+   "pkg": "com.ominous.batterynotification",
+   "code": "19",
+   "ver": "1.4.7",
+   "minSdk": 17,
+   "abis": [],
+   "label": "Battery Notification",
+   "size": 1018721,
+   "sha256": "56cac18ee5920fd99244a95c522b67805420d9f0ccda66826135457370c40195",
+   "asset": "BatteryNotification-1.4.7.apk",
+   "tag": "1.4.7",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-06-18",
+   "checked_at": "2026-12-26T01:31:32Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:32Z"
+  },
+  "Tulis12/ReadBear": {
+   "pkg": "dev.tulis.readbear",
+   "code": "26",
+   "ver": "v0.9.4",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "ReadBear",
+   "size": 28557866,
+   "sha256": "69c33ee8cbe3f90d0a94e69e0c48c92705d762b7b1c6e96a33fbea0402483990",
+   "asset": "app-fdroid-release.apk",
+   "tag": "v0.9.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-04",
+   "checked_at": "2026-12-26T01:31:32Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:32Z"
+  },
+  "TylerWilliamson/QuickWeather": {
+   "pkg": "com.ominous.quickweather",
+   "code": "112",
+   "ver": "2.8.7",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "QuickWeather",
+   "size": 17783330,
+   "sha256": "22715cf7b923baa73cfe21379ebe58e44da5f792bf353b53b49f725ba9d943d7",
+   "asset": "QuickWeather-2.8.7.apk",
+   "tag": "2.8.7",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-02-15",
+   "checked_at": "2026-12-26T01:31:32Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:32Z"
+  },
+  "TyphoonEyeOrg/TyphoonEyeAndroid": {
+   "pkg": "seamain.org.typhoonEye",
+   "code": "212",
+   "ver": "1.4.0",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Typhoon Eye",
+   "size": 10185826,
+   "sha256": "46854575b2746c850a7f17524cb78d7d4ffab6c6868eb8cf37064f7e29107e98",
+   "asset": "TyphoonEye-v1.4.0-app-github-split-arm64-v8a-release.apk",
+   "tag": "v1.4.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-21",
+   "checked_at": "2026-12-26T01:31:32Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:32Z"
+  },
+  "Typraeurion/Android-NotePad": {
+   "pkg": "com.xmission.trevin.android.notes",
+   "code": "1070301",
+   "ver": "1.7.3",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Note Pad",
+   "size": 1566131,
+   "sha256": "d4f8a97e84b394ec132eb3027e2a61584b3cd0b86326dc071823847654385fbd",
+   "asset": "NotePad-1.7.3.apk",
+   "tag": "v1.7.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-17",
+   "checked_at": "2026-12-26T01:31:32Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:32Z"
+  },
+  "Typraeurion/Android-ToDo": {
+   "pkg": "com.xmission.trevin.android.todo",
+   "code": "1060401",
+   "ver": "1.6.4",
+   "minSdk": 21,
+   "abis": [],
+   "label": "To Do",
+   "size": 1956406,
+   "sha256": "93a83450233eed5f406197bb6510c62519d6138a40627239c6b12ea6999f8cd0",
+   "asset": "ToDo-1.6.4.apk",
+   "tag": "v1.6.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-21",
+   "checked_at": "2026-12-26T01:31:33Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:33Z"
+  },
+  "Ub1Catcrush/a_untis": {
+   "pkg": "com.webuntis.dashboard",
+   "code": "80000",
+   "ver": "0.8.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "A*Untis",
+   "size": 3442482,
+   "sha256": "b9916e791f6fbd173b3815f7f2a50e082177fed1acc807ae399dbcab3e428df7",
+   "asset": "app-release-signed.apk",
+   "tag": "v0.8.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-29",
+   "checked_at": "2026-12-26T01:31:34Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:34Z"
+  },
+  "UlyssesZh/DisplayToggle": {
+   "pkg": "io.github.ulysseszh.displaytoggle",
+   "code": "100",
+   "ver": "0.1.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Display Toggle",
+   "size": 7792067,
+   "sha256": "2d1bdb54e87d714b8a5e1c6668a06b5cd4a79f5866240b1f2f2ea86d062f25bb",
+   "asset": "app-release.apk",
+   "tag": "v0.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-08-29",
+   "checked_at": "2026-12-26T01:31:34Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:34Z"
+  },
+  "UlyssesZh/SunProxy": {
+   "pkg": "io.github.ulysseszh.sunproxy",
+   "code": "102",
+   "ver": "0.1.2",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SunProxy",
+   "size": 11249144,
+   "sha256": "e7a51c624aefbe1ffc2a06212690af461ca62ddbb7b924201fe02a64604b7e3b",
+   "asset": "app-release.apk",
+   "tag": "v0.1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-08-17",
+   "checked_at": "2026-12-26T01:31:34Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:34Z"
+  },
+  "UmerCodez/LittleRelay": {
+   "pkg": "app.umerfarooq.littlerelay",
+   "code": "9",
+   "ver": "1.5.0",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Little Relay",
+   "size": 16643997,
+   "sha256": "fe2e26e9914a029490ad6769755e203a04f8ac83310e4adfb93dea3a8008dae9",
+   "asset": "LittleRelay-v1.5.0.apk",
+   "tag": "v1.5.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-02-09",
+   "checked_at": "2026-12-26T01:31:34Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:34Z"
+  },
+  "UmerCodez/SensorSpot": {
+   "pkg": "com.github.umercodez.sensorspot",
+   "code": "28",
+   "ver": "1.16.0",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Sensor Spot",
+   "size": 11484075,
+   "sha256": "0f6a205a9c20b68f3508e553c04b5965a793c3c8aed9dbc72734391c479ab22f",
+   "asset": "SensorSpot-v1.16.0.apk",
+   "tag": "v1.16.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-02-11",
+   "checked_at": "2026-12-26T01:31:34Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:34Z"
+  },
+  "UmerCodez/WebsocketCAM": {
+   "pkg": "app.umerfarooq.websocketcam",
+   "code": "7",
+   "ver": "1.4.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Websocket CAM",
+   "size": 16907673,
+   "sha256": "59340a0165df2c82accbea55d84eb3118b5eb43223c4ff6b0a1536ea1a458448",
+   "asset": "WebsocketCAM-v1.4.0.apk",
+   "tag": "v1.4.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-14",
+   "checked_at": "2026-12-26T01:31:35Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:35Z"
+  },
+  "Unpiloted0852/TagMacro": {
+   "pkg": "dev.tagmacro",
+   "code": "5",
+   "ver": "1.4",
+   "minSdk": 26,
+   "abis": [],
+   "label": "TagMacro",
+   "size": 840556,
+   "sha256": "032cb2091c5ceaa01a9be0b75b54182d7fdd8b92734b40586138ab6c64b9328c",
+   "asset": "TagMacro-v1.4.apk",
+   "tag": "v1.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-26T01:31:35Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:35Z"
+  },
+  "UntisPlus/UntisPlus-Android": {
+   "pkg": "com.deelabs.untisplus",
+   "code": "2000099",
+   "ver": "v2.0.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "UntisPlus",
+   "size": 7485860,
+   "sha256": "6367568efc50c7ca55605558ea5d2dc235bab1308d6b11d2f4e118ecefcf00c4",
+   "asset": "UntisPlus.apk",
+   "tag": "v2.0.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:35Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:35Z"
+  },
+  "UrAvgCode/Chooser": {
+   "pkg": "com.uravgcode.chooserapp",
+   "code": "26",
+   "ver": "1.5.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Chooser",
+   "size": 1524563,
+   "sha256": "9bd9b088f9431ad89edfe56c545f7731138d743715cdb3d629d9f67f810cda4a",
+   "asset": "chooser-gplay-v1.5.0.apk",
+   "tag": "v.1.5.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-06",
+   "checked_at": "2026-12-26T01:31:36Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:36Z"
+  },
+  "Upabjojr/PeakNavApp": {
+   "pkg": "com.peaknav",
+   "code": "173",
+   "ver": "1.3.3",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "PeakNav",
+   "size": 47341344,
+   "sha256": "b3be63a82dee6046af17f80733de0e871fa2e3493ea1d004469b0f66c42a70a5",
+   "asset": "peaknav-1.3.3.apk",
+   "tag": "1.3.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-02",
+   "checked_at": "2026-12-26T01:31:36Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:36Z"
+  },
+  "UranophileLab/Melodify-Android": {
+   "pkg": "dev.melodify.uranophilelab",
+   "code": "22",
+   "ver": "5.5.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Melodify",
+   "size": 52404740,
+   "sha256": "00bf9ca21a89b6c3b4ecf69baf03fdc56a8e99367557c1e8a4cdeee5e7908497",
+   "asset": "Melodify-5.5.2-release.apk",
+   "tag": "v5.5.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-26T01:31:36Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:36Z"
+  },
+  "UriahShaulMandel/BaldPhone": {
+   "pkg": "com.bald.uriah.baldphone",
+   "code": "102",
+   "ver": "13.0.0",
+   "minSdk": 21,
+   "abis": [],
+   "label": "BaldPhone",
+   "size": 3822667,
+   "sha256": "144dd2e523ed834c8d7ff3d507ed427b48eaccc071939115bdda245b88c4f2c6",
+   "asset": "app-release.apk",
+   "tag": "102",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2020-10-10",
+   "checked_at": "2026-12-26T01:31:36Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:36Z"
+  },
+  "UsagiApp/Usagi": {
+   "pkg": "org.draken.usagi",
+   "code": "22",
+   "ver": "1.2",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Usagi",
+   "size": 15229130,
+   "sha256": "d5b2db050a546519b7ef980a1f906f21f01bf8e467c62f09da1df9b85a1d6648",
+   "asset": "release.apk",
+   "tag": "v1.2",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-03",
+   "checked_at": "2026-12-26T01:31:37Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:37Z"
+  },
+  "Utazukin/Ichaival": {
+   "pkg": "com.utazukin.ichaival",
+   "code": "49",
+   "ver": "1.11.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Ichaival",
+   "size": 4841979,
+   "sha256": "6b683349fb4b1212b8345fb82012435412031bdf67afab553a426722b994cf9f",
+   "asset": "Ichaival-1.11.0.apk",
+   "tag": "v1.11.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-26",
+   "checked_at": "2026-12-26T01:31:37Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:37Z"
+  },
+  "UsernameAlreadyTakenSHT/MasterClock": {
+   "pkg": "io.github.usernamealreadytakensht.masterclock.app.complete",
+   "code": "53",
+   "ver": "0.8.52",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "MasterClock Complete",
+   "size": 17865404,
+   "sha256": "76c495c996da60763613ac420bba29a63677268339c509cac3fe2cbe39e6f488",
+   "asset": "masterclock-complete-v0.8.52.apk",
+   "tag": "v0.8.52",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-22",
+   "checked_at": "2026-12-26T01:31:37Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:37Z"
+  },
+  "Utyff/pMetro": {
+   "pkg": "com.utyf.pmetro",
+   "code": "114",
+   "ver": "0.0.20",
+   "minSdk": 16,
+   "abis": [],
+   "label": "pMetro",
+   "size": 2166484,
+   "sha256": "b5d6496def33174cf8b62d0b2f1b0160d2ad9f4649db7fc3dc9e815140622639",
+   "asset": "pMetro-0.0.20-release.apk",
+   "tag": "0.0.20",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2018-03-18",
+   "checked_at": "2026-12-26T01:31:38Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:38Z"
+  },
+  "VREMSoftwareDevelopment/WifiAnalyzer": {
+   "pkg": "com.vrem.wifianalyzer",
+   "code": "72",
+   "ver": "3.3.1",
+   "minSdk": 24,
+   "abis": [],
+   "label": "WiFiAnalyzer",
+   "size": 2080508,
+   "sha256": "b3917f510a8658e0279efdde33adc22bc14bd40a6c068e74ea187dc385370739",
+   "asset": "WiFiAnalyzer-3.3.1.apk",
+   "tag": "V3.3.1-F-DROID",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-01",
+   "checked_at": "2026-12-26T01:31:38Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:38Z"
+  },
+  "Valent-in/Auto-Shine": {
+   "pkg": "com.mine.autoshine",
+   "code": "6",
+   "ver": "1.5",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Auto Shine",
+   "size": 52846,
+   "sha256": "11de1c25078cd5c028939be47d3db00b06184f8eda3fed9a4c76253f6b70a4cd",
+   "asset": "autoshine-release-6.apk",
+   "tag": "v1.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-25",
+   "checked_at": "2026-12-26T01:31:38Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:38Z"
+  },
+  "Valodim/Stratum0Widget": {
+   "pkg": "horse.amazin.my.stratum0.statuswidget",
+   "code": "28",
+   "ver": "8.1.0-foss",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Stratum 0 Widget",
+   "size": 1189075,
+   "sha256": "8a641f29762f103077c8b8d7f0a6be79a243944d44f7a8ce012d06b02aabd287",
+   "asset": "s0widget-8.1.0-foss.apk",
+   "tag": "v8.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2022-09-01",
+   "checked_at": "2026-12-26T01:31:38Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:38Z"
+  },
+  "Veevek1/DayCalcy": {
+   "pkg": "com.daycalculator.dynamic.app",
+   "code": "87",
+   "ver": "3.44.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "DayCalcy",
+   "size": 2025105,
+   "sha256": "02e7b7097165b97cc4ee08eb2fb6066552a3ac0c78418c5dc4daf8886cf5db43",
+   "asset": "app-release.apk",
+   "tag": "v3.44.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-13",
+   "checked_at": "2026-12-26T01:31:39Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:39Z"
+  },
+  "VegaBobo/DSU-Sideloader": {
+   "pkg": "vegabobo.dsusideloader",
+   "code": "8",
+   "ver": "2.03",
+   "minSdk": 29,
+   "abis": [],
+   "label": "DSU Sideloader",
+   "size": 5127190,
+   "sha256": "a7ea60d6a8ff0755a0b02ac4d5ce3b80aad41b0627f6c0962421f2a0cafc3160",
+   "asset": "app-release.apk",
+   "tag": "2.03",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-04-29",
+   "checked_at": "2026-12-26T01:31:39Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:39Z"
+  },
+  "VentralDigital/InterProfileSharing": {
+   "pkg": "digital.ventral.ips",
+   "code": "3",
+   "ver": "1.2",
+   "minSdk": 34,
+   "abis": [],
+   "label": "Inter Profile Sharing",
+   "size": 23682895,
+   "sha256": "22dd0227762c663de3b3483ab5a1f6e449e92ccfb71d2f3ca0f25bd8d30ee9f8",
+   "asset": "ips-1.2.apk",
+   "tag": "v1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-18",
+   "checked_at": "2026-12-26T01:31:44Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:44Z"
+  },
+  "Vermont-Secure-Computing/lucky-cat-terminal": {
+   "pkg": "com.vermont.possin",
+   "code": "10",
+   "ver": "1.9",
+   "minSdk": 24,
+   "abis": [],
+   "label": "LCTerm",
+   "size": 16565431,
+   "sha256": "a5b3ab8549e7ba5557cf803efd0ae8b0530d6032cbd8c88ff9abe32e94d9b320",
+   "asset": "app-fdroid-release.apk",
+   "tag": "v1.9",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-10",
+   "checked_at": "2026-12-26T01:31:45Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:45Z"
+  },
+  "Vic-41148/somn": {
+   "pkg": "dev.vic41148.somn",
+   "code": "2004",
+   "ver": "0.2.4",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Somn",
+   "size": 16848107,
+   "sha256": "94a6cd6a7a8087e12f0c7987fbbe7eb17af41826773ac0fbda9e3ee15307ad1f",
+   "asset": "Somn-store-v0.2.4.apk",
+   "tag": "v0.2.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:45Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:45Z"
+  },
+  "Vikindor/omnibeat": {
+   "pkg": "omnibeat.app",
+   "code": "155",
+   "ver": "1.22.1",
+   "minSdk": 34,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "OmniBeat",
+   "size": 6365460,
+   "sha256": "79281958ab63509607783b7a373e2aa21377c67455f846c1064b5dfbc044c060",
+   "asset": "OmniBeat_v1.22.1_b155.apk",
+   "tag": "v1.22.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-22",
+   "checked_at": "2026-12-26T01:31:45Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:45Z"
+  },
+  "VincentEngel/VES-Image-Compare": {
+   "pkg": "com.vincentengelsoftware.vesandroidimagecompare",
+   "code": "51",
+   "ver": "2.3.6",
+   "minSdk": 28,
+   "abis": [],
+   "label": "vesIC",
+   "size": 1887149,
+   "sha256": "53fa9ecc75aac9cd8f533810b5abcb5218429c6ac2f48b7c7ec4d4dba7f49f7a",
+   "asset": "vesic_v2.3.6-release.apk",
+   "tag": "fdroid-v2.3.6",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-05-26",
+   "checked_at": "2026-12-26T01:31:46Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:46Z"
+  },
+  "VishnuSanal/DialogMusicPlayer": {
+   "pkg": "phone.vishnu.dialogmusicplayer",
+   "code": "13",
+   "ver": "v2.1.4",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Dialog Music Player",
+   "size": 2245975,
+   "sha256": "9a5ce3023fd50ec011c7a5b4c34aa6f62d9ab75fedd7fe340eb506414e958c51",
+   "asset": "dialog-music-player-v2.1.4.apk",
+   "tag": "v2.1.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-08-21",
+   "checked_at": "2026-12-26T01:31:46Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:46Z"
+  },
+  "ViscousPot/GitSync": {
+   "pkg": "com.viscouspot.gitsync",
+   "code": "18662",
+   "ver": "1.8.66",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "GitSync",
+   "size": 23308447,
+   "sha256": "d2a2a78d224cf8be41c7eff566c4359e9855fbbe3fa96ae412f6a23d0260d752",
+   "asset": "app-arm64-v8a-release-signed.apk",
+   "tag": "v1.8.66",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-18",
+   "checked_at": "2026-12-26T01:31:46Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:46Z"
+  },
+  "VishnuSanal/Quotes": {
+   "pkg": "phone.vishnu.quotes",
+   "code": "66",
+   "ver": "v3.1.3",
+   "minSdk": 22,
+   "abis": [],
+   "label": "Quotes",
+   "size": 2585379,
+   "sha256": "408d6b458638dbf1bb96c0634d5bc805ba34f1c01bbe8aa81dc52764fb950f8a",
+   "asset": "quotes-status-creator-v3.1.3.apk",
+   "tag": "v3.1.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-09-04",
+   "checked_at": "2026-12-26T01:31:47Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:47Z"
+  },
+  "VishnuSanal/RemindMe": {
+   "pkg": "com.vishnu.remindme",
+   "code": "11",
+   "ver": "v1.4.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Remind Me!",
+   "size": 1606938,
+   "sha256": "2bf8f62a421832fdb5be4d43ccc68ed5945e9f09d8e8ddceb3196a5082d195a6",
+   "asset": "remind-me-v1.4.2.apk",
+   "tag": "v1.4.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-08",
+   "checked_at": "2026-12-26T01:31:47Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:47Z"
+  },
+  "VishnuSanal/WhatsAppCleaner": {
+   "pkg": "com.vishnu.whatsappcleaner",
+   "code": "12",
+   "ver": "v1.4.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "WhatsAppCleaner",
+   "size": 1852481,
+   "sha256": "9957c78f0f6e97cd019fcc7d3b451d1a74db8bc8b34ef081338bb557d8947f3a",
+   "asset": "whatsapp-cleaner-v1.4.1.apk",
+   "tag": "v1.4.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-30",
+   "checked_at": "2026-12-26T01:31:47Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:47Z"
+  },
+  "VitexSoftware/Zabb": {
+   "pkg": "com.vitexsoftware.zabb",
+   "code": "111",
+   "ver": "0.6.11",
+   "minSdk": 24,
+   "abis": [
+    "armeabi-v7a"
+   ],
+   "label": "Zabb",
+   "size": 18834936,
+   "sha256": "aa348c4c222af21c376125099fbd31d308f9a9805b3a647b734ba2d7a53b2e79",
+   "asset": "zabb-111.apk",
+   "tag": "v0.6.11",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-24",
+   "checked_at": "2026-12-26T01:31:48Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:48Z"
+  },
+  "Vladyslav-Soldatenko/ProcrastiLearn": {
+   "pkg": "com.procrastilearn.app",
+   "code": "23",
+   "ver": "1.4.8",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "ProcrastiLearn",
+   "size": 19492655,
+   "sha256": "d6ba6b36a3e9394ff8da1d04ad78df059d6d4b304d530af1022dc0e17b1df36b",
+   "asset": "app-release.apk",
+   "tag": "v1.4.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:31:48Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:48Z"
+  },
+  "VocaHQ/vocaphone": {
+   "pkg": "com.vocahq.vocaphone",
+   "code": "40",
+   "ver": "0.2.12",
+   "minSdk": 33,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "VocaPhone",
+   "size": 22417324,
+   "sha256": "92831ac3546dd4b9844ac300709d25237f9645727e0e22d2d9e1e8d46879d8fe",
+   "asset": "vocaphone-fdroid.apk",
+   "tag": "android/v0.2.12",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-26T01:31:48Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:48Z"
+  },
+  "Voklen/Daily-Diary": {
+   "pkg": "com.voklen.daily_diary",
+   "code": "17",
+   "ver": "1.4.5",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Daily Diary",
+   "size": 23948092,
+   "sha256": "73a1318f6687f3310a2da74fa9e2372f310c088108fa53ecc745d4b3ca4d7d74",
+   "asset": "daily_diary_android.apk",
+   "tag": "v1.4.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-06-07",
+   "checked_at": "2026-12-26T01:31:49Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:49Z"
+  },
+  "WEITERFUNKEN-Thomas/pixelcomfort": {
+   "pkg": "com.noirdraco.pixelcomfort",
+   "code": "11",
+   "ver": "2.1",
+   "minSdk": 33,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "PixelComfort",
+   "size": 3778105,
+   "sha256": "14031eb5dfc2bd5b61e41fcf9e1e3f5c3b1ae5e1e6eab3d31ea6d2abdea2538b",
+   "asset": "PixelComfort-v2.1.apk",
+   "tag": "v2.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-14",
+   "checked_at": "2026-12-26T01:31:49Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:49Z"
+  },
+  "Volksverpetzer/vvp_app": {
+   "pkg": "de.volksverpetzer.app",
+   "code": "470010363",
+   "ver": "2.6.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Volksverpetzer",
+   "size": 53832992,
+   "sha256": "0fa845ace6e822b61f8003b877bff93e2d79d778196d5edb25b5a2fb07b6b896",
+   "asset": "vvp-app-v2.6.2-foss-arm64-v8a.apk",
+   "tag": "v2.6.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-26T01:31:49Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:49Z"
+  },
+  "Waboodoo/HTTP-Shortcuts": {
+   "pkg": "ch.rmy.android.http_shortcuts",
+   "code": "1104100001",
+   "ver": "4.10.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "HTTP Shortcuts",
+   "size": 23607261,
+   "sha256": "1809850a0906acdda5124940c4e2cbd360e2a65e204aa81c0f219feee61d69e3",
+   "asset": "app-universal-release.apk",
+   "tag": "v4.10.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-13",
+   "checked_at": "2026-12-26T01:31:50Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:50Z"
+  },
+  "Waboodoo/Status-Bar-Tachometer": {
+   "pkg": "ch.rmy.android.statusbar_tacho",
+   "code": "2003150100",
+   "ver": "3.15.1",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Speedometer",
+   "size": 3417378,
+   "sha256": "9ab89e2a0673f042aa380f6d4d29a5d478a66f2dc9f3994e9b9e985a319dfefd",
+   "asset": "app-release.apk",
+   "tag": "v3.15.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-02-16",
+   "checked_at": "2026-12-26T01:31:50Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:50Z"
+  },
+  "VoyageClient/Voyage": {
+   "pkg": "im.voyage.app",
+   "code": "402612172",
+   "ver": "20261217",
+   "minSdk": 14,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Voyage",
+   "size": 70770176,
+   "sha256": "1fea9c33e4cb152c211371c133103b7647d8e861bbc5ddb4a60387f3dcf15a52",
+   "asset": "voyage-arm64-v8a-release.apk",
+   "tag": "20261217",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-17",
+   "checked_at": "2026-12-26T01:31:50Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:50Z"
+  },
+  "Waqar144/quran_memorization_helper": {
+   "pkg": "com.wqar.quran_mem_helper",
+   "code": "16",
+   "ver": "1.6.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Quran Revision Companion",
+   "size": 10446496,
+   "sha256": "25a44399818433ad6397810b547d0c1301d628cdb52562f3428a3f77e756b6e9",
+   "asset": "quran_rev_companion_1.60_arm64.apk",
+   "tag": "1.6.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-05-02",
+   "checked_at": "2026-12-26T01:31:50Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:50Z"
+  },
+  "Warp-net/warpnet": {
+   "pkg": "site.warpnet.warpdroid",
+   "code": "801590",
+   "ver": "0.8.160",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Warpnet",
+   "size": 39423873,
+   "sha256": "f1c4e63c42ec8b95205abfa41f75df53fede4357430ca4ea3bfd87beaad6379f",
+   "asset": "warpdroid.apk",
+   "tag": "v0.8.160",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-26T01:31:51Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:51Z"
+  },
+  "WebView-CG/CanIAndroidWebView": {
+   "pkg": "com.caniwebview.android",
+   "code": "1100",
+   "ver": "1.1.0",
+   "minSdk": 24,
+   "abis": [],
+   "label": "CanIWebView",
+   "size": 5101665,
+   "sha256": "b54bd89445d282ea329f7d90a7da15a9686cc19f736cf90f9a8ac4e91d21877a",
+   "asset": "app-release.apk",
+   "tag": "v1.1.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-26",
+   "checked_at": "2026-12-26T01:31:51Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:51Z"
+  },
+  "Webierta/ahorcandroid": {
+   "pkg": "com.ahorcado",
+   "code": "2007",
+   "ver": "1.5.1",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Ahorcado",
+   "size": 15310997,
+   "sha256": "012b512ed7d60dd4a7d157de3684fc38753c0745f8f318deca43302ba6a9e060",
+   "asset": "app-arm64-v8a-release.apk",
+   "tag": "v1.5.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-04-16",
+   "checked_at": "2026-12-26T01:31:51Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:51Z"
+  },
+  "Webierta/call-counter": {
+   "pkg": "com.github.webierta.call_counter",
+   "code": "5",
+   "ver": "2.1.1",
+   "minSdk": 22,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Call Counter",
+   "size": 19963477,
+   "sha256": "628b5a4698650c0769d55e84302225331df0d7e191571f9ce6c5cebe826725cf",
+   "asset": "app-release.apk",
+   "tag": "v2.1.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-10-14",
+   "checked_at": "2026-12-26T01:31:51Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:51Z"
+  },
+  "WeilJimmer/PasswordGeneratorApp": {
+   "pkg": "org.wbftw.weil.passwordgenerator",
+   "code": "10001",
+   "ver": "1.0.0.01",
+   "minSdk": 22,
+   "abis": [],
+   "label": "PasswordGenerator",
+   "size": 5550661,
+   "sha256": "61f6638e6ccb4b716ab77e48524ef4e1eac929450ff4ade543969e473f85218d",
+   "asset": "PasswordGenerator-v1.0.0.01.apk",
+   "tag": "v1.0.0.01",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-01-22",
+   "checked_at": "2026-12-26T01:31:52Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:52Z"
+  },
+  "Webierta/siete_media": {
+   "pkg": "com.example.siete_media",
+   "code": "3",
+   "ver": "1.2.0",
+   "minSdk": 16,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Siete y media",
+   "size": 18698835,
+   "sha256": "ec8b348971ec02ff349856f2a9dd9196d92fc195df5e5944c41b6792211b2431",
+   "asset": "app-release.apk",
+   "tag": "v1.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-01-12",
+   "checked_at": "2026-12-26T01:31:52Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:52Z"
+  },
+  "WeilJimmer/SOSFlashlightApp": {
+   "pkg": "org.wbftw.weil.sos_flashlight",
+   "code": "10003",
+   "ver": "1.0.3",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SOS Flashlight",
+   "size": 10004056,
+   "sha256": "acd2d233e12f2159714aa7b08a20086e37afdb7ed7de9de4ad38f90776bd84c4",
+   "asset": "org.wbftw.weil.sos_flashlight_release_1.0.3.apk",
+   "tag": "v1.0.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-09-04",
+   "checked_at": "2026-12-26T01:31:52Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:52Z"
+  },
+  "WildeBeast2521/kalimory": {
+   "pkg": "io.github.wildebeast2521.kalimory",
+   "code": "13",
+   "ver": "1.5.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Kalimory",
+   "size": 6304164,
+   "sha256": "2b990c7df382f69fa644421d9f2544055356d36cb824ee1cedc55e3966d44a9a",
+   "asset": "kalimory-1.5.0.apk",
+   "tag": "v1.5.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-26T01:31:53Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:53Z"
+  },
+  "Willena/OpenDNSUpdater": {
+   "pkg": "fr.guillaumevillena.opendnsupdater",
+   "code": "224",
+   "ver": "2.2.4",
+   "minSdk": 21,
+   "abis": [],
+   "label": "OpenDNSUpdater",
+   "size": 3432845,
+   "sha256": "e65528894c6324b9ae92a4e87e0e31cfc1a346e3aa5ab176a1c7025e9de35f8f",
+   "asset": "OpenDNSUpdater-2.2.4.apk",
+   "tag": "2.2.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-11-12",
+   "checked_at": "2026-12-26T01:31:53Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:53Z"
+  },
+  "Willie169/mancala-android": {
+   "pkg": "com.willie.mancala",
+   "code": "12",
+   "ver": "1.2",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Mancala",
+   "size": 2214448,
+   "sha256": "827e9850e1eaf784e4b4dd4a3df7f11dfb323c61ada944cde96395bca56b4b41",
+   "asset": "com.willie.mancala_12.apk",
+   "tag": "v1.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-01-14",
+   "checked_at": "2026-12-26T01:31:54Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:54Z"
+  },
+  "WingSword/YiGameCopilotX": {
+   "pkg": "org.walks.gamecopilot",
+   "code": "12",
+   "ver": "1.6.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "桌游助手",
+   "size": 12687376,
+   "sha256": "2aaf8657c8f910e810c2ef0f53314c4fe6d83aa4489e6e3677aef00f2c6ef8f6",
+   "asset": "YiGameCopilotX-v1.6.2-direct.apk",
+   "tag": "v1.6.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-04",
+   "checked_at": "2026-12-26T01:31:55Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:55Z"
+  },
+  "WirelessAlien/BhagavadGitaApp": {
+   "pkg": "com.wirelessalien.android.bhagavadgita",
+   "code": "9",
+   "ver": "3.4",
+   "minSdk": 23,
+   "abis": [],
+   "label": "Bhagavad Gita",
+   "size": 10277906,
+   "sha256": "5ef91cc2380880abb35b8aae14ce6273187eefd10df58cf2430eb6798080262c",
+   "asset": "app-release-v3.4.apk",
+   "tag": "v3.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-06-25",
+   "checked_at": "2026-12-26T01:31:55Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:55Z"
+  },
+  "WirelessAlien/MovieDB": {
+   "pkg": "com.wirelessalien.android.moviedb.full",
+   "code": "55",
+   "ver": "4.9-full",
+   "minSdk": 24,
+   "abis": [],
+   "label": "ShowCase +",
+   "size": 7258304,
+   "sha256": "7563e472aba1ad2759aea73d13fb8bbc7284f0839e6e41aa21c6a752b378e326",
+   "asset": "showcase-v4.9-plus.apk",
+   "tag": "v4.9",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-12",
+   "checked_at": "2026-12-26T01:31:55Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:55Z"
+  },
+  "Wolf-Project777/wolf-gallery": {
+   "pkg": "dev.encgallery",
+   "code": "15",
+   "ver": "4.1",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Wolf Gallery",
+   "size": 5889190,
+   "sha256": "99610d5af164609ffa711afeb3143d71cf0629002511106d443febec7bd4fa25",
+   "asset": "app-release.apk",
+   "tag": "v4.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-16",
+   "checked_at": "2026-12-26T01:31:55Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:55Z"
+  },
+  "Windscribe/Android-App": {
+   "pkg": "com.windscribe.vpn",
+   "code": "2413",
+   "ver": "4.4.2412",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Windscribe",
+   "size": 90564219,
+   "sha256": "044a62baba8c1e1ab165cce6baca18d2fcc37230dd6036fa350ceaead40e4f02",
+   "asset": "tv-v4.4.apk",
+   "tag": "v4.4",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-03",
+   "checked_at": "2026-12-26T01:31:56Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:56Z"
+  },
+  "Wohlstand/TheXTech": {
+   "pkg": "ru.wohlsoft.thextech",
+   "code": "1070403",
+   "ver": "1.7.4.3 #8aac0d6",
+   "minSdk": 16,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "TheXTech",
+   "size": 28061908,
+   "sha256": "9cc6b7d7fbd1c2529807d15543fc301c321a48be2545ca14cb9587049a31d356",
+   "asset": "thextech-android-v1.7.4.3.apk",
+   "tag": "v1.7.4.3",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-13",
+   "checked_at": "2026-12-26T01:31:56Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:56Z"
+  },
+  "Woshicado/circle-to-share": {
+   "pkg": "eu.woshicado.circletoshare",
+   "code": "19",
+   "ver": "0.4.1",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Circle to Share",
+   "size": 28784166,
+   "sha256": "e2c9b6056c1bd5e35c91cb8d721e2923c3aa5e00fabe2c10ba8703183cf9cb2c",
+   "asset": "circle-to-share-v0.4.1.apk",
+   "tag": "v0.4.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-25",
+   "checked_at": "2026-12-26T01:31:56Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:56Z"
+  },
+  "X1nto/Mauth": {
+   "pkg": "com.xinto.mauth",
+   "code": "110",
+   "ver": "0.11.0",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Mauth",
+   "size": 4845497,
+   "sha256": "e1838fff1e96c71236664359d03dfde720b2948fdb42aa2d7b4a7ee49873ba5f",
+   "asset": "app-release.apk",
+   "tag": "0.11.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-06",
+   "checked_at": "2026-12-26T01:31:56Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:56Z"
+  },
+  "XDDK/LightPlan": {
+   "pkg": "com.lightplanx.xddk",
+   "code": "2002",
+   "ver": "2.0.0",
+   "minSdk": 16,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Lightplan",
+   "size": 7204925,
+   "sha256": "0c2f7361b0cfce5b3a5981ca6c10fbdc4a69f4d71409a4c3f13b78b35b021b50",
+   "asset": "Lightplan-v2.0.0_arm64-v8a.apk",
+   "tag": "v2.0.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-01-16",
+   "checked_at": "2026-12-26T01:31:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:57Z"
+  },
+  "XCSoar/XCSoar": {
+   "pkg": "org.xcsoar.foss",
+   "code": "74710000",
+   "ver": "7.47.1",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "XCSoar",
+   "size": 46114116,
+   "sha256": "6402ff9b9be26a007c6d8e8a5636005ad5919c203d3dd46842a1c497abee8838",
+   "asset": "XCSoar-ANDROID.apk",
+   "tag": "v7.47.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-19",
+   "checked_at": "2026-12-26T01:31:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:57Z"
+  },
+  "XMRChat/XMRPod": {
+   "pkg": "com.xmrchat.xmrpod",
+   "code": "26",
+   "ver": "0.1.25",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "XMRPod",
+   "size": 14915673,
+   "sha256": "4a40cdd9273178b978fb891a0a9839e7dc59b135e4626aa7555217075ce8257b",
+   "asset": "xmrpod-0.1.25.apk",
+   "tag": "xmrpod-v0.1.25",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-26T01:31:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:57Z"
+  },
+  "Xeakaes/PcHWmonitor": {
+   "pkg": "com.Obscrum.pchwmonitor",
+   "code": "12",
+   "ver": "1.6.4",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "PC HW Monitor",
+   "size": 2756874,
+   "sha256": "55e67bab6430c11c15e7be910bd08e8dc6c2b1487263c5d35242fa325c7e194f",
+   "asset": "PcHwMonitor-v1.6.4.apk",
+   "tag": "v1.6.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-24",
+   "checked_at": "2026-12-26T01:31:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:57Z"
+  },
+  "Xed-Editor/Xed-Editor": {
+   "pkg": "com.rk.xededitor",
+   "code": "107",
+   "ver": "3.4.5",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Xed-Editor",
+   "size": 24551656,
+   "sha256": "83a2a33efb2fb91d5e4c625c895c3d50dce7ebecda240421ba5935e594e8e14c",
+   "asset": "xed-editor-v3.4.5.apk",
+   "tag": "v3.4.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-14",
+   "checked_at": "2026-12-26T01:31:57Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:57Z"
+  },
+  "XiaochangXu/HeartRateMonitor-composeui": {
+   "pkg": "com.github.heartratemonitor_compose",
+   "code": "57",
+   "ver": "4.9.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Heart Rate Monitor",
+   "size": 6762195,
+   "sha256": "e4c8faa490d777ae8437d7ac2abe8364a1030b4c7140b4afcbd232b8841eb810",
+   "asset": "app-release.apk",
+   "tag": "v4.9.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-05",
+   "checked_at": "2026-12-26T01:31:58Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:58Z"
+  },
+  "XilinJia/CloudSound": {
+   "pkg": "ac.amalfi.cloudsound",
+   "code": "14",
+   "ver": "1.2.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "CloudSound",
+   "size": 2422715,
+   "sha256": "a85fd500c09e8a0a07aa30d2283cda9be29659acb4f1bcebdac8b06309d67e53",
+   "asset": "CloudSound-1.2.0.apk",
+   "tag": "v1.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-16",
+   "checked_at": "2026-12-26T01:31:58Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:58Z"
+  },
+  "XilinJia/Life-Dots": {
+   "pkg": "com.mdiqentw.lifedots",
+   "code": "157",
+   "ver": "2.2.4",
+   "minSdk": 24,
+   "abis": [],
+   "label": "Life Dots",
+   "size": 3930163,
+   "sha256": "ac89cc2dd946e183a1e670d77e2631ea794fe3d42dce1d3a8ac03c7be6bd693f",
+   "asset": "LifeDots-2.2.4-release.apk",
+   "tag": "2.2.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-07",
+   "checked_at": "2026-12-26T01:31:58Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:58Z"
+  },
+  "XilinJia/PeerPop": {
+   "pkg": "ac.ella.peerpop",
+   "code": "17",
+   "ver": "1.3.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "PeerPop",
+   "size": 2422688,
+   "sha256": "7f3fee7c2c309ac1f5bb19b272e3b049421551cc22370b2a1f87826386607e8e",
+   "asset": "PeerPop-1.3.0.apk",
+   "tag": "v1.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-16",
+   "checked_at": "2026-12-26T01:31:58Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:58Z"
+  },
+  "XilinJia/UT.urn": {
+   "pkg": "ac.stresa.uturn",
+   "code": "28",
+   "ver": "1.3.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "UT.urn",
+   "size": 2504855,
+   "sha256": "9a4a3e0d662283294268a99318ebcc1353be1811aae014345efbfe8a515cf557",
+   "asset": "UT.urn-1.3.0.apk",
+   "tag": "v1.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-16",
+   "checked_at": "2026-12-26T01:31:59Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:59Z"
+  },
+  "Xitee1/sleep-timer": {
+   "pkg": "dev.xitee.sleeptimer",
+   "code": "105000",
+   "ver": "1.5.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SleepTimer",
+   "size": 1507602,
+   "sha256": "5d395a91b3bb6124b76a5ff174ae482f9c8308c6efaee20106e95febd72e0ab6",
+   "asset": "SleepTimer-v1.5.0.apk",
+   "tag": "v1.5.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-06",
+   "checked_at": "2026-12-26T01:31:59Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:31:59Z"
+  },
+  "Xtratter/appshelf": {
+   "pkg": "io.github.xtratter.appshelf",
+   "code": "90",
+   "ver": "1.38.3",
+   "minSdk": 26,
+   "abis": [],
+   "label": "AppShelf",
+   "size": 234809,
+   "sha256": "69925f21fd130dccb4c8549efdfbcd87e56a909ab795b80111f07b7914cadb2f",
+   "asset": "AppShelf-v1.38.3.apk",
+   "tag": "v1.38.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-06",
+   "checked_at": "2026-12-26T01:32:00Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:00Z"
+  },
+  "Xtratter/cat-hunt": {
+   "pkg": "io.github.xtratter.cathunt",
+   "code": "8",
+   "ver": "1.7",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Cat Hunt",
+   "size": 79256,
+   "sha256": "896989abcb449413930be7980aeb911bd968cc977e0c289b9e54bc3784836b3f",
+   "asset": "CatHunt-v1.7.apk",
+   "tag": "v1.7",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-08",
+   "checked_at": "2026-12-26T01:32:00Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:00Z"
+  },
+  "XilinJia/Podcini.A": {
+   "pkg": "ac.mdiq.Podcini.A",
+   "code": "178",
+   "ver": "12.29.3",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Podcini.A",
+   "size": 50064787,
+   "sha256": "5475420e9b02cfbed5d896329460c0d4c7e95c22dc62ca2a69cd3ec557d05c76",
+   "asset": "Podcini.A-free-legacy-universal-12.29.3.apk",
+   "tag": "v12.29.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:32:00Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:00Z"
+  },
+  "XilinJia/Podcini.X": {
+   "pkg": "ac.mdiq.podcini.X",
+   "code": "324",
+   "ver": "11.2.2.8-1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Podcini.X",
+   "size": 70417821,
+   "sha256": "bd0087a0c82b8c0ffe1e7feaef6d483ebb1189e90e58bb7bf3b1cf19b404f91a",
+   "asset": "Podcini.X-free-universal-11.2.2.8-1.apk",
+   "tag": "v11.2.2.8-1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-07",
+   "checked_at": "2026-12-26T01:32:00Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:00Z"
+  },
+  "YeapGuy/VolumeScroll": {
+   "pkg": "com.yeapguy.volumescroll",
+   "code": "3",
+   "ver": "1.0.2",
+   "minSdk": 29,
+   "abis": [],
+   "label": "VolumeScroll",
+   "size": 9835279,
+   "sha256": "7876ae5155a84ee8c39dae828b8706a53fb934267290f592287719a059e551db",
+   "asset": "volumescroll-1.0.2.apk",
+   "tag": "v1.0.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-04-25",
+   "checked_at": "2026-12-26T01:32:01Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:01Z"
+  },
+  "Yet-Zio/yetCalc": {
+   "pkg": "yetzio.yetcalc",
+   "code": "25",
+   "ver": "2.1.0",
+   "minSdk": 28,
+   "abis": [],
+   "label": "yetCalc",
+   "size": 17346977,
+   "sha256": "200858867e681f08909ebee0d35cd658cbb3daf1fd68bf4a3206e22c0696c48a",
+   "asset": "yetCalc-v2.1.0.apk",
+   "tag": "2.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-26T01:32:01Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:01Z"
+  },
+  "YoAgain/yo": {
+   "pkg": "app.justyo.android.floss",
+   "code": "29943016",
+   "ver": "1.0.3",
+   "minSdk": 34,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Yo",
+   "size": 16943012,
+   "sha256": "79b4113b52210dc4b65c32cab4313ac7509c8bd4fd021b57e2426aebe48b1bb6",
+   "asset": "yo-floss-v1.0.3.apk",
+   "tag": "v1.0.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-06",
+   "checked_at": "2026-12-26T01:32:01Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:01Z"
+  },
+  "YouROK/TorrServe": {
+   "pkg": "ru.yourok.torrserve.silo",
+   "code": "2",
+   "ver": "Silo.2.Client",
+   "minSdk": 25,
+   "abis": [],
+   "label": "Silo",
+   "size": 5634932,
+   "sha256": "fd2eb1b1d27b780a6d8b0a9f45872fb398e1878885879622250002872c2da503",
+   "asset": "TorrServe_Silo.2.Client.apk",
+   "tag": "Silo.2.Client",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-23",
+   "checked_at": "2026-12-26T01:32:01Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:01Z"
+  },
+  "ZTFtrue/MonsterMusic": {
+   "pkg": "com.ztftrue.music",
+   "code": "86",
+   "ver": "0.1.86",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "MonsterMusic",
+   "size": 13906348,
+   "sha256": "3d979b269dcda9508323ceb705a98e6eaf55078926b2181ef5c523357167f403",
+   "asset": "app-universal-release.apk",
+   "tag": "0.1.86",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-11",
+   "checked_at": "2026-12-26T01:32:02Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:02Z"
+  },
+  "ZeusWPI/hydra-android": {
+   "pkg": "be.ugent.zeus.hydra.open",
+   "code": "37400",
+   "ver": "3.7.4-open",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Hydra",
+   "size": 4259259,
+   "sha256": "9504dcafb8f890b569af40c336bf6f5a71047862f0b2f369f475e505c5ebfa98",
+   "asset": "app-open-release.apk",
+   "tag": "37400",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-01-12",
+   "checked_at": "2026-12-26T01:32:02Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:02Z"
+  },
+  "Yubico/yubioath-flutter": {
+   "pkg": "com.yubico.yubioath",
+   "code": "703130",
+   "ver": "7.5.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Yubico Authenticator",
+   "size": 83993713,
+   "sha256": "4ac093faa29b9a799a75057b6fe740ca6a53794960c815c7853177df6de70ca5",
+   "asset": "yubico-authenticator-7.5.2-android.apk",
+   "tag": "7.5.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-14",
+   "checked_at": "2026-12-26T01:32:02Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:02Z"
+  },
+  "ZhuJHua/moodiary": {
+   "pkg": "cn.yooss.moodiary",
+   "code": "100",
+   "ver": "2.10.1",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Moodiary",
+   "size": 55587468,
+   "sha256": "fad8dc4e288732f3e7b222f9d9bbe5df5822d72e4aae3170fb81ca71548610e2",
+   "asset": "moodiary-2.10.1-android-arm64.apk",
+   "tag": "v2.10.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-30",
+   "checked_at": "2026-12-26T01:32:03Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:03Z"
+  },
+  "ZornsLemma/dayfile": {
+   "pkg": "app.zornslemma.dayfile",
+   "code": "3",
+   "ver": "0.2",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Dayfile",
+   "size": 3994948,
+   "sha256": "4d301d52c8ba6e1f74ab0ae16fa5f54068dd3d8387dba6fee89063977bd1e02c",
+   "asset": "app.zornslemma.dayfile_3.apk",
+   "tag": "v0.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-01",
+   "checked_at": "2026-12-26T01:32:04Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:04Z"
+  },
+  "ZornsLemma/my-price-log": {
+   "pkg": "app.zornslemma.mypricelog",
+   "code": "8",
+   "ver": "0.3.4",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "My Price Log",
+   "size": 4594151,
+   "sha256": "4b1a1d6e8d762b9e8344a1e9ac5598ba775df1b63dc43bfae861d99245119c1a",
+   "asset": "app.zornslemma.mypricelog_8.apk",
+   "tag": "v0.3.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-28",
+   "checked_at": "2026-12-26T01:32:04Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:04Z"
+  },
+  "a-pavlov/jed2k": {
+   "pkg": "org.dkf.jmule",
+   "code": "39",
+   "ver": "38",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Mule on Android",
+   "size": 5905961,
+   "sha256": "ff2d68efb5626a2463341651925e554244628d26063ff021ed45df5bf99ea513",
+   "asset": "jed2k-android-release-38-b38-basic.apk",
+   "tag": "3.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-09-03",
+   "checked_at": "2026-12-26T01:32:04Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:04Z"
+  },
+  "aahmozart/UsageDirectPlus": {
+   "pkg": "aah.mozart.usagedirectplus.debug",
+   "code": "14",
+   "ver": "0.9.3",
+   "minSdk": 26,
+   "abis": [],
+   "label": "UsageDirectPlus debug",
+   "size": 6844087,
+   "sha256": "a708708aecc86a8d5e906006f87fe5c06811ce7c5d7adaf9e02f46028fe36567",
+   "asset": "usageDirectPlus-database-0.9.3.apk",
+   "tag": "v0.9.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-15",
+   "checked_at": "2026-12-26T01:32:05Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:05Z"
+  },
+  "aario/killcamera": {
+   "pkg": "info.aario.killcamera",
+   "code": "1",
+   "ver": "1.0",
+   "minSdk": 15,
+   "abis": [],
+   "label": "Kill Camera",
+   "size": 1400213,
+   "sha256": "f7d1a0fb6e66b639dfe793830cf7228a0667a0c43e5666b9a25ec8965f8e0b4a",
+   "asset": "app-release.apk",
+   "tag": "1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2017-03-31",
+   "checked_at": "2026-12-26T01:32:05Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:05Z"
+  },
+  "aaronjwood/PortAuthority": {
+   "pkg": "com.aaronjwood.portauthority.free",
+   "code": "67",
+   "ver": "2.4.5-free",
+   "minSdk": 19,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Port Authority",
+   "size": 1197962,
+   "sha256": "c588bc4f65bbe23fb7df2d6810d788fdf4f8d32019195671ba839d4986694cf7",
+   "asset": "PortAuthority-2.4.5-free-release.apk",
+   "tag": "v2.4.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2022-09-11",
+   "checked_at": "2026-12-26T01:32:05Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:05Z"
+  },
+  "abartov/wikisayit": {
+   "pkg": "wiki.asaf.wikisayit",
+   "code": "2000302",
+   "ver": "0.3.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Wiki-Say-It!",
+   "size": 6997732,
+   "sha256": "cecad6750e1cc063422fa98be9561e4fe1d7da2757c94f9a5182a3dc40a3f669",
+   "asset": "Wiki-Say-It.-v0.3.2.apk",
+   "tag": "v0.3.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-24",
+   "checked_at": "2026-12-26T01:32:06Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:06Z"
+  },
+  "abdalmoniem/Caffeinate": {
+   "pkg": "com.hifnawy.caffeinate",
+   "code": "36",
+   "ver": "2.2.0",
+   "minSdk": 24,
+   "abis": [],
+   "label": "Caffeinate",
+   "size": 2238037,
+   "sha256": "3336b43a04cf7e4776449b2ae4eaa4420237f4ad1a479c31718a3dc68ad87a44",
+   "asset": "com.hifnawy.caffeinate.release_release_v2.2.0.apk",
+   "tag": "v2.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-12-08",
+   "checked_at": "2026-12-26T01:32:07Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:07Z"
+  },
+  "aashishksahu/SafeSpace": {
+   "pkg": "org.privacymatters.safespace",
+   "code": "49",
+   "ver": "2.3.6",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Safe Space",
+   "size": 63808120,
+   "sha256": "54a935fb339fd42aa231cded0fa1f16cf2a48196e196e26614a130af5e2fd90e",
+   "asset": "safe-space-v2.3.6.apk",
+   "tag": "2.3.6",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-05-16",
+   "checked_at": "2026-12-26T01:32:07Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:07Z"
+  },
+  "abakum/crocson": {
+   "pkg": "com.github.abakum.crocson",
+   "code": "2012",
+   "ver": "1.11.77",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "crocson",
+   "size": 44087252,
+   "sha256": "86846f87a7482f911248ad0f36839f9365ad33948926cf6aa2ef16ec30bda7d6",
+   "asset": "crocson-arm64.apk",
+   "tag": "v1.11.77",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-23",
+   "checked_at": "2026-12-26T01:32:07Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:07Z"
+  },
+  "abdulwahed-s/huda": {
+   "pkg": "com.aw.huda",
+   "code": "592",
+   "ver": "5.2.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Huda",
+   "size": 59119030,
+   "sha256": "037e32c650ee88bee5ebeb86af40f094e941ead235a9c594ff89071dc00b6350",
+   "asset": "Huda-5.2.1-android-foss-arm64-v8a.apk",
+   "tag": "v5.2.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-26T01:32:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:08Z"
+  },
+  "abhay-byte/finalbenchmark-platform": {
+   "pkg": "com.ivarna.finalbenchmark2",
+   "code": "11",
+   "ver": "1.1.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Final Benchmark 2",
+   "size": 13692993,
+   "sha256": "0bcdf5f3e907ce31b09a7ae0d30ffcf454cddbfc70b6774f011544e12de4f993",
+   "asset": "app-release.apk",
+   "tag": "v1.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-15",
+   "checked_at": "2026-12-26T01:32:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:08Z"
+  },
+  "abhay-byte/mkm": {
+   "pkg": "com.ivarna.mkm",
+   "code": "12",
+   "ver": "1.11",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "MKM",
+   "size": 7086754,
+   "sha256": "c0e58fb02fe7929275b2d846454d9cce52e9a482ebd1e017266bfe03f02012d3",
+   "asset": "app-release.apk",
+   "tag": "v1.11",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-18",
+   "checked_at": "2026-12-26T01:32:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:08Z"
+  },
+  "abumalick/QRieux": {
+   "pkg": "net.hilson.qrieux",
+   "code": "26",
+   "ver": "1.9.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "QRieux",
+   "size": 10361125,
+   "sha256": "099e5170ff177c1fe0c50e85e015387b1e84ad87f261e9fa25f36bfc502204a2",
+   "asset": "QRieux-1.9.2.apk",
+   "tag": "v1.9.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-21",
+   "checked_at": "2026-12-26T01:32:09Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:09Z"
+  },
+  "aceventura82/AppsDisabler": {
+   "pkg": "com.servoz.appsdisabler",
+   "code": "122",
+   "ver": "1.22",
+   "minSdk": 23,
+   "abis": [],
+   "label": "Disabler",
+   "size": 4132570,
+   "sha256": "09c018347982be2044fcd4bd9fc9ce7907368572419305916c9d249295fceb64",
+   "asset": "app-release.apk",
+   "tag": "v1.22",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2022-11-28",
+   "checked_at": "2026-12-26T01:32:09Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:09Z"
+  },
+  "acszo/Redomi": {
+   "pkg": "com.acszo.redomi",
+   "code": "10403",
+   "ver": "1.4.3",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Redomi",
+   "size": 2015030,
+   "sha256": "09149fcdecddce81234cb74fb15a2c69edc4cc21128b0f61cb392fb0f1199c05",
+   "asset": "redomi-release-github.apk",
+   "tag": "1.4.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-01",
+   "checked_at": "2026-12-26T01:32:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:10Z"
+  },
+  "acidburnmonkey/stims": {
+   "pkg": "acidburn.stims",
+   "code": "7",
+   "ver": "1.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Stims",
+   "size": 3012171,
+   "sha256": "fb6122fffe7915e302ce6d3d01ebe77ab4b64ddc91890d124a487f5ad7bbbbee",
+   "asset": "stims-1.5.apk",
+   "tag": "1.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-12",
+   "checked_at": "2026-12-26T01:32:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:10Z"
+  },
+  "adarsh-kishore786/momentum": {
+   "pkg": "com.tracker.momentum",
+   "code": "22",
+   "ver": "1.0.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Momentum",
+   "size": 20923675,
+   "sha256": "50f10b5edbc3b41b91325ca401e9bef503917e19f92233739e58f8643181d409",
+   "asset": "momentum-arm64-v8a.apk",
+   "tag": "v1.0.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-22",
+   "checked_at": "2026-12-26T01:32:10Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:10Z"
+  },
+  "addismap/addismaptransit": {
+   "pkg": "com.addismaptransit.app",
+   "code": "7",
+   "ver": "1.0.2",
+   "minSdk": 16,
+   "abis": [
+    "armeabi-v7a"
+   ],
+   "label": "AddisMapTransit",
+   "size": 8835292,
+   "sha256": "d649d0c7510fd231c6c436d415c5b5937804dea38479dddac3fa27677d7d4829",
+   "asset": "AddisMapTransit-1.0.2.apk",
+   "tag": "1.0.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-10-08",
+   "checked_at": "2026-12-26T01:32:11Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:11Z"
+  },
+  "adeekshith/watomatic": {
+   "pkg": "com.parishod.watomatic",
+   "code": "29",
+   "ver": "1.29",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Watomatic",
+   "size": 3405689,
+   "sha256": "9b27b74f9ff3d0efa4161fdbba2b8627825794165c4c686aa819b0917dd459df",
+   "asset": "Watomatic-1_29.apk",
+   "tag": "v1.29",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-09-25",
+   "checked_at": "2026-12-26T01:32:11Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:11Z"
+  },
+  "aburdiss/ScalePractice": {
+   "pkg": "com.scalepractice",
+   "code": "12",
+   "ver": "2.9.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Scale Practice",
+   "size": 91029399,
+   "sha256": "35da255241939106ab90e966badaa4cd259686db77a9cc5366f327049e54a95d",
+   "asset": "app-release.apk",
+   "tag": "v2.9.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-23",
+   "checked_at": "2026-12-26T01:32:11Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:11Z"
+  },
+  "adeeteya/DigitalCalculator": {
+   "pkg": "com.adeeteya.digital_calculator",
+   "code": "8",
+   "ver": "1.2.1",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Digital Calculator",
+   "size": 18383873,
+   "sha256": "be75b8620d6b1cf43f9147252a77d048bf241c615221e1de0c73732067735837",
+   "asset": "DigitalCalculator-Android.apk",
+   "tag": "1.2.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-04-28",
+   "checked_at": "2026-12-26T01:32:11Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:11Z"
+  },
+  "adeeteya/FontGallery": {
+   "pkg": "com.adeeteya.font_gallery",
+   "code": "7",
+   "ver": "1.3.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Font Gallery",
+   "size": 22929744,
+   "sha256": "75e7cf7affb14315f4e6bf24ba0acff0c400619a5b58f0625c8e139391483be8",
+   "asset": "FontGallery-Android.apk",
+   "tag": "1.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-05-04",
+   "checked_at": "2026-12-26T01:32:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:12Z"
+  },
+  "adelmonte/victoria-launcher": {
+   "pkg": "dev.victorialauncher",
+   "code": "181",
+   "ver": "0.99.11",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Victoria Launcher",
+   "size": 2538367,
+   "sha256": "8b0cf30106d2ddbebc2ed0ec78b41e77c04d2aefa65f46b03900ca2f45829098",
+   "asset": "victoria-launcher-v0.99.11.apk",
+   "tag": "v0.99.11",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-26T01:32:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:12Z"
+  },
+  "adeeteya/Classipod": {
+   "pkg": "com.adeeteya.classipod",
+   "code": "28",
+   "ver": "2.1.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Classipod",
+   "size": 69335518,
+   "sha256": "adaa79a5e607b96c0940bec9bbd4df91df2532d3505c58aea8631ca06e07bb26",
+   "asset": "Classipod-Android.apk",
+   "tag": "2.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-01",
+   "checked_at": "2026-12-26T01:32:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:12Z"
+  },
+  "adiamas/umpireassistant": {
+   "pkg": "com.adiamas.umpireassistant",
+   "code": "3",
+   "ver": "1.1.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Umpire Assistant",
+   "size": 2022699,
+   "sha256": "febf8998399e3aa7497043e7cacd8e8ab2dfe6ccb50d9a6c3ebad01eadabcb97",
+   "asset": "app-release.apk",
+   "tag": "v1.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-03",
+   "checked_at": "2026-12-26T01:32:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:12Z"
+  },
+  "adikul1023/SecureScreen": {
+   "pkg": "com.securescreen.app",
+   "code": "14",
+   "ver": "1.3.4",
+   "minSdk": 26,
+   "abis": [],
+   "label": "SecureScreen",
+   "size": 2137916,
+   "sha256": "d6d3db0f3818ffdac247e211abb98e8f439b5886b235eac24f9198a1082d9726",
+   "asset": "app-release.apk",
+   "tag": "v1.3.4",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-26T01:32:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:13Z"
+  },
+  "adeeteya/FlutterMarkdownEditor": {
+   "pkg": "com.adeeteya.markdown_editor",
+   "code": "9",
+   "ver": "2.1.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Markdown Editor",
+   "size": 67617389,
+   "sha256": "be05d19ec6b57136c132b4a49c95663e21ffb5e58ea2fb239bc9629c653ea103",
+   "asset": "MarkdownEditor-Android.apk",
+   "tag": "2.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-04-13",
+   "checked_at": "2026-12-26T01:32:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:13Z"
+  },
+  "adil192/no_more_background": {
+   "pkg": "com.adilhanney.no_more_background",
+   "code": "208020",
+   "ver": "2.8.2",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "NoMoreBackground",
+   "size": 58381353,
+   "sha256": "2aaf7e15d237266abab884cdac15eac0cb4578f6479a671343e92642cea07377",
+   "asset": "NoMoreBackground.apk",
+   "tag": "v2.8.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-01",
+   "checked_at": "2026-12-26T01:32:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:13Z"
+  },
+  "adithya-creation/SignalSense": {
+   "pkg": "com.signalsense.app",
+   "code": "1",
+   "ver": "1.0.0",
+   "minSdk": 26,
+   "abis": [],
+   "label": "SignalSense",
+   "size": 2277041,
+   "sha256": "fe6024e4f876bfaa002040531aa381f45ea126909bd7089394a1b759245ec6de",
+   "asset": "SignalSense-1.0.0.apk",
+   "tag": "v1.0.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-06-16",
+   "checked_at": "2026-12-26T01:32:13Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:13Z"
+  },
+  "adpa1013/kompanion": {
+   "pkg": "com.adpa1013.kompanion",
+   "code": "62",
+   "ver": "1.4.7",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Kompanion",
+   "size": 18604859,
+   "sha256": "637b4f6bbe91a9b7d6c796ba987b744a1509b82205180b4eaf6a50831508b7af",
+   "asset": "app-arm64-v8a-release.apk",
+   "tag": "v1.4.7",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-24",
+   "checked_at": "2026-12-26T01:32:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:15Z"
+  },
+  "adriablo/malarm": {
+   "pkg": "com.malarm",
+   "code": "13",
+   "ver": "0.6.3",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Malarm",
+   "size": 6527321,
+   "sha256": "4629e784e1466a06c6c7352b7c2ae912d8edd45b836382aaf4c8f11c2816c666",
+   "asset": "malarm.apk",
+   "tag": "v0.6.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-10",
+   "checked_at": "2026-12-26T01:32:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:15Z"
+  },
+  "adrian-2414745/coffee-log": {
+   "pkg": "io.github.adrian2414745.coffeelog",
+   "code": "2",
+   "ver": "1.1.0",
+   "minSdk": 34,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Coffee Log",
+   "size": 2977759,
+   "sha256": "c5f2ce6caabb17969eaec6ef569c73a79b2584349a09aa6ec0783a41d9f0cc15",
+   "asset": "app-release.apk",
+   "tag": "v1.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-02",
+   "checked_at": "2026-12-26T01:32:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:15Z"
+  },
+  "adrianvic/jamfish": {
+   "pkg": "org.adrianvictor.geleia",
+   "code": "3",
+   "ver": "1.4.2",
+   "minSdk": 19,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Jamfish",
+   "size": 8312500,
+   "sha256": "c4296b76bb14e464cb01d1b10b4440b162a397637d2979fcac9e0cced866fa4b",
+   "asset": "Jamfish-signed-1.4.2.apk",
+   "tag": "v1.4.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-21",
+   "checked_at": "2026-12-26T01:32:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:15Z"
+  },
+  "adil192/ricochlime": {
+   "pkg": "com.adilhanney.ricochlime",
+   "code": "114000",
+   "ver": "1.14.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Ricochlime",
+   "size": 59438078,
+   "sha256": "fb5d790e74ce299cb6d1bd2a17c055e6ad9ac82653916d043bcaa1376b1f7d58",
+   "asset": "Ricochlime_FOSS_v1.14.0.apk",
+   "tag": "v1.14.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-04",
+   "checked_at": "2026-12-26T01:32:16Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:16Z"
+  },
+  "aeharding/voyager": {
+   "pkg": "app.vger.voyager",
+   "code": "988",
+   "ver": "2.49.1",
+   "minSdk": 24,
+   "abis": [],
+   "label": "Voyager",
+   "size": 8378734,
+   "sha256": "69cf7480531be4ee4b7397cbb93c56a5548a7a338264df9efee752ccc1e707bd",
+   "asset": "Voyager-Android-2.49.1.apk",
+   "tag": "2.49.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-13",
+   "checked_at": "2026-12-26T01:32:16Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:16Z"
+  },
+  "aeri/Atalaya": {
+   "pkg": "cat.naval.atalaya",
+   "code": "2",
+   "ver": "1.1.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Atalaya",
+   "size": 12313527,
+   "sha256": "00c19a6642969835f8a9f50ee799a3007e25c488d3ab8bf47541143da23d005a",
+   "asset": "Atalaya-v1.1.0.apk",
+   "tag": "v1.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-23",
+   "checked_at": "2026-12-26T01:32:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:17Z"
+  },
+  "aeri/Florae": {
+   "pkg": "cat.naval.florae",
+   "code": "6",
+   "ver": "3.1.0",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Florae",
+   "size": 10723665,
+   "sha256": "34088c74abdee72de1285ec2ee98cb2a03fe129af01537734e9389bad6a6654a",
+   "asset": "florae-v3.1.0-arm64-v8a-release.apk",
+   "tag": "v3.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2025-06-24",
+   "checked_at": "2026-12-26T01:32:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:17Z"
+  },
+  "aeri/Nihonoari-App": {
+   "pkg": "com.LAPARCELA.nihonoari",
+   "code": "14",
+   "ver": "1.8.1",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Nihonoari",
+   "size": 11440099,
+   "sha256": "e5c9c9c2be032f7a8412624df4d04ba022c46b825faf70081677aeaa8e43c6ce",
+   "asset": "nihonoari-v1.8.1-arm64-v8a-release.apk",
+   "tag": "v1.8.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-24",
+   "checked_at": "2026-12-26T01:32:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:17Z"
+  },
+  "aeonBTC/Mempal": {
+   "pkg": "com.example.mempal",
+   "code": "21",
+   "ver": "2.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Mempal",
+   "size": 36969948,
+   "sha256": "b645df6b00234a9a6fac19e4f7711d0f24b364a3d0abd1c3f02dd69d275fb7d3",
+   "asset": "mempal-v2.1.apk",
+   "tag": "v2.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-12",
+   "checked_at": "2026-12-26T01:32:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:17Z"
+  },
+  "aerotoad/Thud": {
+   "pkg": "com.aerotoad.thud",
+   "code": "11",
+   "ver": "1.3.1",
+   "minSdk": 22,
+   "abis": [],
+   "label": "Thud",
+   "size": 11263497,
+   "sha256": "d35c4fa48ca47bbd5c507b7982631b353fd332d138d69a5c1f34ec3162ee479a",
+   "asset": "Thud-v1.3.1.apk",
+   "tag": "1.3.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-05-02",
+   "checked_at": "2026-12-26T01:32:17Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:17Z"
+  },
+  "agateau/burgerparty": {
+   "pkg": "com.agateau.burgerparty",
+   "code": "36",
+   "ver": "1.4.6",
+   "minSdk": 9,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Burger Party",
+   "size": 8771081,
+   "sha256": "e934cc28018e5ce52d5d0ed3304fed8d28585dafe1cc377e84ba8ee856a08df4",
+   "asset": "burgerparty-1.4.6-agc.apk",
+   "tag": "1.4.6",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-03-05",
+   "checked_at": "2026-12-26T01:32:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:18Z"
+  },
+  "afoni95/react-native-paperless": {
+   "pkg": "com.paperlessnative.mobile",
+   "code": "252",
+   "ver": "1.4.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Paperless Native",
+   "size": 25581786,
+   "sha256": "17c22f3db6b5293bc8943222f0d9e12d7ba3094179345ae8ee023b56a147a3b1",
+   "asset": "PaperlessNative-1.4.0-arm64-v8a.apk",
+   "tag": "1.4.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-18",
+   "checked_at": "2026-12-26T01:32:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:18Z"
+  },
+  "agateau/cat-avatar-generator-app": {
+   "pkg": "com.agateau.catgenerator",
+   "code": "3",
+   "ver": "0.2.1",
+   "minSdk": 17,
+   "abis": [],
+   "label": "Cat Avatar Generator",
+   "size": 8721285,
+   "sha256": "f14603319c81477dc73b50276fe209f080d5e5a236d46d05e1d0635d8858501a",
+   "asset": "cat-avatar-generator-0.2.1.apk",
+   "tag": "0.2.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-02-14",
+   "checked_at": "2026-12-26T01:32:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:18Z"
+  },
+  "agateau/pixelwheels": {
+   "pkg": "com.agateau.tinywheels.android",
+   "code": "33",
+   "ver": "1.0.1",
+   "minSdk": 19,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Pixel Wheels",
+   "size": 29444553,
+   "sha256": "78fe17b60412358cb3b0b9e0052df3c9a8e2b42359bdca6d56a05982eb5a9a12",
+   "asset": "pixelwheels-itchio-1.0.1.apk",
+   "tag": "1.0.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2025-12-20",
+   "checked_at": "2026-12-26T01:32:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:19Z"
+  },
+  "aghontpi/ad-silence": {
+   "pkg": "bluepie.ad_silence",
+   "code": "56",
+   "ver": "v0.8.1-prod",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Ad-silence",
+   "size": 171546,
+   "sha256": "3729020966638bfff13ec7f1f76046195c53c096d3bfce93b17e4e6558fde201",
+   "asset": "Ad-silence-v0.8.1.apk",
+   "tag": "v0.8.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-29",
+   "checked_at": "2026-12-26T01:32:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:19Z"
+  },
+  "agrahn/Android-Password-Store": {
+   "pkg": "app.passwordstore.agrahn",
+   "code": "20103",
+   "ver": "2.1.1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Password Store",
+   "size": 7628537,
+   "sha256": "f185961eeb10bc130084d39ddb2b8d56d66b1eae1b93e53da1b5cb3d381cbfdd",
+   "asset": "APS-v2.1.1.apk",
+   "tag": "v2.1.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-14",
+   "checked_at": "2026-12-26T01:32:19Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:19Z"
+  },
+  "ah410/keel": {
+   "pkg": "com.arceusvault.keel",
+   "code": "8",
+   "ver": "1.3.1",
+   "minSdk": 30,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Keel",
+   "size": 4259922,
+   "sha256": "1604cad9d67c7877537b7294649445a6586533857adc3c4fcf8783931f9a1075",
+   "asset": "keel-1.3.1.apk",
+   "tag": "v1.3.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-20",
+   "checked_at": "2026-12-26T01:32:20Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:20Z"
+  },
+  "agersant/polaris-android": {
+   "pkg": "agersant.polaris",
+   "code": "415293157",
+   "ver": "0.10.5",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Polaris",
+   "size": 56366631,
+   "sha256": "c2bb02b2507a57b6a9befc1f388fcc2693cfd3d68591767aacc9af0db5b9c01c",
+   "asset": "polaris.apk",
+   "tag": "0.10.5",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-12",
+   "checked_at": "2026-12-26T01:32:20Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:20Z"
+  },
+  "aimok04/podium": {
+   "pkg": "app.podiumpodcasts.podium",
+   "code": "1000009",
+   "ver": "1.0.0-alpha09",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "podium",
+   "size": 8512370,
+   "sha256": "2b68985e34afd1f1e4cdee239a9b9387f3f69a36c243249e5cb1c519976cbe7e",
+   "asset": "app-release.apk",
+   "tag": "v1.0.0-alpha09",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-09-23",
+   "checked_at": "2026-12-26T01:32:21Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:21Z"
+  },
+  "aimok04/kitshn": {
+   "pkg": "de.kitshn.android",
+   "code": "20200",
+   "ver": "2.2.0",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "kitshn",
+   "size": 13548461,
+   "sha256": "d943156661c711b8dbbb23cc31717dd6241eefce0d5bc30b459095f6c1bb3e2f",
+   "asset": "android-release.apk",
+   "tag": "v2.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-26T01:32:21Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:21Z"
+  },
+  "aisleron/aisleron": {
+   "pkg": "com.aisleron",
+   "code": "27",
+   "ver": "2026.6.3",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Aisleron",
+   "size": 4363043,
+   "sha256": "b44d264289c7a943d359c0fab081ea37b5378f26242cebd25613b6855d38c7a2",
+   "asset": "com.aisleron-2026.6.3-release.apk",
+   "tag": "v2026.6.3",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-15",
+   "checked_at": "2026-12-26T01:32:22Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:22Z"
+  },
+  "airmessage/airmessage-android": {
+   "pkg": "me.tagavari.airmessage",
+   "code": "139",
+   "ver": "3.5.2",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "AirMessage",
+   "size": 48219628,
+   "sha256": "db901fdd42454519c1e898971a282b580e4451b8bba9781d8bbf7eac32007815",
+   "asset": "AirMessage-GooglePlay.3.5.2.apk",
+   "tag": "rel-3.5.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2022-10-31",
+   "checked_at": "2026-12-26T01:32:22Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:22Z"
+  },
+  "aivanovski/kpassnotes": {
+   "pkg": "com.ivanovsky.passnotes",
+   "code": "20200",
+   "ver": "2.2.0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "KeePassVault",
+   "size": 32086699,
+   "sha256": "278db3df7d29eb871ab037ea7e75e1881112b6c63f20d12dc24b8a4405c55277",
+   "asset": "keepassvault.apk",
+   "tag": "2.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-18",
+   "checked_at": "2026-12-26T01:32:22Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:22Z"
+  },
+  "aj3423/SpamBlocker": {
+   "pkg": "spam.blocker",
+   "code": "521",
+   "ver": "5.21",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SpamBlocker",
+   "size": 8478093,
+   "sha256": "e76326363d3c6383777fc037a8d442d52d242ab15586f44302d387100be09129",
+   "asset": "app-release.apk",
+   "tag": "v5.21",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-18",
+   "checked_at": "2026-12-26T01:32:22Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:22Z"
+  },
+  "ajlyon/zandy": {
+   "pkg": "com.gimranov.zandy.app",
+   "code": "1461",
+   "ver": "1.4.6.1",
+   "minSdk": 14,
+   "abis": [],
+   "label": "Zandy",
+   "size": 2126489,
+   "sha256": "04b317c8db0feb98aa3ada6f5095282319c909f2ac46d88c18eeea779b1049d6",
+   "asset": "zandy-release.apk",
+   "tag": "1.4.6.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2019-03-15",
+   "checked_at": "2026-12-26T01:32:23Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:23Z"
+  },
+  "akaessens/NoFbEventScraper": {
+   "pkg": "com.akdev.nofbeventscraper",
+   "code": "15",
+   "ver": "0.5.0",
+   "minSdk": 23,
+   "abis": [],
+   "label": "NoFb Event Scraper",
+   "size": 4150476,
+   "sha256": "7ce2e9cf3b0408e910ebf7701775ff971a62680fd5d58366922dc12b2b19ff28",
+   "asset": "app-release.apk",
+   "tag": "v0.5.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2021-08-12",
+   "checked_at": "2026-12-26T01:32:23Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:23Z"
+  },
+  "akanshSirohi/ShareX": {
+   "pkg": "com.akansh.sharex",
+   "code": "33",
+   "ver": "3.0.0",
+   "minSdk": 26,
+   "abis": [],
+   "label": "ShareX",
+   "size": 23150132,
+   "sha256": "9d4a5f3572f8c9021e4532cdaeb2df72231899af1efcb1de80a7d44013b4e8ee",
+   "asset": "Sharex-v3.0.0.apk",
+   "tag": "v3.0.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-09",
+   "checked_at": "2026-12-26T01:32:23Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:23Z"
+  },
+  "akexorcist/ruam-mij-android": {
+   "pkg": "com.akexorcist.ruammij",
+   "code": "28",
+   "ver": "1.3.0",
+   "minSdk": 23,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Ruam Mij",
+   "size": 2845883,
+   "sha256": "5f5bf2fbacc63150e4cb831a9b1d50b39d0c6854c6aadc37d81422373b5680f4",
+   "asset": "app-release.apk",
+   "tag": "v1.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-07-11",
+   "checked_at": "2026-12-26T01:32:23Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:23Z"
+  },
+  "akulinchev/ognarviewer": {
+   "pkg": "me.testcase.ognarviewer",
+   "code": "25",
+   "ver": "1.0.8",
+   "minSdk": 26,
+   "abis": [],
+   "label": "OGN AR Viewer",
+   "size": 5040321,
+   "sha256": "deab8845ad8520b0e4c60d569b4701b350703ad02da28686a61846e8e68bdd89",
+   "asset": "ognarviewer-1.0.8.apk",
+   "tag": "v1.0.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-03-07",
+   "checked_at": "2026-12-26T01:32:24Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:24Z"
+  },
+  "alankyshum/cablesnap": {
+   "pkg": "com.persoack.cablesnap.wear",
+   "code": "1",
+   "ver": "0.1.0",
+   "minSdk": 30,
+   "abis": [],
+   "label": "CableSnap",
+   "size": 4708413,
+   "sha256": "fb24be37cde479d3e8d85f833707eee380757ffb70e90afaad7687fc58a8197a",
+   "asset": "cablesnap-wear.apk",
+   "tag": "v0.26.127",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-05",
+   "checked_at": "2026-12-26T01:32:24Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:24Z"
+  },
+  "albertvaka/bettercounter": {
+   "pkg": "org.kde.bettercounter",
+   "code": "60300",
+   "ver": "6.3.0",
+   "minSdk": 23,
+   "abis": [],
+   "label": "BetterCounter",
+   "size": 2780301,
+   "sha256": "bd7c730eb82cbf4f0ef6df49b9a9fdf9565f069ab6b0a1b66e5a121b521965b8",
+   "asset": "app-release.apk",
+   "tag": "v6.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-08",
+   "checked_at": "2026-12-26T01:32:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:25Z"
+  },
+  "aleksey-saenko/TTLChanger": {
+   "pkg": "com.mrsep.ttlchanger",
+   "code": "6",
+   "ver": "1.2.2",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "TTL Changer",
+   "size": 2253012,
+   "sha256": "ea17f901369c051ea024d84ff8c1864075209aca6adf22a807f73814f4d88b82",
+   "asset": "ttl_changer_v1.2.2.apk",
+   "tag": "v1.2.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2024-09-24",
+   "checked_at": "2026-12-26T01:32:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:25Z"
+  },
+  "alesimula/Murine-launcher": {
+   "pkg": "app.murinelauncher",
+   "code": "10300",
+   "ver": "1.3.0",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Launcher:3",
+   "size": 4613734,
+   "sha256": "55ed2d9551bdeede1be91de55111dfb99318a6d096f06c289dba64912dd3903a",
+   "asset": "Murine-launcher.apk",
+   "tag": "v1.3.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-02",
+   "checked_at": "2026-12-26T01:32:25Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:25Z"
+  },
+  "alessioalcini/cpr-beat": {
+   "pkg": "dev.alcini.cprbeat",
+   "code": "6",
+   "ver": "0.4.1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "CPR Beat",
+   "size": 1188100,
+   "sha256": "e486f542352982302f447212673dc5ed8a2354d6794a02fbe913e1ff84ecc7da",
+   "asset": "cpr-beat-0.4.1.apk",
+   "tag": "v0.4.1",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-23",
+   "checked_at": "2026-12-26T01:32:26Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:26Z"
+  },
+  "alemart/opensurge": {
+   "pkg": "org.opensurge2d.surgeengine.ale",
+   "code": "30650",
+   "ver": "6.1.3.0-android",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Surge Engine",
+   "size": 45065524,
+   "sha256": "12fc7e11fc515412a0bd33e445708c7f620488a0b918a363b50f2dc9ad50efb0",
+   "asset": "opensurge-0.6.1.3-android.apk",
+   "tag": "v0.6.1.3",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-01-28",
+   "checked_at": "2026-12-26T01:32:26Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:26Z"
+  },
+  "alexisgordr/icdetector": {
+   "pkg": "com.alexisgordr.icdetector",
+   "code": "48",
+   "ver": "3.1.8",
+   "minSdk": 31,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "ICdetection",
+   "size": 3362762,
+   "sha256": "36c61917552684797032b6b95a657319af87dbcc1968d75c6c2835c511c836bd",
+   "asset": "ICdetection-v3.1.8.apk",
+   "tag": "v3.1.8",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-04",
+   "checked_at": "2026-12-26T01:32:27Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:27Z"
+  },
+  "alexeyw/knotwork": {
+   "pkg": "app.knotwork.android",
+   "code": "22",
+   "ver": "0.15.0",
+   "minSdk": 34,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Knotwork",
+   "size": 65399033,
+   "sha256": "972b48adef668066f18c7b8fa0a15ef8a6ca4fc72a016b5f6ea438a651788f0a",
+   "asset": "knotwork-0.15.0-foss-release.apk",
+   "tag": "v0.15.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-15",
+   "checked_at": "2026-12-26T01:32:28Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:28Z"
+  },
+  "alexjyong/BabbyPaint": {
+   "pkg": "dev.alexjyong.babbypaint",
+   "code": "10",
+   "ver": "0.2.0",
+   "minSdk": 22,
+   "abis": [],
+   "label": "BabbyPaint",
+   "size": 4200307,
+   "sha256": "77021935d292d851aa42fbee9b94a97a916c96d502aaa5831b676a3f93b11ecd",
+   "asset": "BabbyPaint.apk",
+   "tag": "v0.2.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-10-20",
+   "checked_at": "2026-12-26T01:32:28Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:28Z"
+  },
+  "alialbaali/Noto": {
+   "pkg": "com.noto",
+   "code": "61",
+   "ver": "2.3.2",
+   "minSdk": 21,
+   "abis": [],
+   "label": "Noto",
+   "size": 7509975,
+   "sha256": "efb32d97d1853d7312e1df419e20c0b8c679c6122dfaf991233551a1a85be835",
+   "asset": "Noto-F-Droid.apk",
+   "tag": "v2.3.2",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2023-09-25",
+   "checked_at": "2026-12-26T01:32:28Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:28Z"
+  },
+  "all3f0r1/oubliettes": {
+   "pkg": "io.github.all3f0r1.oubliettes",
+   "code": "16",
+   "ver": "0.10",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Oubliettes",
+   "size": 2288386,
+   "sha256": "8fb3c8b7b11c85803a807d5c730d8b05abbc2925c1cade5922c96d9fc438a93d",
+   "asset": "oubliettes-0.10.apk",
+   "tag": "0.10",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-23",
+   "checked_at": "2026-12-26T01:32:28Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:28Z"
+  },
+  "allgood/OpenNoteScanner": {
+   "pkg": "com.todobom.opennotescanner",
+   "code": "34",
+   "ver": "1.0.34-fdroid",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Open Note Scanner",
+   "size": 10940571,
+   "sha256": "94d18a0169988a6e004aa2455fbb97b5311229c58db1d5d54ca94bb4775bb866",
+   "asset": "app-fdroid-arm64-v8a-release.apk",
+   "tag": "1.0.35-fdroid",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2020-07-22",
+   "checked_at": "2026-12-26T01:32:29Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:29Z"
+  },
+  "alpha-1-design/BLACKBOX": {
+   "pkg": "com.blackbox.app",
+   "code": "11",
+   "ver": "2.1.0",
+   "minSdk": 22,
+   "abis": [],
+   "label": "BLACKBOX",
+   "size": 1374987,
+   "sha256": "b837dbd76e03ee285d2454d39afb39c653f0033b85c7177627bea1612e51550e",
+   "asset": "BLACKBOX-v2.1.0-release.apk",
+   "tag": "v2.1.0",
+   "tv": false,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": false,
+    "live_tv": false
+   },
+   "tag_published": "2026-11-16",
+   "checked_at": "2026-12-26T01:32:29Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-26T01:32:29Z"
   }
  },
- "verified_total": 893,
+ "verified_total": 1126,
  "schema": "pkg/code/ver/minSdk/abis/label/size/sha256/asset/tag/tv/tv_proof/checked_at",
  "gate": {
   "apk_min_bytes": 8192,
@@ -21418,13 +27089,13 @@
    "TV 只认 LEANBACK_LAUNCHER / leanback feature / live_tv 证据",
    "限流/5xx 只跳过不排除，单轮通过率 <15% 整轮不写"
   ],
-  "android_total": 4159,
-  "verified": 893,
-  "excluded": 260,
-  "coverage_pct": 21.5,
+  "android_total": 4164,
+  "verified": 1126,
+  "excluded": 367,
+  "coverage_pct": 27.0,
   "jobs": 6,
   "rate_per_sec": 4.0,
-  "run_checked": 340,
+  "run_checked": 233,
   "run_skipped": 0,
   "run_seconds": 150
  }
