@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T10:18:17Z",
- "verified_tv": 165,
+ "generated_at": "2026-12-27T00:00:35Z",
+ "verified_tv": 172,
  "rule": "release 里的 APK 用 aapt 读 manifest，必须有 LEANBACK_LAUNCHER / leanback feature / live_tv 之一",
  "items": [
   {
@@ -480,29 +480,6 @@
    "first_checked_at": "2026-12-25T16:29:42Z"
   },
   {
-   "full": "d4rken-org/sdmaid-se",
-   "pkg": "eu.darken.sdmse",
-   "code": "20300000",
-   "ver": "2.3.0-rc0",
-   "minSdk": 26,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "label": "SD Maid SE",
-   "size": 18359855,
-   "sha256": "547dc9a0d4c03c83a7d2e62eaa8e537338858c9e76cbf69715b3ad811ddaaf39",
-   "sha256_changed": false,
-   "tag": "v2.3.0-rc0",
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false
-   },
-   "tag_published": "2026-12-11",
-   "checked_at": "2026-12-25T14:33:21Z"
-  },
-  {
    "full": "samolego/Canta",
    "pkg": "io.github.samolego.canta",
    "code": "227",
@@ -524,6 +501,29 @@
    },
    "tag_published": "2026-10-29",
    "checked_at": "2026-12-25T14:33:22Z"
+  },
+  {
+   "full": "d4rken-org/sdmaid-se",
+   "pkg": "eu.darken.sdmse",
+   "code": "20300000",
+   "ver": "2.3.0-rc0",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "SD Maid SE",
+   "size": 18359855,
+   "sha256": "547dc9a0d4c03c83a7d2e62eaa8e537338858c9e76cbf69715b3ad811ddaaf39",
+   "sha256_changed": false,
+   "tag": "v2.3.0-rc0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-11",
+   "checked_at": "2026-12-25T14:33:21Z"
   },
   {
    "full": "mullvad/mullvadvpn-app",
@@ -4158,6 +4158,186 @@
    "sha256_changed": false,
    "version_regressed": false,
    "first_checked_at": "2026-12-26T10:18:07Z"
+  },
+  {
+   "full": "conreo/couchy-launcher",
+   "pkg": "com.conreo.couchytv",
+   "code": "7",
+   "ver": "1.0.6",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Couchy Launcher",
+   "size": 2282007,
+   "sha256": "9d065bbefada54eaad65e3174e606d03c2f767000efb5ebe6343ea8b6b439c8a",
+   "asset": "Couchy-Launcher-v1.0.6.apk",
+   "tag": "v1.0.6",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-08-01",
+   "checked_at": "2026-12-27T00:00:12Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-27T00:00:12Z"
+  },
+  {
+   "full": "cr1437/Shizako",
+   "pkg": "com.churan.shizako",
+   "code": "421",
+   "ver": "zako4.21",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Shizako",
+   "size": 7677761,
+   "sha256": "f66ab74e2796aaf93979a5c5d560a2d9a4b1aeeabf6cc943f36fd052117509b5",
+   "asset": "shizako-zako4.21-release.apk",
+   "tag": "zako4.21",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-25",
+   "checked_at": "2026-12-27T00:00:14Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-27T00:00:14Z"
+  },
+  {
+   "full": "crackededed/Xtra",
+   "pkg": "com.github.andreyasadchy.xtra",
+   "code": "121",
+   "ver": "2.61.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Xtra",
+   "size": 36288939,
+   "sha256": "fdbb48db205f27c36163186417860eb787eaa10002951a95ee973d50451d86e4",
+   "asset": "app-release.apk",
+   "tag": "latest",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-01",
+   "checked_at": "2026-12-27T00:00:15Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-27T00:00:15Z"
+  },
+  {
+   "full": "cryptrr/AutoPie",
+   "pkg": "com.autopi",
+   "code": "87",
+   "ver": "0.21.4-beta",
+   "minSdk": 27,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "AutoPie",
+   "size": 79596333,
+   "sha256": "75039131ba54655264c3dcb71de6bc3a21d9d4cbfe7bf5ffb473de943b910be8",
+   "asset": "AutoPie-v0.21.4-beta-aarch64.apk",
+   "tag": "v0.21.4-beta",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-05",
+   "checked_at": "2026-12-27T00:00:18Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-27T00:00:18Z"
+  },
+  {
+   "full": "daneren2005/Subsonic",
+   "pkg": "github.daneren2005.dsub",
+   "code": "208",
+   "ver": "5.5.3",
+   "minSdk": 15,
+   "abis": [],
+   "label": "DSub",
+   "size": 4271325,
+   "sha256": "e4ecb11909c878007121ef9e211644bc7be585974631fef2209a43c5ec724220",
+   "asset": "DSub.5.5.3-google-release.apk",
+   "tag": "5.5.3",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2022-04-02",
+   "checked_at": "2026-12-27T00:00:24Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-27T00:00:24Z"
+  },
+  {
+   "full": "danmigdev/bosun-midi-captain",
+   "pkg": "com.bosun.app",
+   "code": "50",
+   "ver": "0.9.0",
+   "minSdk": 29,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Bosun",
+   "size": 19367688,
+   "sha256": "66acb5250473d5bf5ce1eb09492ac0db06d9aff4fe4ed018c5044f784bd21167",
+   "asset": "bosun.apk",
+   "tag": "v0.9.0",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-07",
+   "checked_at": "2026-12-27T00:00:26Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-27T00:00:26Z"
+  },
+  {
+   "full": "deckerst/aves",
+   "pkg": "deckers.thibault.aves",
+   "code": "18802",
+   "ver": "1.15.14",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Aves",
+   "size": 39143208,
+   "sha256": "0601f64d95e5ad2f7bc7c0a4ffa4ca7bbbcded45948be6ef2a5ec5679fb8df3f",
+   "asset": "app-izzy-arm64-v8a-release.apk",
+   "tag": "v1.15.14",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-05",
+   "checked_at": "2026-12-27T00:00:32Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-27T00:00:32Z"
   }
  ]
 }

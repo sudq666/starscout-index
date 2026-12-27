@@ -13,7 +13,7 @@
    "at": "2026-12-26"
   },
   "SunshineStream/Sunshine": {
-   "why": "apk-error: aapt: 12-26 01:30:03.970  2761  2761 W zipro   : Error opening archive /tmp/apkv-0wa63nb6.",
+   "why": "apk-error: aapt: 12-26 23:58:06.790  2796  2796 W zipro   : Error opening archive /tmp/apkv-nr63jtby.",
    "at": "2026-12-26"
   },
   "Anuken/Mindustry": {
@@ -133,11 +133,11 @@
    "at": "2026-12-26"
   },
   "derailed/k9s": {
-   "why": "apk-error: aapt: 12-26 01:30:04.527  2764  2764 W zipro   : Error opening archive /tmp/apkv-wxh3n9p8.",
+   "why": "apk-error: aapt: 12-26 23:58:07.592  2798  2798 W zipro   : Error opening archive /tmp/apkv-zqb4cep4.",
    "at": "2026-12-26"
   },
   "pranshuparmar/witr": {
-   "why": "apk-error: aapt: 12-26 01:30:05.062  2765  2765 W zipro   : Error opening archive /tmp/apkv-w5aqwy49.",
+   "why": "apk-error: aapt: 12-26 23:58:07.510  2797  2797 W zipro   : Error opening archive /tmp/apkv-c0fh5oy9.",
    "at": "2026-12-26"
   },
   "material-components/material-components-android": {
@@ -145,11 +145,11 @@
    "at": "2026-12-26"
   },
   "quickemu-project/quickemu": {
-   "why": "apk-error: aapt: 12-26 01:30:05.876  2767  2767 W zipro   : Error opening archive /tmp/apkv-biorbbri.",
+   "why": "apk-error: aapt: 12-26 23:58:09.008  2803  2803 W zipro   : Error opening archive /tmp/apkv-_9zm3sx0.",
    "at": "2026-12-26"
   },
   "muesli/duf": {
-   "why": "apk-error: aapt: 12-26 01:30:06.468  2772  2772 W zipro   : Error opening archive /tmp/apkv-z3ankx78.",
+   "why": "apk-error: aapt: 12-26 23:58:09.702  2804  2804 W zipro   : Error opening archive /tmp/apkv-2efn7cq3.",
    "at": "2026-12-26"
   },
   "pwndbg/pwndbg": {
@@ -1268,10 +1268,6 @@
    "why": "no-apk-asset",
    "at": "2026-12-26"
   },
-  "Wennington123/YooFree": {
-   "why": "no-apk-asset",
-   "at": "2026-12-26"
-  },
   "WianBroes/kidorb-inkorb": {
    "why": "no-release",
    "at": "2026-12-26"
@@ -1790,151 +1786,151 @@
   },
   "c4ffein/OOS-firmware-updater": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cabbagelol/bfban-app-mobile": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "calca/caravella": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "calcitem/Sanmill": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cbeyls/fosdem-companion-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "celestiamobile/AndroidCelestia": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "characterdog/bmi-calculator": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "chrismiceli/daap-client": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "chrismiceli/motp": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cinocinorob/Gruzzolo": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cis-india/Wikisource-Reader": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "ciubex/dscautorename": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cmeng-git/atalk-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "codelv/inventory": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "codelv/solar": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "collideorscopeapps/codename_hippopotamos": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "commons-app/apps-android-commons": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "corphish/NightLight": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cortig00/OpenJump": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "crawl/crawl": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "csicar/MensaPlan": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cuberite/android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cyanomiko/dcnnt-android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cyberbeat/wasgeht-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "cyclestreets/android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "daih27/psychphinder": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "daktak/afh_downloader": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "danilolc/pk2": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "danuo/hstempo-neo": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "daverix/urlforwarder": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "david-cant-code/pebble-app-degoogled": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "davidar/fabularium": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "davquar/halfdot": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "debojitsantra/Wallapp-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "defo-project/defo-ech-apps": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "deftkHD/OpenWebWeaver-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "degD/yet_another_metronome": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "demantz/RFAnalyzer": {
    "why": "no-release",
@@ -4427,8 +4423,28 @@
   "zakharenka/sudoku-android": {
    "why": "no-apk-asset",
    "at": "2026-12-26"
+  },
+  "servo/servo": {
+   "why": "no-apk-asset",
+   "at": "2026-12-26"
+  },
+  "twpayne/chezmoi": {
+   "why": "apk-error: aapt: 12-26 23:58:07.978  2800  2800 W zipro   : Error opening archive /tmp/apkv-20w83x3j.",
+   "at": "2026-12-26"
+  },
+  "txthinking/brook": {
+   "why": "no-apk-asset",
+   "at": "2026-12-26"
+  },
+  "wangzan101/Mika": {
+   "why": "no-apk-asset",
+   "at": "2026-12-26"
+  },
+  "v2rayA/v2rayA": {
+   "why": "apk-error: aapt: 12-26 23:58:10.099  2805  2805 W zipro   : Error opening archive /tmp/apkv-r3xfzhd9.",
+   "at": "2026-12-26"
   }
  },
- "generated_at": "2026-12-26T10:18:17Z",
- "total": 1107
+ "generated_at": "2026-12-27T00:00:35Z",
+ "total": 1111
 }
