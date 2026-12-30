@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T00:00:35Z",
- "verified_tv": 172,
+ "generated_at": "2026-12-30T18:41:12Z",
+ "verified_tv": 178,
  "rule": "release 里的 APK 用 aapt 读 manifest，必须有 LEANBACK_LAUNCHER / leanback feature / live_tv 之一",
  "items": [
   {
@@ -356,32 +356,6 @@
    "first_checked_at": "2026-12-25T16:29:36Z"
   },
   {
-   "full": "yairm210/Unciv",
-   "pkg": "com.unciv.app",
-   "code": "1294",
-   "ver": "5.0.9",
-   "minSdk": 21,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "label": "Unciv",
-   "size": 27683105,
-   "sha256": "122e2ad99d38523ff5aaff9cfe3ccc1bdc6d1192e1bf6c4d9d55a0364734ce73",
-   "asset": "Unciv-signed.apk",
-   "tag": "5.0.9",
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false
-   },
-   "tag_published": "2026-12-23",
-   "checked_at": "2026-12-25T16:29:37Z",
-   "sha256_changed": false,
-   "version_regressed": false,
-   "first_checked_at": "2026-12-25T16:29:37Z"
-  },
-  {
    "full": "recloudstream/cloudstream",
    "pkg": "com.lagradost.cloudstream3",
    "code": "68",
@@ -406,6 +380,32 @@
    "sha256_changed": false,
    "version_regressed": false,
    "first_checked_at": "2026-12-25T16:29:38Z"
+  },
+  {
+   "full": "yairm210/Unciv",
+   "pkg": "com.unciv.app",
+   "code": "1294",
+   "ver": "5.0.9",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Unciv",
+   "size": 27683105,
+   "sha256": "122e2ad99d38523ff5aaff9cfe3ccc1bdc6d1192e1bf6c4d9d55a0364734ce73",
+   "asset": "Unciv-signed.apk",
+   "tag": "5.0.9",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-23",
+   "checked_at": "2026-12-25T16:29:37Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T16:29:37Z"
   },
   {
    "full": "MuntashirAkon/AppManager",
@@ -526,29 +526,6 @@
    "checked_at": "2026-12-25T14:33:21Z"
   },
   {
-   "full": "mullvad/mullvadvpn-app",
-   "pkg": "net.mullvad.mullvadvpn",
-   "code": "26149000",
-   "ver": "2026.14",
-   "minSdk": 28,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "label": "Mullvad VPN",
-   "size": 40923486,
-   "sha256": "af64644eb2562df1377c9242c56e5debe55393862b89f6aa0ab2bf95ffe658ab",
-   "sha256_changed": false,
-   "tag": "android/2026.14",
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": false,
-    "leanback_feature": true,
-    "live_tv": false
-   },
-   "tag_published": "2026-12-16",
-   "checked_at": "2026-12-25T14:33:26Z"
-  },
-  {
    "full": "Droid-ify/client",
    "pkg": "com.looker.droidify",
    "code": "780",
@@ -570,6 +547,29 @@
    },
    "tag_published": "2026-09-12",
    "checked_at": "2026-12-25T14:33:27Z"
+  },
+  {
+   "full": "mullvad/mullvadvpn-app",
+   "pkg": "net.mullvad.mullvadvpn",
+   "code": "26149000",
+   "ver": "2026.14",
+   "minSdk": 28,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Mullvad VPN",
+   "size": 40923486,
+   "sha256": "af64644eb2562df1377c9242c56e5debe55393862b89f6aa0ab2bf95ffe658ab",
+   "sha256_changed": false,
+   "tag": "android/2026.14",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-16",
+   "checked_at": "2026-12-25T14:33:26Z"
   },
   {
    "full": "romanvht/ByeByeDPI",
@@ -596,6 +596,32 @@
    "sha256_changed": false,
    "version_regressed": false,
    "first_checked_at": "2026-12-25T16:29:42Z"
+  },
+  {
+   "full": "InfinityLoop1308/PipePipe",
+   "pkg": "InfinityLoop1309.NewPipeEnhanced",
+   "code": "111504",
+   "ver": "5.7.1",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "PipePipe",
+   "size": 33863545,
+   "sha256": "9927417a3386f0b5672e8013001a36f5874e920a0b54871855335e40260ce1fd",
+   "asset": "PipePipe_5.7.1-arm64-v8a-release.apk",
+   "tag": "v5.7.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-21",
+   "checked_at": "2026-12-25T16:34:59Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-25T16:34:59Z"
   },
   {
    "full": "22pumba22/BlocksTV",
@@ -1090,32 +1116,6 @@
    "sha256_changed": false,
    "version_regressed": false,
    "first_checked_at": "2026-12-25T16:34:54Z"
-  },
-  {
-   "full": "InfinityLoop1308/PipePipe",
-   "pkg": "InfinityLoop1309.NewPipeEnhanced",
-   "code": "111504",
-   "ver": "5.7.1",
-   "minSdk": 24,
-   "abis": [
-    "arm64-v8a"
-   ],
-   "label": "PipePipe",
-   "size": 33863545,
-   "sha256": "9927417a3386f0b5672e8013001a36f5874e920a0b54871855335e40260ce1fd",
-   "asset": "PipePipe_5.7.1-arm64-v8a-release.apk",
-   "tag": "v5.7.1",
-   "tv": true,
-   "tv_proof": {
-    "leanback_activity": true,
-    "leanback_feature": true,
-    "live_tv": false
-   },
-   "tag_published": "2026-12-21",
-   "checked_at": "2026-12-25T16:34:59Z",
-   "sha256_changed": false,
-   "version_regressed": false,
-   "first_checked_at": "2026-12-25T16:34:59Z"
   },
   {
    "full": "JairajJangle/motioneye-android",
@@ -4338,6 +4338,158 @@
    "sha256_changed": false,
    "version_regressed": false,
    "first_checked_at": "2026-12-27T00:00:32Z"
+  },
+  {
+   "full": "The-Veil-Foundation/veil-android",
+   "pkg": "org.veil.app",
+   "code": "50799",
+   "ver": "0.5.7",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Veil",
+   "size": 13486906,
+   "sha256": "8844ce024e68c748f5c741f5c427c7b00e6642c39de23ff498ed20452ce331bf",
+   "asset": "veil-0.5.7-fdroid-universal.apk",
+   "tag": "v0.5.7",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": false,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-30",
+   "checked_at": "2026-12-30T18:39:58Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-30T18:39:58Z"
+  },
+  {
+   "full": "anasvhora284/input-leaf",
+   "pkg": "com.inputleaf.android",
+   "code": "29",
+   "ver": "1.5.1",
+   "minSdk": 26,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Input Leaf",
+   "size": 2773609,
+   "sha256": "efa28e8bda8189145629d5273ed33313fe64ebbbe0555a5ded1214f7fd5166b6",
+   "asset": "input-leaf_1.5.1_universal.apk",
+   "tag": "v1.5.1",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-28",
+   "checked_at": "2026-12-30T18:40:23Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-30T18:40:23Z"
+  },
+  {
+   "full": "cgarst/MajesticTab",
+   "pkg": "net.zathu.majestictab",
+   "code": "10030122",
+   "ver": "1.3.12",
+   "minSdk": 24,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "MajesticTab",
+   "size": 81620721,
+   "sha256": "09d098445eb63d629e4278d85d69d5dfcef9ce404a5ef3e694e2d9ee9e78a81b",
+   "asset": "MajesticTab-1.3.12-android-libre-no-update-arm64-v8a.apk",
+   "tag": "v1.3.12",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-26",
+   "checked_at": "2026-12-30T18:40:47Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-30T18:40:47Z"
+  },
+  {
+   "full": "devgianlu/Aria2Android",
+   "pkg": "com.gianlu.aria2android",
+   "code": "76",
+   "ver": "2.6.8",
+   "minSdk": 21,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "label": "Aria2Android",
+   "size": 16300833,
+   "sha256": "99c7de3db4214e0945ec788f77302c28b4cce025335cf3b6eb7cb7b369b328e4",
+   "asset": "app-foss-release.apk",
+   "tag": "v2.6.8",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2023-10-12",
+   "checked_at": "2026-12-30T18:40:58Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-30T18:40:58Z"
+  },
+  {
+   "full": "dic1911/android_URLSanitizer",
+   "pkg": "moe.dic1911.urlsanitizer",
+   "code": "34",
+   "ver": "3.0.4",
+   "minSdk": 23,
+   "abis": [],
+   "label": "URLSanitizer",
+   "size": 2336192,
+   "sha256": "dd25c970bebe510a8848d0267711d4a9e0c67ee74c80ee63a320a881aa8dc523",
+   "asset": "URLSanitizer-3.0.4-signed.apk",
+   "tag": "3.0.4",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2025-07-03",
+   "checked_at": "2026-12-30T18:41:02Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-30T18:41:02Z"
+  },
+  {
+   "full": "dmitrystarosta/WhiteListCheck",
+   "pkg": "ru.netstatus.app",
+   "code": "20",
+   "ver": "0.6.2",
+   "minSdk": 26,
+   "abis": [],
+   "label": "Белый список?",
+   "size": 1230716,
+   "sha256": "92ef9244d69baf50acc3232c4784fc421d0e75b6e33cd19ce851b26f84670f41",
+   "asset": "WhiteListCheck_v0.6.2.apk",
+   "tag": "v0.6.2",
+   "tv": true,
+   "tv_proof": {
+    "leanback_activity": true,
+    "leanback_feature": true,
+    "live_tv": false
+   },
+   "tag_published": "2026-12-21",
+   "checked_at": "2026-12-30T18:41:08Z",
+   "sha256_changed": false,
+   "version_regressed": false,
+   "first_checked_at": "2026-12-30T18:41:08Z"
   }
  ]
 }

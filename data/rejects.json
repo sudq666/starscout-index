@@ -2,15 +2,15 @@
  "items": {
   "godotengine/godot": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "termux/termux-app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "laurent22/joplin": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SunshineStream/Sunshine": {
    "why": "apk-error: aapt: 12-26 23:58:06.790  2796  2796 W zipro   : Error opening archive /tmp/apkv-nr63jtby.",
@@ -18,119 +18,119 @@
   },
   "Anuken/Mindustry": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "xbmc/xbmc": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "T8RIN/ImageToolbox": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "FreeRDP/FreeRDP": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AAswordman/Operit": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bitwarden/android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HarlonWang/AVLoadingIndicatorView": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "OutlineFoundation/outline-apps": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AntennaPod/AntennaPod": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "samuelclay/NewsBlur": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "0rb1ta/Brix": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "0xFireball/PluckLockEx": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "0xpr03/VocableTrainer-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "20240816/TrovePass": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "20Nick/OPMT": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "2754LM/oj_helper": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "4nubhav/WhatsDeleted": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "92lleo/WhatsappWebToGo": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "APN-Pucky/ArcheryStats": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ATryder/HIIT": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Abdallah-Abdelazim/mynotes": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Acktarius/Conceal-2fa-app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AdguardTeam/ContentBlocker": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Adithya-Jayan/MyRepertoirApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AdnanFoisal/LogicLabs": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AdrianMiozga/GetFlow": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "debpalash/VoiceStudio": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ccch1mneyyy/dsh-Go": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "mudler/LocalAI": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "derailed/k9s": {
    "why": "apk-error: aapt: 12-26 23:58:07.592  2798  2798 W zipro   : Error opening archive /tmp/apkv-zqb4cep4.",
@@ -142,7 +142,7 @@
   },
   "material-components/material-components-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "quickemu-project/quickemu": {
    "why": "apk-error: aapt: 12-26 23:58:09.008  2803  2803 W zipro   : Error opening archive /tmp/apkv-_9zm3sx0.",
@@ -154,1843 +154,1835 @@
   },
   "pwndbg/pwndbg": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "niedev/RTranslator": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Alberto97/AlwaysOnDisplayToggle": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Alberto97/OUILookup": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Alcidauk/CineLog": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AlexKang/loopboard": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AliceCA/Overchan-Android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AlienKevin/wordshk_app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Alovoa/alovoa-expo": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AndInTheClouds/chordreader2": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AndreMiras/QrScan": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Andrewerr/NextcloudServices": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AntonioRedondo/AnotherMonitor": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Anypodetos/qonvert": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Arjun-sna/android-permission-checker-app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ArtifexSoftware/mupdf-android-viewer": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ArtifexSoftware/mupdf-android-viewer-mini": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Arturo254/OpenTune": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AsteroidOS/AsteroidOSSync": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AurielSolaris/NekoChat": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "AustrianCanvasSociety/firehose-remote": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BLumia/pineapple-lock-screen": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BOINC/boinc": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Battor/freshmate": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BastianSetter/realmscore": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BennyKok/PxerStudio": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BenoitDuffez/AndroidCupsPrint": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BigDadEnergy39/do-the-thing": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BillDietrich/fake_contacts": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Binabh/based-cooking-app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Brailliac/BrailleKeyboard": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "BootBoi/android-app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "CarnetApp/CarnetFdroid": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Chesire/Nekome": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Chesire/Pushie": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ChessCom/android-chessclock": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ChickenHook/BinderFuzzy": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "CityZenApp/AndroidApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "CodeMarbles/SoundTree": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ComputerScienceHouse/devin": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "CoinTrend/CoinTrend": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ColemakMods/mod-dh": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "CoolMicApp/CoolMicApp-Android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Correct-Syntax/bible_side": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Crazy-Marvin/Halma": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "CriticalMaps/criticalmaps-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Cunibon/recipath": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "CypherpunkArmory/UserLAnd": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Dacid99/LinkDroid-for-Linkwarden": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Dash1971/maia-chess-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DaxiaK/VirtualSoftKeys": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "De7vID/klingon-assistant-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Decentricity/hitomi-android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DecentralizedAmateurPagingNetwork/DAPNETApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DenyTheFlowerpot/Scrunch": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DerGenaue/BrownianParticles": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DesktopMascot/DesktopMascot_android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DigitaleGesellschaft/EventFahrplan": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DoliCloud/dolidroid": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "DimensionDev/Flare": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Domi04151309/AlwaysOn": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Domi04151309/HomeApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Domi04151309/BatteryTool": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EasyRPG/Player": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EiSiMo/howmany": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ElijaxApps-org/android-xmrig-miner": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Elektropepi/bummerlzaehler": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EmmanuelMess/ItsDicey": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EmmanuelMess/Simple-Accounting": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EmmanuelMess/Simple-Cleanup": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EmmanuelMess/TicTacToeGame": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Etar-Group/Etar-Calendar": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EvanRespaut/Equate": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "EventInfra/wifisetup": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "FaFre/WebLibre": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Faltenreich/Diaguard": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "FaradayApp/Faraday-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Faultless/textlog_flutter": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Flowit-Game/Flowit": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Flower7C3/tune-tangler": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Flinou/Dico": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Fr4gorSoftware/SecScanQR": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "GaryOderNichts/SimpleAppDowngrader": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "GermainZ/Identiconizer": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Gh05t-1337/Fall": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Gh05t-1337/krassesSpiel": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Gitsaibot/AF-Weather-Widget": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "GlitterWare/Passy": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "GnosiWorks/Kryfo": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Guiforge/bati": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "GymLoga/GymLoga-Android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HackMyChurch/aelf-dailyreadings": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HardcodeCoder/PulseMusic": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HassanHeydariNasab/atop-react-native": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HashEngineeringSolutions/dash-wallet": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HassanHeydariNasab/2-player-battle": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HenriDellal/emerald-dialer": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HenriDellal/patolli": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Helium314/SCEE": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HenriDellal/weather-overview": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HobbyOneDroid/HashDroid": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Horizontal-org/Tella-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "HugoGresse/Anecdote": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Hypfer/valetudo-companion": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "IGNF/cartes-ign-app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ITVlab/Launch-On-Boot": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "IgnacioLD/glosso": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "IacobIonut01/Gallery": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Infomaniak/android-euria": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Infomaniak/android-kDrive": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Infomaniak/android-infomaniak-meet": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Infomaniak/android-kMail": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Infomaniak/android-kSync": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "IvanVolosyuk/diskusage": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
-  },
-  "Iverlein/Zanshin_Calendar": {
-   "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "JSandomierz/pcis": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "JSearra/ScrambledNet-Webapp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "JStone2934/LiveGalGame": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "JanSvoboda/aeonsend-randomizer": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "JanmanX/EncryptTextApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Jigsaw-Code/Intra": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "JonasBernard/TU-Darmstadt-Moodle-Wrapper": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "JohnLines/mediclog": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Juju-archy/Nas-Manager-App": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Kadabash/SyncOnWifi": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "KaeruCT/Go-To-Sleep-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "KaeruCT/RaumBaller": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "KRTirtho/spotube": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Kaned1as/Man-Man": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "KevinCFechtel/FluxNews": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "KomodoPlatform/komodo-wallet": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Ledjlale/Nutrixious": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "LibreShift/OpenShift": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "LinwoodDev/Flow": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "LithiumSR/openstud_client": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "LuK1337/TimeTable2": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "LukeNeedham/Vibrator": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "LukeStonehm/LogicalDefence": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MATHEMA-GmbH/privacyblur": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MBach/LeMondeRssReader": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MCMrARM/revolution-irc": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MOIMOB/drinkable": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MOROway/moroway-app-oc": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MalcolmScruggs/CircoIconPack": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ManApart/palette-cycle": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ManeraKai/simplytranslate_mobile": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MarcelJurtz/LifeCounter": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MarcusWolschon/osmeditor4android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Marlinski/Rumble": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MartiniMoe/MIDICtrl": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MaxDac/fpink": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MetatransApps/Android_APK_2DBalloons": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MetatransApps/Android_APK_2DGravity": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MetatransApps/Android_APK_ChessEngineBagatur": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MichaelEvans/NightModeEnabler": {
    "why": "no-release",
-   "at": "2026-12-26"
-  },
-  "MihrabHQ/Mihrab": {
-   "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Monica-Pass/Monica-Fdroid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MrJohn6774/SkyPulse": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MrMannWood/launcher": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MuntashirAkon/Metro": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MusicPlayerDaemon/MPD": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "MuzSumer/windvolt": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "NathanielMotus/Cavevin": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "NathanielMotus/UmlClassEditor": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "National-Digital/how2vote.au": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "NicksPatties/timeclock": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "NiranjanNlc/Kotilin-Quiz": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Nongfsq/usb-debug-guard": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "NyxTrail/aksharam": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "OGRECave/ogre": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "OdyseeTeam/odysee-android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "OpenArchive/Save-app-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "OpenMW/android-port": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "PROTO-fish/slashfacts": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Peter-St/Android-UVC-Camera": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Pheonyxior/Pirate-Solitaire-Git-Repo": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Pierre-21-git/chiffreslettres": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Pierre-21-git/rando-gpx": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "PixelPlayerHQ/PixelPlayerOSS": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "PleaseInconvenienceMe/pim": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ProtonLumo/android-lumo": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Px3XjG6P/NetflixtoIMDb": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "R00tedbrain/ThreadScoopOnionChatV2": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RHVoice/RHVoice": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RHazDev/Sweet-IPFS": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RHeimb/berlin-bike-theft-warning": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Ra-Na/NightLightApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Raidenxd2/always_on_clock_normal": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RainbowC0/TermuC": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Reepeecheep/NumberGuesser": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Reminimalism/MaterialsLiveWallpaper": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Reminimalism/ParticlesLiveWallpaper": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Renard1911/BaiApp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Revold1985/secureqrshare": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Robby-Blue/SimpleFolderLauncher": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RodrigoDavy/PixelArtist": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RogerioDoCarmo/mirror_app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RogerioDoCarmo/morse_app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Rohithkvsp/Form-N-Fun": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Ruan625Br/FileManagerSphere": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Rudloff/lineageos-updater-shortcut": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Rudloff/search-to-browser": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "RyuzakiKK/NoteCrypt": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SCOTT-HAMILTON/Trollslate": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SchildiChat/SchildiChat-android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SchildiChat/schildichat-android-next": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ScreamingHawk/android-slideshow": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ScreamingHawk/fate-sheets": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ScreamingHawk/phone-saver": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Scriptbash/Wispar": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Seva-coder/Finder": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ShacharHarshuv/open-ear": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ShiftHackZ/SDAI-KMP": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ShrekBytes/waqfah": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SibDev/BadPixels": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SimpolCo/Permissions-Summary": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Sitavi/Seenema-movie-tracker": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Slion/Fulguris": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Smarzaro/Foss4g2024Schedule": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Softcatala/TraductorSoftcatalaAndroid": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SoltauFintel/blockpuzzle": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Starcommander/StreamRadio": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "zhayujie/CowAgent": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SufficientlySecure/calendar-import-export": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Sw24Softwares/StarkeVerben": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Swati4star/Images-to-PDF": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "SwissBitcoinPay/app": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "T8RIN/ImageResizer": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "THEbluefirestudios/memeboard-fdroid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TICESoftware/tice-android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TechPonzo/TaskDav": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TempTalkOrg/TempTalk-Android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ThaChillera/CardScore": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TheAkki/Synctool": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TheLastProject/ShareToInputStick": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TheMorpheus407/morphcook-refined": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ThePBone/RootlessJamesDSP": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TheSunCat/Sudoku": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ThiBsc/UnitsTool": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Tobertet/ToberQuizz": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Tobertet/open-pros-cons": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TobiasBielefeld/Simple-Search": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TobiasBielefeld/Simple-Solitaire": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TomBursch/kitchenowl": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TriLinder/FindMyBus": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TrianguloY/Adnihilation": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TrianguloY/Average-data-usage-widget": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TrianguloY/NumericRiddleGenerator": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TrianguloY/SimpleClipboardEditor": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "TrianguloY/isUserAMonkey": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Typraeurion/Android-Tangram": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "UXAVIA/bag": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Universite-Gustave-Eiffel/NoiseCapture": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "V1n1v131r4/prepapp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/Broker-1961-for-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/BrainstonzForAndroid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/ColorsOverflow": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/Complica4": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/DiceOverflow": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/FishRingsForAndroid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/FreeKlondike": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/HouseOfCards": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/HungarianRingsForAndroid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/IthakaBoardGame": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/Kechi": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/No-Thanks-for-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/Politrics": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/Scribe4": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/SvarkaOddsCalculator": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/TriPeaksSolitaireForAndroid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/VitoshaDM": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/tuty-fruty-slot-for-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/android-vitosha-poker-odds": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VelbazhdSoftwareLLC/vitosha-blackjack": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Viatorus/neo2-external-keyboard": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VincentAudibert/CanIDrive": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VinylMusicPlayer/VinylMusicPlayer": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "VivekThazhathattil/Chalachithram": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "WeAreFairphone/FP2-Checkup": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "WianBroes/kidorb-inkorb": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "WillWcchan/Simple-Random-Stock": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Willames-Jr/fivetone_log": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Wilm0r/giggity": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "X-Ryl669/BwareArea": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Y0ngg4n/fluffy_board": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "YuanLiou/TaiwanEbookSearch": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ZiClaud/Iremi-Breathing-App": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ZiiS/huewidgets": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ZorinOS/zorin-connect-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Zverik/every_door": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "Zygo/xscreensaver": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aario/MyWifiPasswords": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aaxis-em/ausha": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "abertschi/ad-free": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "abertschi/water-me": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "abhigyantrips/Graycie": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "abhijitvalluri/fitnotifications": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "abrensch/brouter": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "adgad/kboard": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "adolfintel/Clock31": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "adolfintel/DozeOff": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "adolfintel/OpenPods": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "adrcotfas/goodtime": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "adybag14-cyber/hermes-agent": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "afollestad/nock-nock": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "agnelfranciso/Kochi-Transit-Go": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ahmet-cetinkaya/whph": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aidin36/simpletextcrypt": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ailin-nemui/AnalogClockWidget2": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "ailin-nemui/Primary": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aiya000/Webby-Images-Downloader": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "akshvaishnav21/LearnTube": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "akvo/akvo-rsr-up": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alexbarry/AlexCalc": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alexbarry/AlexGames": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alexch33/super-video-downloader": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alexcustos/linkasanote": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aliasvault/aliasvault": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "allentown521/FocusMastodon": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "allentown521/FocusPodcast": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alt236/USB-Device-Info---Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "althafvly/fairphone-moments": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "althafvly/ringdroid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alunoadsnoite/FocusFeed": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alunoadsnoite/RevisaCiclo": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alunoadsnoite/biblia-livre-ipm": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alunoadsnoite/onde-guardei": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alunoadsnoite/tea-mvp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alunoadsnoite/tea-mvp-childs": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "alxgnon/PostWriter": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "amake/orgro": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "anchor-software-org/anchor": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "andreiapps/die_simulator": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "andswitch/techahashi": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "anisse/bepo-android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "anthonycr/Lightning-Browser": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "anton-arnold/xoverrideheadphonejackdetection": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aradar46/Vibecheck-Private-Mood-Tracker": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aragaer/jtt_android": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "archivekeep/archivekeep": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "aren55555/txtshr": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "arianne/stendhal": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "arpruss/sendreduced": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "arpruss/simplestopwatch": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "arthurcose/language-dex": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "artyommironov/nanji": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "attenomy/janken": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "authpass/authpass": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "awr1001/natures-music-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "axel358/smartdock": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "axichat/axichat": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "axxapy/apkExtractor": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "azdak919/le-radar": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "babydots/babybook": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "babydots/babydots": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "babydots/babyphone": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bahaaTuffaha/Project-ClosetArchive": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "badaix/snapcast": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bailuk/AAT": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "balzack/databag": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "baturkey/Balance-the-Ball": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "beegee-tokyo/disaster-radio-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "benoitryder/jmdict-droid": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bfabiszewski/ulogger-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bhuepping/wortmuehle": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bilde2910/Hauk": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/accordion": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/buses": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/crossword": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/currency": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/diary": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/editor": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/gridle": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/gurgle": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/melodeon": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/notes": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/print": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/scope": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/shorty": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/sig-gen": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/specie": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/tuner": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "billthefarmer/wordlesolver": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bitrate16/Yeeemp": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bk138/multivnc": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "blastrock/kakugo": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "blocklink-it/pigrid-companion-app": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "blockstream/green_android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bobthekingofegypt/BobBall": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bois1616/audiolex": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "boldtrn/graphhopper-maps-capacitor": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "boon-code/bluepass": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bossly/uaTranslit": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bpeel/pocket-readlex": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bpeel/prevo": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bpeel/verda-sxtelo": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bradyt/cone": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "brarcher/rental-calc": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "brodeurlv/fastnfitness": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "brunoloff/meditation-timer": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bubendorf/LocusAddonGsakDatabase": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "buituandev/Googoo-gaga": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "burhanrashid52/PhotoEditor": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bvlj/diab": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "bwqr/mavinote": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "by-architect/Dejavu": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "c-base/c-beam-droid": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "c22qE/ManhoodOfHumanity": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "c4ffein/OOS-firmware-updater": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cabbagelol/bfban-app-mobile": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "calca/caravella": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "calcitem/Sanmill": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cbeyls/fosdem-companion-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "celestiamobile/AndroidCelestia": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "characterdog/bmi-calculator": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "chrismiceli/daap-client": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "chrismiceli/motp": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cinocinorob/Gruzzolo": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cis-india/Wikisource-Reader": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "ciubex/dscautorename": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cmeng-git/atalk-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "codelv/inventory": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "codelv/solar": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "collideorscopeapps/codename_hippopotamos": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "commons-app/apps-android-commons": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "corphish/NightLight": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cortig00/OpenJump": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "crawl/crawl": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "csicar/MensaPlan": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cuberite/android": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cyanomiko/dcnnt-android": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cyberbeat/wasgeht-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "cyclestreets/android": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "daih27/psychphinder": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "daktak/afh_downloader": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "danilolc/pk2": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "danuo/hstempo-neo": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "daverix/urlforwarder": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "david-cant-code/pebble-app-degoogled": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "davidar/fabularium": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "davquar/halfdot": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "debojitsantra/Wallapp-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "defo-project/defo-ech-apps": {
    "why": "no-release",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "deftkHD/OpenWebWeaver-Android": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "degD/yet_another_metronome": {
    "why": "no-apk-asset",
-   "at": "2026-12-27"
+   "at": "2026-12-30"
   },
   "demantz/RFAnalyzer": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "demosten-com/SrednaBG": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "dennysubke/oniondrop": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "dev-diaries41/sentinel-lens": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "devmil/PaperLaunch": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "devmil/muzei-bingimageoftheday": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "die-tageszeitung/taz-neo": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "divestedcg/udderance-android-wrapper": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "djuretic/praktika-vortaro": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "dlbeswick/kreuung-ching": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "dmfs/opentasks": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "dmitrykouznetsov/SoftPlusOptions": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "dolphin-emu/dolphin": {
    "why": "no-release",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "domai-tb/OpenPlants": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "domoritz/open-mensa-android": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "dozingcat/CardsWithCats": {
    "why": "no-apk-asset",
@@ -4426,7 +4418,7 @@
   },
   "servo/servo": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "twpayne/chezmoi": {
    "why": "apk-error: aapt: 12-26 23:58:07.978  2800  2800 W zipro   : Error opening archive /tmp/apkv-20w83x3j.",
@@ -4434,17 +4426,45 @@
   },
   "txthinking/brook": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "wangzan101/Mika": {
    "why": "no-apk-asset",
-   "at": "2026-12-26"
+   "at": "2026-12-30"
   },
   "v2rayA/v2rayA": {
    "why": "apk-error: aapt: 12-26 23:58:10.099  2805  2805 W zipro   : Error opening archive /tmp/apkv-r3xfzhd9.",
    "at": "2026-12-26"
+  },
+  "getpaseo/paseo": {
+   "why": "no-apk-asset",
+   "at": "2026-12-30"
+  },
+  "AlohaSocial/Android": {
+   "why": "no-release",
+   "at": "2026-12-30"
+  },
+  "Gris-S/my-osm": {
+   "why": "no-release",
+   "at": "2026-12-30"
+  },
+  "LeonidShutov/Purga": {
+   "why": "no-apk-asset",
+   "at": "2026-12-30"
+  },
+  "ari-digital-assistant/ari-android": {
+   "why": "no-apk-asset",
+   "at": "2026-12-30"
+  },
+  "bramble-sh/bramble": {
+   "why": "no-apk-asset",
+   "at": "2026-12-30"
+  },
+  "chromatika/chromatika": {
+   "why": "no-release",
+   "at": "2026-12-30"
   }
  },
- "generated_at": "2026-12-27T00:00:35Z",
- "total": 1111
+ "generated_at": "2026-12-30T18:41:12Z",
+ "total": 1116
 }
